@@ -1,0 +1,3459 @@
+{
+  "metadata": {
+    "title": "SEBI Grade A (General Stream) — Phase I Paper 1 & Phase II Paper 1 45-Day Master Roadmap",
+    "version": "1.0.0",
+    "last_updated": "2026-12-28",
+    "exam_cycle": "SEBI Officer Grade A (Assistant Manager) 2026 (Advance Intimation Dec 23, 2026; Detailed Notification due Jan 29, 2027)",
+    "start_date": "2026-12-28",
+    "end_date": "2027-02-10",
+    "syllabus_reference": "syllabus_p1_desc.md",
+    "companion_paper2_reference": "syllabus sebi.docx & plan_45d.txt (Google Drive)",
+    "total_days": 45,
+    "daily_study_budget_minutes": 125,
+    "pedagogy": {
+      "quant": "No pre-reading lessons. 15 cumulative Qs/day (Shortcut Method + Detailed Explanation).",
+      "reasoning": "No pre-reading lessons. 15 cumulative Qs/day (Shortcut Method + Detailed Explanation).",
+      "ga": "Daily Roman-script Hinglish Story Capsule (Fresh 24h + Aug–Dec 2026 Backlog) + Fact-Lock Box + 10 cumulative MCQs.",
+      "descriptive_english": "3-2-2 Weekly Split (Mon/Wed/Fri Essay, Tue/Thu Précis, Sat/Sun RC) evaluated by 20-year SEBI mentor persona."
+    },
+    "descriptive_english_distribution": {
+      "essay": 20,
+      "precis": 13,
+      "rc": 12
+    },
+    "free_stack": {
+      "hosting": "GitHub Pages / Vercel / Cloudflare Pages (₹0)",
+      "automation": "GitHub Actions daily cron (₹0)",
+      "news_sources": "Official RBI, SEBI, PIB & Economy RSS feeds (₹0)",
+      "ai_engine": "Google Gemini API Free Tier via Google AI Studio (₹0)",
+      "storage": "Browser localStorage + JSON export/import (₹0)"
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "stage": "Foundation",
+      "theme": "Simplification & BODMAS · Direct Inequalities · SEBI 216th Board Meeting",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI 216th Board Meeting (Dec 22, 2026) & 64th RBI MPC (Dec 2026)",
+          "backlog_note": "Fresh + Core Dec 2026 Anchor: Repo 6.00%, SME IPO ₹1 lakh, AIF 75%, FPI ADF scrapped, SEBI Grade A 2026 Advance Intimation (184 vacancies)",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 10,
+          "cumulative_revision_mcqs": 0,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U1.1",
+          "topic": "Simplification & BODMAS",
+          "subtopics": [
+            "VBODMAS order",
+            "Squares/Cubes & Surds",
+            "Mixed fractions"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 15,
+          "cumulative_revision_questions": 0,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.1",
+          "topic": "Direct Inequalities",
+          "subtopics": [
+            "Open/closed gate method",
+            "Priority order (> ≥ =)",
+            "Either–or rules"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 15,
+          "cumulative_revision_questions": 0,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Day-1 Foundation: 3-Part Structure (Intro-Body-Conclusion)",
+          "title": "Financial Literacy: The Foundation of Safe Capital Market Participation in India",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-12-29",
+      "weekday": "Tuesday",
+      "stage": "Foundation",
+      "theme": "Approximation & Rounding · Coded Inequalities · RBI Monetary Policy Instruments & Oct–Dec 2026 Tightening Cycle",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Monetary Policy Instruments & Oct–Dec 2026 Tightening Cycle",
+          "backlog_note": "Backlog (Oct–Nov 2026): Why Repo rose +75 bps, SDF/MSF/CRR/SLR corridor, CPI hitting 6.09% (Oct) & 6.17% (Nov)",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U1.2",
+          "topic": "Approximation & Rounding",
+          "subtopics": [
+            "Smart rounding rules",
+            "Unit digit & estimation",
+            "Decimal shortcuts"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.1",
+          "topic": "Coded Inequalities",
+          "subtopics": [
+            "Symbol-box grid",
+            "Multi-statement chaining",
+            "Not-equal edge cases"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 330,
+          "word_limit": {
+            "min": 98,
+            "max": 122,
+            "target": 110
+          },
+          "coaching_focus": "Day-1 Foundation: Identifying Central Idea & 1/3rd Rule",
+          "title": "SEBI's Mandate: Balancing Market Development with Retail Investor Protection",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-12-30",
+      "weekday": "Wednesday",
+      "stage": "Foundation",
+      "theme": "Percentage-to-Fraction Speed Math · Syllogisms · CPI",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "CPI (2024=100) & WPI (2022–23) Base Year Revisions + Output PPI",
+          "backlog_note": "Annual Anchor (Feb & Jun 2026): HCES 2023–24 weights, 12 COICOP divisions, 697→957 items",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U1.3",
+          "topic": "Percentage-to-Fraction Speed Math",
+          "subtopics": [
+            "1/2 to 1/20 table",
+            "Base shifting",
+            "Split-and-add mental calc"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.2",
+          "topic": "Syllogisms — Core Venn Rules",
+          "subtopics": [
+            "All / Some / No / Some-not",
+            "Definite conclusions",
+            "Negative-positive limits"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Thesis & Topic Sentences",
+          "title": "Is India's Retail Investor Boom Sustainable Without Stronger Risk Awareness?",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 4,
+      "date": "2026-12-31",
+      "weekday": "Thursday",
+      "stage": "Foundation",
+      "theme": "Number Properties, Divisibility & LCM/HCF · Syllogisms · Union Budget 2026–27 & FRBM Debt-to-GDP Glide Path",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Union Budget 2026–27 & FRBM Debt-to-GDP Glide Path",
+          "backlog_note": "Annual Anchor (Feb 2026): Fiscal deficit 4.3% GDP (₹16.96L cr), Debt 55.6% → 50%±1% by Mar 2031",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U1.4",
+          "topic": "Number Properties, Divisibility & LCM/HCF",
+          "subtopics": [
+            "Divisibility 3/7/9/11",
+            "Remainder tricks",
+            "LCM/HCF word traps"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.2",
+          "topic": "Syllogisms — 'Only a few' & 'Only'",
+          "subtopics": [
+            "Exact two-part meaning",
+            "Possibility validity",
+            "Complementary either–or"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 340,
+          "word_limit": {
+            "min": 101,
+            "max": 125,
+            "target": 113
+          },
+          "coaching_focus": "Cutting Examples & Redundancies",
+          "title": "Why Household Savings Are Shifting from Physical Assets to Equities",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 5,
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "stage": "Foundation",
+      "theme": "Missing Number Series · Reverse Syllogism & Coded Syllogism · 16th Finance Commission",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "16th Finance Commission (2026–31) — Dr. Arvind Panagariya",
+          "backlog_note": "Annual Anchor (Feb 2026): 41% vertical share, new GDP contribution 10% horizontal weight, grants overhaul",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U2.1",
+          "topic": "Missing Number Series",
+          "subtopics": [
+            "Difference/Double-diff",
+            "Multiplication ± k",
+            "Alternating & Prime patterns"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.3",
+          "topic": "Reverse Syllogism & Coded Syllogism",
+          "subtopics": [
+            "Conclusion→Statement match",
+            "Eliminating contradiction",
+            "3-statement fast checks"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Using Data & Balanced Counterarguments",
+          "title": "Artificial Intelligence in Financial Services: Opportunity vs Systemic Risk",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 6,
+      "date": "2027-01-02",
+      "weekday": "Saturday",
+      "stage": "Foundation",
+      "theme": "Wrong Number Series · Alphanumeric-Symbol Series · SEBI MF Regulations 2026 & Master Circular + Secondary Market Reforms",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI MF Regulations 2026 & Master Circular + Secondary Market Reforms",
+          "backlog_note": "Annual Anchor (Mar–Apr 2026): T+1 vs optional T+0, ASBA secondary market, PaRRVA framework",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U2.2",
+          "topic": "Wrong Number Series",
+          "subtopics": [
+            "Pattern anchor detection",
+            "Square/Cube deviations",
+            "Decimal series"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U2.1",
+          "topic": "Alphanumeric-Symbol Series",
+          "subtopics": [
+            "Left/right position shift",
+            "Immediate neighbor filters",
+            "Skipping & counting tricks"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Foundation: Answering in Sentence 1 + Paraphrasing",
+          "title": "Evolution of Retail Participation and T+1/T+0 Settlement in India",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 7,
+      "date": "2027-01-03",
+      "weekday": "Sunday",
+      "stage": "Foundation",
+      "theme": "Quadratic Equations (Sign Method) · Chinese / Substitution Coding · Static Finance: SEBI, RBI, IRDAI, PFRDA, IBBI & IFSCA Foundations",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U8",
+          "backlog_topic": "Static Finance: SEBI, RBI, IRDAI, PFRDA, IBBI & IFSCA Foundations",
+          "backlog_note": "Static Anchor: Est. years, Acts, HQ, current chairpersons (verified Dec 21, 2026 FSDC Sub-Committee)",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U2.3",
+          "topic": "Quadratic Equations (Sign Method)",
+          "subtopics": [
+            "Factor sign table",
+            "Coefficient scaling",
+            "No-relation traps"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U2.2",
+          "topic": "Chinese / Substitution Coding",
+          "subtopics": [
+            "Common-word elimination",
+            "Unique code capture",
+            "May-be/possible codes"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Avoiding Direct Lift from Passage",
+          "title": "Inflation Expectations, Food Prices and Central Bank Credibility",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 8,
+      "date": "2027-01-04",
+      "weekday": "Monday",
+      "stage": "Foundation",
+      "theme": "Linear Equations & Q1 vs Q2 Comparison · Letter-Shift & Number-Logic Coding · SEBI Circulars",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI Circulars — Aug 2026 Backlog",
+          "backlog_note": "Backlog (Aug 2026): Capital market compliance timelines, investor protection & exchange norms",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U2.4",
+          "topic": "Linear Equations & Q1 vs Q2 Comparison",
+          "subtopics": [
+            "2-variable elimination",
+            "Roots comparison",
+            "Arithmetic Q1/Q2"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U2.3",
+          "topic": "Letter-Shift & Number-Logic Coding",
+          "subtopics": [
+            "EJOTY & reverse pairs",
+            "Vowel/consonant rules",
+            "New-pattern matrix coding"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Connecting Policy to Ground Reality",
+          "title": "Rising Interest Rates and Inflation Control: Balancing Growth with Price Stability",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 9,
+      "date": "2027-01-05",
+      "weekday": "Tuesday",
+      "stage": "Foundation",
+      "theme": "Percentages & Successive Changes · Order, Ranking & Meaningful Words · RBI Banking Updates & Digital Payments",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Banking Updates & Digital Payments — Aug 2026",
+          "backlog_note": "Backlog (Aug 2026): UPI limits, CBDC pilots, PCA/NBFC rules & banking liquidity tools",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.1",
+          "topic": "Percentages & Successive Changes",
+          "subtopics": [
+            "a + b + ab/100",
+            "Population & depreciation",
+            "Election/Pass-fail"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U2.4",
+          "topic": "Order, Ranking & Meaningful Words",
+          "subtopics": [
+            "Left+Right−1 & overlap",
+            "Between-persons formula",
+            "Alphabetical pair counts"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 330,
+          "word_limit": {
+            "min": 98,
+            "max": 122,
+            "target": 110
+          },
+          "coaching_focus": "Replacing Clauses with Crisp Phrases",
+          "title": "The Transmission Lag of Monetary Policy Rate Hikes in Emerging Economies",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 10,
+      "date": "2027-01-06",
+      "weekday": "Wednesday",
+      "stage": "Foundation",
+      "theme": "Ratio, Proportion & Partnership · Blood Relations · Major Govt Schemes & Cabinet Approvals",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U5",
+          "backlog_topic": "Major Govt Schemes & Cabinet Approvals — Aug 2026",
+          "backlog_note": "Backlog (Aug 2026): Ministries, outlays, target groups & PM flagship milestones",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.2",
+          "topic": "Ratio, Proportion & Partnership",
+          "subtopics": [
+            "Merging ratios",
+            "Income–Expenditure–Savings",
+            "Capital × Time profit"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U3.1",
+          "topic": "Blood Relations — Family Tree",
+          "subtopics": [
+            "Generation & gender notation",
+            "Pointing-to problems",
+            "Ambiguous gender traps"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Crisp Transitions Between Paragraphs",
+          "title": "SME IPO Reforms: Democratising Capital vs Protecting Small Investors",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 11,
+      "date": "2027-01-07",
+      "weekday": "Thursday",
+      "stage": "Foundation",
+      "theme": "Profit, Loss, Discount & Marked Price · Coded Blood Relations · Reports, Indices & Rankings",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U6",
+          "backlog_topic": "Reports, Indices & Rankings — Aug 2026",
+          "backlog_note": "Backlog (Aug 2026): Publisher, India's rank, global topper & key takeaways",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.3",
+          "topic": "Profit, Loss, Discount & Marked Price",
+          "subtopics": [
+            "CP–MP–SP link",
+            "Dishonest shopkeeper",
+            "Successive discounts"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U3.1",
+          "topic": "Coded Blood Relations",
+          "subtopics": [
+            "Backward-scanning trick",
+            "Generation-gap elimination",
+            "Expression solving"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 360,
+          "word_limit": {
+            "min": 108,
+            "max": 132,
+            "target": 120
+          },
+          "coaching_focus": "Crafting a Sharp 4–6 Word Title",
+          "title": "Independent Directors and Audit Committees as Corporate Gatekeepers",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 12,
+      "date": "2027-01-08",
+      "weekday": "Friday",
+      "stage": "Foundation",
+      "theme": "Simple Interest Fundamentals · Direction & Distance · Appointments, Awards & Summits",
+      "stage_focus": "Core Building Blocks & Daily Habits",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U7",
+          "backlog_topic": "Appointments, Awards & Summits — Aug 2026",
+          "backlog_note": "Backlog (Aug 2026): Key institutional appointments, awards & bilateral MoUs",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.4",
+          "topic": "Simple Interest Fundamentals",
+          "subtopics": [
+            "Installments & principal-rate",
+            "Time doubling tricks",
+            "Combined rates"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U3.2",
+          "topic": "Direction & Distance",
+          "subtopics": [
+            "NESW cancellation trick",
+            "Pythagorean shortest path",
+            "Sunrise/sunset shadow rules"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Avoiding Repetition & Filler Words",
+          "title": "Green Finance and ESG Disclosures: India's Path to Net-Zero by 2070",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 13,
+      "date": "2027-01-09",
+      "weekday": "Saturday",
+      "stage": "Core Mastery",
+      "theme": "Compound Interest & CI–SI Difference · Linear Seating · SEBI Circulars & Consultation Papers",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI Circulars & Consultation Papers — Sep 2026",
+          "backlog_note": "Backlog (Sep 2026): Master circulars (Sep 28, 2026), LODR/ICDR updates & fund governance",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.4",
+          "topic": "Compound Interest & CI–SI Difference",
+          "subtopics": [
+            "Tree & ratio method",
+            "2-yr / 3-yr CI-SI formula",
+            "Half-yearly compounding"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.1",
+          "topic": "Linear Seating — Single Row (North)",
+          "subtopics": [
+            "Definite anchor first",
+            "2-case parallel sketch",
+            "Extreme-end constraints"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Inference Questions vs Fact Questions",
+          "title": "Corporate Debt Markets: Why Indian Firms Still Over-Rely on Bank Credit",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 14,
+      "date": "2027-01-10",
+      "weekday": "Sunday",
+      "stage": "Core Mastery",
+      "theme": "Averages & Weighted Averages · Linear Seating · RBI Monetary, Credit & Forex Updates",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Monetary, Credit & Forex Updates — Sep 2026",
+          "backlog_note": "Backlog (Sep 2026): Forex reserves milestones, Basel III, priority sector & bank norms",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.5",
+          "topic": "Averages & Weighted Averages",
+          "subtopics": [
+            "Deviation method",
+            "Replacement & inclusion",
+            "Consecutive numbers"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.1",
+          "topic": "Linear Seating — Mixed Facing (N/S)",
+          "subtopics": [
+            "Opposite vs same direction",
+            "Uncertain number of persons",
+            "Left/right flip hygiene"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Tone & Attitude Recognition",
+          "title": "AI Governance and Algorithmic Bias in Credit Underwriting",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 15,
+      "date": "2027-01-11",
+      "weekday": "Monday",
+      "stage": "Core Mastery",
+      "theme": "Problems on Ages · Parallel Double Row Seating · NITI Aayog India Electric Mobility Index",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U6",
+          "backlog_topic": "NITI Aayog India Electric Mobility Index (IEMI) & Sep 2026 Reports",
+          "backlog_note": "Backlog (Sep 2026): Sep 2026 NITI Aayog report + global macro forecasts",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.5",
+          "topic": "Problems on Ages",
+          "subtopics": [
+            "Ratio timeline gaps",
+            "Family average age shifts",
+            "Multi-condition equations"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.2",
+          "topic": "Parallel Double Row Seating",
+          "subtopics": [
+            "Facing each other clues",
+            "Diagonal opposite traps",
+            "Row-swap chaining"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Formal Regulatory Tone Polish",
+          "title": "Corporate Governance Failures: Why Ethics Must Outweigh Short-Term Profits",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 16,
+      "date": "2027-01-12",
+      "weekday": "Tuesday",
+      "stage": "Core Mastery",
+      "theme": "Mixtures & Alligations · Circular Seating · Govt Schemes, Taxation & Income-tax Act 2025 Rollout Recap",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U5",
+          "backlog_topic": "Govt Schemes, Taxation & Income-tax Act 2025 Rollout Recap",
+          "backlog_note": "Annual + Backlog: Unified 'Tax Year', Income-tax Rules 2026 & welfare schemes",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.6",
+          "topic": "Mixtures & Alligations",
+          "subtopics": [
+            "Cross-ratio alligation",
+            "Repeated replacement formula",
+            "Two-vessel mixing"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.3",
+          "topic": "Circular Seating — Facing Inside",
+          "subtopics": [
+            "Clockwise/anticlockwise map",
+            "2nd/3rd left fast jump",
+            "Immediate neighbor blocks"
+          ],
+          "difficulty": "beginner",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 350,
+          "word_limit": {
+            "min": 105,
+            "max": 129,
+            "target": 117
+          },
+          "coaching_focus": "Zero Copy-Paste Paraphrasing",
+          "title": "Digital Lending Growth and the Risk of Unregulated App-Based Credit",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 17,
+      "date": "2027-01-13",
+      "weekday": "Wednesday",
+      "stage": "Core Mastery",
+      "theme": "Time & Work (LCM Unit Method) · Circular Seating · International Summits, MoUs & Defence/Space",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U7",
+          "backlog_topic": "International Summits, MoUs & Defence/Space — Sep 2026",
+          "backlog_note": "Backlog (Sep 2026): G20/UNGA/bilateral trade deals & key launches",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.1",
+          "topic": "Time & Work (LCM Unit Method)",
+          "subtopics": [
+            "Efficiency ratios",
+            "Leaving/joining mid-way",
+            "Work & wages"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.3",
+          "topic": "Circular Seating — Mixed In/Out",
+          "subtopics": [
+            "Arrow-coded diagrams",
+            "Vacant seat edge cases",
+            "Eliminating dead cases fast"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Strong Opening Hooks",
+          "title": "Digital Public Infrastructure (UPI, ONDC, Account Aggregator) as India's Growth Engine",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 18,
+      "date": "2027-01-14",
+      "weekday": "Thursday",
+      "stage": "Core Mastery",
+      "theme": "Alternate Days & Group Efficiency · Square & Rectangular Table · SEBI Oct 2026: Closing Auction Session & Derivatives Settlement",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI Oct 2026: Closing Auction Session & Derivatives Settlement",
+          "backlog_note": "Backlog (Oct 2026): Oct 15, 2026 CAS/market timings/derivatives circular + 51 SME proposals",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.1",
+          "topic": "Alternate Days & Group Efficiency",
+          "subtopics": [
+            "Men-Women-Children MDH",
+            "Chain rule",
+            "Negative efficiency"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.4",
+          "topic": "Square & Rectangular Table",
+          "subtopics": [
+            "Corner vs middle rules",
+            "Facing center/outside mix",
+            "Cross-seat counts"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 340,
+          "word_limit": {
+            "min": 101,
+            "max": 125,
+            "target": 113
+          },
+          "coaching_focus": "Maintaining Neutral Third-Person Tone",
+          "title": "India's Transition to Green Bonds and Sovereign Sustainability Financing",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 19,
+      "date": "2027-01-15",
+      "weekday": "Friday",
+      "stage": "Core Mastery",
+      "theme": "Pipes & Cisterns · Floor Puzzle (Single Stack) · RBI Oct 2026 MPC & Inflation Breach Story",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Oct 2026 MPC & Inflation Breach Story",
+          "backlog_note": "Backlog (Oct 2026): Start of tightening (+25 bps), food inflation surge & El Niño risks",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.2",
+          "topic": "Pipes & Cisterns",
+          "subtopics": [
+            "Inlet/outlet LCM",
+            "Leakage rate deduction",
+            "Cyclic valve opening"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.1",
+          "topic": "Floor Puzzle (Single Stack)",
+          "subtopics": [
+            "Bottom-to-top numbering",
+            "Gap = n−1 rule",
+            "Fixed vs relative clues"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Writing Actionable Conclusions",
+          "title": "Cybersecurity and Deepfakes: New Frontiers in Investor Protection",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 20,
+      "date": "2027-01-16",
+      "weekday": "Saturday",
+      "stage": "Core Mastery",
+      "theme": "Time, Speed & Distance Core · Floor + Flat Hybrid Puzzle · IRDAI, PFRDA",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U3",
+          "backlog_topic": "IRDAI, PFRDA (NPS/UPS) & IBBI Updates — Aug–Oct 2026",
+          "backlog_note": "Backlog (Q2–Q3 FY27): Insurance reforms, pension portability & IBC updates",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.3",
+          "topic": "Time, Speed & Distance Core",
+          "subtopics": [
+            "Proportionality (D=ST)",
+            "Average speed traps",
+            "Stoppage & early/late"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.1",
+          "topic": "Floor + Flat Hybrid Puzzle",
+          "subtopics": [
+            "Grid (Floor × Flat A/B)",
+            "North-east/south-west flats",
+            "Simultaneous elimination"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Concise 35–50 Word Precision",
+          "title": "Carbon Border Taxes and Export Competitiveness for Developing Economies",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 21,
+      "date": "2027-01-17",
+      "weekday": "Sunday",
+      "stage": "Core Mastery",
+      "theme": "Relative Speed & Races · Box & Stack Puzzles · Macro Indicators: GST, FDI, IIP, Core Sector & Trade Deficit",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Macro Indicators: GST, FDI, IIP, Core Sector & Trade Deficit (Q2–Q3 FY27)",
+          "backlog_note": "Backlog (Aug–Oct 2026): Trend directions, record highs & export-import drivers",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.3",
+          "topic": "Relative Speed & Races",
+          "subtopics": [
+            "Chasing & meeting",
+            "Head start / beat by x m",
+            "Circular track meets"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.2",
+          "topic": "Box & Stack Puzzles",
+          "subtopics": [
+            "Relative anchor chains",
+            "Top/bottom cap counts",
+            "Color/item pairing"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Synthesizing Across Paragraphs",
+          "title": "Evolution of Mutual Funds and Passive Index Investing in India",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 22,
+      "date": "2027-01-18",
+      "weekday": "Monday",
+      "stage": "Core Mastery",
+      "theme": "Problems on Trains · Day & Month Scheduling Puzzles · Reports, Indices & Rankings",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U6",
+          "backlog_topic": "Reports, Indices & Rankings — Oct 2026",
+          "backlog_note": "Backlog (Oct 2026): IMF WEO / World Bank / Global rankings & India's GDP projections",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.4",
+          "topic": "Problems on Trains",
+          "subtopics": [
+            "Crossing pole vs platform",
+            "Opposite/same direction",
+            "Length extraction"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.3",
+          "topic": "Day & Month Scheduling Puzzles",
+          "subtopics": [
+            "30/31-day anchor flags",
+            "Two-dates per month grid",
+            "Gap between events"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Economic Cause–Effect Logic",
+          "title": "Women's Workforce Participation: Unlocking India's Demographic Dividend",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 23,
+      "date": "2027-01-19",
+      "weekday": "Tuesday",
+      "stage": "Core Mastery",
+      "theme": "Boats & Streams · Year / Age Base-Year Puzzles · Nobel Prizes 2026",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U7",
+          "backlog_topic": "Nobel Prizes 2026 (esp. Economics!) & Major Oct 2026 Awards",
+          "backlog_note": "Backlog (Oct 2026): Economic Sciences laureates, themes & key global awards",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U4.4",
+          "topic": "Boats & Streams",
+          "subtopics": [
+            "u+v / u-v pairs",
+            "Upstream-downstream ratio",
+            "Round-trip total time"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.3",
+          "topic": "Year / Age Base-Year Puzzles",
+          "subtopics": [
+            "Base-year subtraction first",
+            "Descending age order",
+            "Exact-gap matching"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 360,
+          "word_limit": {
+            "min": 108,
+            "max": 132,
+            "target": 120
+          },
+          "coaching_focus": "Handling Statistics Without Losing Core Idea",
+          "title": "Why India Revised Its CPI and WPI Base Years in 2026",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 24,
+      "date": "2027-01-20",
+      "weekday": "Wednesday",
+      "stage": "Core Mastery",
+      "theme": "Tabular Data Interpretation · Comparison & Ranking Puzzles · SEBI Nov 2026: KYC for PROI, Settlement Regs & IOSCO Roundtable",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI Nov 2026: KYC for PROI, Settlement Regs & IOSCO Roundtable",
+          "backlog_note": "Backlog (Nov 2026): Nov 4 KYC, Nov 6 Settlement Regs 2026, Nov 19 IOSCO APRC Mumbai",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.1",
+          "topic": "Tabular Data Interpretation — I",
+          "subtopics": [
+            "Percentage share & growth",
+            "Row/column ratios",
+            "Fast averaging"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.4",
+          "topic": "Comparison & Ranking Puzzles",
+          "subtopics": [
+            "Height/weight/marks chains",
+            "Second-highest/lowest locks",
+            "Unknown value bounds"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Comparative Framing (Global vs India)",
+          "title": "De-dollarisation and the Internationalisation of the Indian Rupee",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 25,
+      "date": "2027-01-21",
+      "weekday": "Thursday",
+      "stage": "Core Mastery",
+      "theme": "Tabular DI · Category / Department / Variable Puzzles · RBI Nov 2026 Governor's Briefings & Financial Markets",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Nov 2026 Governor's Briefings & Financial Markets",
+          "backlog_note": "Backlog (Nov 2026): Nov 23 PDAI seminar, bank MD/CEO meet & liquidity actions",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.1",
+          "topic": "Tabular DI — Missing Data",
+          "subtopics": [
+            "Deducing blanks from totals",
+            "Multi-year CAGR/change",
+            "Conditional sums"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.4",
+          "topic": "Category / Department / Variable Puzzles",
+          "subtopics": [
+            "Matrix column headers",
+            "Min-max per group rule",
+            "Negative clue elimination"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 360,
+          "word_limit": {
+            "min": 108,
+            "max": 132,
+            "target": 120
+          },
+          "coaching_focus": "Compressing Multi-Paragraph Editorials",
+          "title": "Algorithmic Trading: Liquidity Gains Versus Flash-Crash Vulnerabilities",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 26,
+      "date": "2027-01-22",
+      "weekday": "Friday",
+      "stage": "Core Mastery",
+      "theme": "Bar Graph DI · Hybrid Seating + Variable (Blood/City) · IFSCA",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U3",
+          "backlog_topic": "IFSCA (GIFT City), NABARD, SIDBI, NHB & EXIM Bank Updates",
+          "backlog_note": "Backlog (Sep–Nov 2026): Development bank schemes, refinancing & GIFT City milestones",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.2",
+          "topic": "Bar Graph DI",
+          "subtopics": [
+            "Clustered & stacked bars",
+            "Difference vs % more",
+            "Year-on-year spikes"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.4",
+          "topic": "Hybrid Seating + Variable (Blood/City)",
+          "subtopics": [
+            "Linking family tree to table",
+            "Dual-layer clue triage",
+            "When to skip in exam"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Precision Under 25-Minute Pressure",
+          "title": "Union Budget Discipline: Why Fiscal Consolidation Matters for Sovereign Credit",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 27,
+      "date": "2027-01-23",
+      "weekday": "Saturday",
+      "stage": "Core Mastery",
+      "theme": "Line Graph DI · Machine Input-Output · Govt Schemes & Labour/Skilling Updates",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U5",
+          "backlog_topic": "Govt Schemes & Labour/Skilling Updates — Oct–Nov 2026",
+          "backlog_note": "Backlog (Oct–Nov 2026): PMKVY, PM Vishwakarma, PM-KISAN, PMAY & Digital India milestones",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.2",
+          "topic": "Line Graph DI",
+          "subtopics": [
+            "Slope & percentage growth",
+            "Two-series crossover",
+            "Income–Profit line"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.1",
+          "topic": "Machine Input-Output — Word/Number Shifting",
+          "subtopics": [
+            "Step-by-step pattern diff",
+            "Auto-arrangement skips",
+            "Reverse-step impossibility"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Vocabulary-in-Context Explanations",
+          "title": "Financial Literacy Gaps Among First-Time Investors in Tier-2/3 Cities",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 28,
+      "date": "2027-01-24",
+      "weekday": "Sunday",
+      "stage": "Core Mastery",
+      "theme": "Pie Chart DI (Single & Dual) · Machine Input-Output · Major Summits",
+      "stage_focus": "High-Weight Exam Patterns & Backlog Sweep",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U7",
+          "backlog_topic": "Major Summits (COP/BRICS/ASEAN/G20) & Nov 2026 Appointments",
+          "backlog_note": "Backlog (Nov 2026): Climate finance pledges, host cities & new chiefs",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.3",
+          "topic": "Pie Chart DI (Single & Dual)",
+          "subtopics": [
+            "Degrees ↔ % conversion",
+            "Total-scaling traps",
+            "Ratio across pies"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.1",
+          "topic": "Machine Input-Output — Arithmetic/New Pattern",
+          "subtopics": [
+            "Digit-sum/box operations",
+            "Odd/even step splits",
+            "Final-step shortcuts"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Evaluating Counter-Views in Text",
+          "title": "NBFC Regulation: Scale-Based Frameworks After Past Liquidity Crises",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 29,
+      "date": "2027-01-25",
+      "weekday": "Monday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Mixed Graph DI (Pie + Table / Bar + Line) · Reasoning Data Sufficiency · SEBI Dec 2026 Deep-Dive: Merchant Bankers, Clearing Corps & Warnings",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "SEBI Dec 2026 Deep-Dive: Merchant Bankers, Clearing Corps & Warnings",
+          "backlog_note": "Backlog (Dec 2026): Dec 9 Merchant Banker timeline, fractional real estate caution, UPSI PAN freeze proposal",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.3",
+          "topic": "Mixed Graph DI (Pie + Table / Bar + Line)",
+          "subtopics": [
+            "Cross-referencing datasets",
+            "Ratio-split subtotals",
+            "Weighted shares"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.2",
+          "topic": "Reasoning Data Sufficiency — 2 Statements",
+          "subtopics": [
+            "Seating/BR/Order DS",
+            "Unique position test",
+            "Avoiding over-solving"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Multi-Stakeholder Analysis",
+          "title": "Social Media Finfluencers: Innovation in Awareness or Threat to Market Integrity?",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 30,
+      "date": "2027-01-26",
+      "weekday": "Tuesday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Caselet DI · Reasoning Data Sufficiency · RBI Dec 2026 Bulletin, 34th FSDC Sub-Committee & MSME Outreach",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "RBI Dec 2026 Bulletin, 34th FSDC Sub-Committee & MSME Outreach",
+          "backlog_note": "Backlog (Dec 2026): Dec 17 MSME interaction, Dec 21 FSDC risks, Dec 24 RBI Bulletin",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.4",
+          "topic": "Caselet DI — Arithmetic Story Sets",
+          "subtopics": [
+            "Translating text to matrix",
+            "Profit/CI embedded sets",
+            "Time-saving tables"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.2",
+          "topic": "Reasoning Data Sufficiency — 3 Statements",
+          "subtopics": [
+            "Minimal pair elimination",
+            "Redundancy traps",
+            "Possibility checks"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 350,
+          "word_limit": {
+            "min": 105,
+            "max": 129,
+            "target": 117
+          },
+          "coaching_focus": "Tight Grammar & Connector Flow",
+          "title": "Pension Adequacy in an Ageing India: Role of NPS and Long-Term Investing",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 31,
+      "date": "2027-01-27",
+      "weekday": "Wednesday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Caselet DI · Critical Reasoning · Global Central Banks & Geopolitical Markets",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Global Central Banks & Geopolitical Markets (Late 2026)",
+          "backlog_note": "Fresh + Backlog: US Fed/ECB/BoJ rate moves, crude oil, rupee & gold trends",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.4",
+          "topic": "Caselet DI — Venn Diagram Sets",
+          "subtopics": [
+            "2-set & 3-set overlap",
+            "'Only A' vs 'At least 2'",
+            "Percentage constraints"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.3",
+          "topic": "Critical Reasoning — Statement & Assumption",
+          "subtopics": [
+            "Implicit vs explicit test",
+            "Negation test",
+            "Avoiding extreme words"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Sharp Sub-Arguments & Evidence",
+          "title": "Climate Shocks and Agricultural Inflation: Policy Imperatives Beyond Monetary Tightening",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 32,
+      "date": "2027-01-28",
+      "weekday": "Thursday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Data Sufficiency · Critical Reasoning · Year-End Review 2026: Top Finance & Corporate Affairs Milestones",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U5",
+          "backlog_topic": "Year-End Review 2026: Top Finance & Corporate Affairs Milestones",
+          "backlog_note": "Backlog (Dec 2026): PIB Year-End summaries for MoF, MCA, Commerce & MeitY",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.5",
+          "topic": "Data Sufficiency — 2 Statements",
+          "subtopics": [
+            "Answerability without solving",
+            "Unique value vs yes/no",
+            "Redundant statement traps"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.3",
+          "topic": "Critical Reasoning — Inference & Conclusion",
+          "subtopics": [
+            "100% text-grounded filter",
+            "Outside-knowledge trap",
+            "Regulatory memo stems"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 350,
+          "word_limit": {
+            "min": 105,
+            "max": 129,
+            "target": 117
+          },
+          "coaching_focus": "Timed Drill #1 (15 min)",
+          "title": "Fintech Partnerships with Legacy Banks: Collaboration Replacing Disruption",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 33,
+      "date": "2027-01-29",
+      "weekday": "Friday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Data Sufficiency · Course of Action & Cause–Effect · Fresh Jan 2027 Tracker + Jan 29 Detailed Notification Watch",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "Fresh Jan 2027 Tracker + Jan 29 Detailed Notification Watch",
+          "backlog_note": "Live Fresh Track: Track live Jan 2027 SEBI/RBI circulars + notification milestones",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.5",
+          "topic": "Data Sufficiency — 3 Statements",
+          "subtopics": [
+            "Combining minimal pairs",
+            "Either-or elimination",
+            "Arithmetic DS drills"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.4",
+          "topic": "Course of Action & Cause–Effect",
+          "subtopics": [
+            "Practicality & authority check",
+            "Immediate vs long-term fix",
+            "Common-cause trap"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Exam-Ready Polish (Active Voice)",
+          "title": "Role of Regulators like SEBI and RBI in Building Global Trust in Indian Markets",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 34,
+      "date": "2027-01-30",
+      "weekday": "Saturday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Permutation & Combination · Uncertain Linear & Circular Puzzles · Pre-Budget Briefing: Fiscal Terms, Deficits & Capital Expenditure",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Pre-Budget Briefing: Fiscal Terms, Deficits & Capital Expenditure",
+          "backlog_note": "Static + Fresh: Revenue vs Fiscal vs Primary deficit, Debt-to-GDP, disinvestment",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U6.1",
+          "topic": "Permutation & Combination",
+          "subtopics": [
+            "Fundamental counting",
+            "Arrangements with restrictions",
+            "Selections & committees"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.1",
+          "topic": "Uncertain Linear & Circular Puzzles",
+          "subtopics": [
+            "Exact headcount closure",
+            "Boundary overlaps",
+            "Counting from known ends"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Timed Drill #1 (20 min)",
+          "title": "Sovereign Wealth & Pension Capital in Infrastructure Financing",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 35,
+      "date": "2027-01-31",
+      "weekday": "Sunday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Probability · Dual-Variable Floor & Box Marathon · Economic Survey 2026–27 Preview / Live Key Takeaways",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Economic Survey 2026–27 Preview / Live Key Takeaways",
+          "backlog_note": "Live Fresh Track (Late Jan 2027): Growth themes, inflation, jobs, AI & capital markets",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U6.2",
+          "topic": "Probability",
+          "subtopics": [
+            "Cards, dice & coins",
+            "Ball-draw without replacement",
+            "At least one (1 − complement)"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.1",
+          "topic": "Dual-Variable Floor & Box Marathon",
+          "subtopics": [
+            "Speed table layout",
+            "Case pruning in 20 sec",
+            "3-clue verification"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Timed Drill #2 (20 min)",
+          "title": "Shadow Banking Risks in a High-Interest-Rate Global Environment",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 36,
+      "date": "2027-02-01",
+      "weekday": "Monday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Mensuration 2D · Tricky Syllogism + Coded Inequality Combo · Union Budget 2027–28 Special Story Capsule",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U4",
+          "backlog_topic": "Union Budget 2027–28 Special Story Capsule (Feb 1 Watch!)",
+          "backlog_note": "Live Fresh Track: Flagship allocations, tax changes, capex, deficit target & SEBI/market proposals",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U6.3",
+          "topic": "Mensuration 2D",
+          "subtopics": [
+            "Area & perimeter ratios",
+            "Circle/sector/pathway",
+            "Wire re-bending invariants"
+          ],
+          "difficulty": "intermediate",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.2",
+          "topic": "Tricky Syllogism + Coded Inequality Combo",
+          "subtopics": [
+            "Negation & only-a-few traps",
+            "Speed accuracy drill",
+            "Zero silly flips"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Full Timed Simulation #1 (25 min)",
+          "title": "India's MSME Credit Gap: Can Fintech and Capital Markets Bridge It?",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 37,
+      "date": "2027-02-02",
+      "weekday": "Tuesday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Mensuration 3D · Strengthening & Weakening Arguments · Feb 2027 RBI MPC Policy Watch & Rate Comparison",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "Feb 2027 RBI MPC Policy Watch & Rate Comparison",
+          "backlog_note": "Live Fresh Track: Compare Dec 2026 vs Feb 2027 Repo/SDF/MSF/CRR/GDP/CPI forecasts",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U6.3",
+          "topic": "Mensuration 3D",
+          "subtopics": [
+            "Cube/cuboid/cylinder/cone/sphere",
+            "Melting & recasting",
+            "Painted faces & hollow"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.3",
+          "topic": "Strengthening & Weakening Arguments",
+          "subtopics": [
+            "Economic/SEBI scenario stems",
+            "Fact vs opinion split",
+            "Hidden premise attack"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 340,
+          "word_limit": {
+            "min": 101,
+            "max": 125,
+            "target": 113
+          },
+          "coaching_focus": "Timed Drill #2 (15 min)",
+          "title": "Global Trade Fragmentation and Friend-Shoring Risks for Developing Nations",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 38,
+      "date": "2027-02-03",
+      "weekday": "Wednesday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "SEBI Special: Financial Market DI · New-Pattern Coding + Alphanumeric Traps · Consolidated Indices & Rankings Mega-Story",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U6",
+          "backlog_topic": "Consolidated Indices & Rankings Mega-Story (Aug 2026–Jan 2027)",
+          "backlog_note": "Revision Story: Cluster 10+ top ranks into one memorable Hinglish journey",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.1",
+          "topic": "SEBI Special: Financial Market DI",
+          "subtopics": [
+            "Market-cap/NAV/AUM tables",
+            "Bond yield/coupon math",
+            "Basis points (bps) drills"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U2.3",
+          "topic": "New-Pattern Coding + Alphanumeric Traps",
+          "subtopics": [
+            "Multi-rule conditional coding",
+            "Step-based series",
+            "Time-box mastery"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Full Timed Simulation #2 (25 min)",
+          "title": "Geopolitical Volatility and Supply Chain Resilience: Lessons for India",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 39,
+      "date": "2027-02-04",
+      "weekday": "Thursday",
+      "stage": "Advanced & Regulatory Depth",
+      "theme": "Commercial Arithmetic Mixed Drill · High-Yield SEBI Puzzle Triage Drill · Consolidated Schemes Mega-Story",
+      "stage_focus": "Multi-Step Traps, DI, Puzzles & Live Budget/MPC",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U5",
+          "backlog_topic": "Consolidated Schemes Mega-Story (Ministries + Outlays + Years)",
+          "backlog_note": "Revision Story: Group all finance/welfare/MSME/skilling schemes by theme",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 6,
+          "cumulative_revision_mcqs": 4,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.3",
+          "topic": "Commercial Arithmetic Mixed Drill",
+          "subtopics": [
+            "PL + SI/CI + Mixture combos",
+            "Multi-statement word problems",
+            "Trap-option elimination"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.4",
+          "topic": "High-Yield SEBI Puzzle Triage Drill",
+          "subtopics": [
+            "Choosing 2 fastest puzzles first",
+            "4-min cap per 5Q set",
+            "Accuracy ≥ 90%"
+          ],
+          "difficulty": "advanced",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 9,
+          "cumulative_revision_questions": 6,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 350,
+          "word_limit": {
+            "min": 105,
+            "max": 129,
+            "target": 117
+          },
+          "coaching_focus": "Timed Drill #3 (15 min)",
+          "title": "Strengthening Municipal Bond Markets to Finance Urban Infrastructure",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 40,
+      "date": "2027-02-05",
+      "weekday": "Friday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Revision Mock I · Revision Mock I · Mega Revision I: Every SEBI Decision",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "Mega Revision I: Every SEBI Decision (Mar 2026–Feb 2027)",
+          "backlog_note": "Revision Story: Timeline story connecting MF Regs → CAS → KYC → 216th Board",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U1.1",
+          "topic": "Revision Mock I — Speed & Series",
+          "subtopics": [
+            "Timed 15Q Speed + Series + Quad",
+            "Sub-35s per Q pacing",
+            "Error log cleanup"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U1.1",
+          "topic": "Revision Mock I — Misc Speed Boosters",
+          "subtopics": [
+            "Inequality, Syllogism, Coding, BR, Dir",
+            "Sub-30s target per Q",
+            "Error audit"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Full Timed Simulation #3 (25 min)",
+          "title": "Financial Inclusion Beyond Bank Accounts: Moving from Access to Actual Wealth Creation",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 41,
+      "date": "2027-02-06",
+      "weekday": "Saturday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Revision Mock II · Revision Mock II · Mega Revision II: RBI, Inflation, Base Years & 16th FC",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U2",
+          "backlog_topic": "Mega Revision II: RBI, Inflation, Base Years & 16th FC",
+          "backlog_note": "Revision Story: One connected story of India's macro architecture in 2026–27",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U3.1",
+          "topic": "Revision Mock II — Arithmetic Sprint",
+          "subtopics": [
+            "All U3 & U4 high-weight patterns",
+            "Shortcut stress-test",
+            "Skip/attempt triage"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U4.1",
+          "topic": "Revision Mock II — Seating Marathon",
+          "subtopics": [
+            "Linear, Parallel, Circular, Square",
+            "Clean rough-sheet layout",
+            "Zero direction slips"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Timed Drill #3 (20 min)",
+          "title": "CBDC (e-Rupee) vs UPI: Complementary Tools or Redundant Overlap?",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 42,
+      "date": "2027-02-07",
+      "weekday": "Sunday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Revision Mock III · Revision Mock III · Mega Revision III: Other Regulators, Banks & International Bodies",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U3",
+          "backlog_topic": "Mega Revision III: Other Regulators, Banks & International Bodies",
+          "backlog_note": "Revision Story: IRDAI/PFRDA/IBBI/IFSCA/NABARD/SIDBI/IMF/WB/IOSCO",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.1",
+          "topic": "Revision Mock III — DI & Caselet Sprint",
+          "subtopics": [
+            "Mixed Table/Pie/Caselet sets",
+            "Mental approximation under pressure",
+            "Zero silly errors"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.1",
+          "topic": "Revision Mock III — Puzzle Sprint",
+          "subtopics": [
+            "Floor-Flat, Box, Month-Date, Year",
+            "Fastest-clue entry",
+            "Skip-discipline"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "rc",
+          "syllabus_ref": "DE-R",
+          "marks": 40,
+          "time_minutes": 20,
+          "num_questions": 5,
+          "word_limit": {
+            "min": 150,
+            "max": 300,
+            "target": 225,
+            "per_question": "30-55 words"
+          },
+          "coaching_focus": "Final Exam-Exact RC (18 min)",
+          "title": "Geoeconomics, Energy Transition and India's Strategic Resilience",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 43,
+      "date": "2027-02-08",
+      "weekday": "Monday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Revision Mock IV · Revision Mock IV · Mega Revision IV: Appointments, Nobel/Awards, Summits & Days",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U7",
+          "backlog_topic": "Mega Revision IV: Appointments, Nobel/Awards, Summits & Days",
+          "backlog_note": "Revision Story: High-yield names, host countries & themes",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U6.1",
+          "topic": "Revision Mock IV — Modern Math & DS",
+          "subtopics": [
+            "P&C + Probability + 2D/3D + DS",
+            "Formula lock-in",
+            "Q1 vs Q2 speed check"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.1",
+          "topic": "Revision Mock IV — Input-Output, DS & CR",
+          "subtopics": [
+            "Advanced Phase I discriminators",
+            "Negation/inference polish",
+            "Elimination speed"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Full Timed Simulation #4 (25 min)",
+          "title": "Data Privacy vs Innovation: Striking the Right Balance in a Digital Economy",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 44,
+      "date": "2027-02-09",
+      "weekday": "Tuesday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Full Phase I Paper 1 Quant Simulation · Full Phase I Paper 1 Reasoning Sim · Static Finance Rapid Fire + Full 10Q GA Simulation",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U8",
+          "backlog_topic": "Static Finance Rapid Fire + Full 10Q GA Simulation",
+          "backlog_note": "Revision Drill: Acts, HQs, committees, capital-market acronyms",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.5",
+          "topic": "Full Phase I Paper 1 Quant Simulation — I",
+          "subtopics": [
+            "Balanced 15Q exam-exact mix",
+            "Target 12+/15 in 15 min",
+            "Weak-area patch"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U5.4",
+          "topic": "Full Phase I Paper 1 Reasoning Sim — I",
+          "subtopics": [
+            "Balanced 15Q exam-exact mix",
+            "Target 13+/15 in 15 min",
+            "Final trap check"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "precis",
+          "syllabus_ref": "DE-P",
+          "marks": 30,
+          "time_minutes": 15,
+          "passage_approx_words": 350,
+          "word_limit": {
+            "min": 105,
+            "max": 129,
+            "target": 117
+          },
+          "coaching_focus": "Final Exam-Exact Précis (14 min)",
+          "title": "Regulatory Sandboxes: Testing Financial Innovation Without Compromising Stability",
+          "title_required": true,
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    },
+    {
+      "day": 45,
+      "date": "2027-02-10",
+      "weekday": "Wednesday",
+      "stage": "Integrated Revision & Exam Drills",
+      "theme": "Final Quant Lock-In & Calm Drill · Final Reasoning Lock-In & Calm Drill · Final GA Master Recall: Top 30 Ultra-Probable Facts",
+      "stage_focus": "Full Simulations & High-Yield Lock-In",
+      "estimated_minutes": 125,
+      "modules": {
+        "ga": {
+          "syllabus_ref": "GA-U1",
+          "backlog_topic": "Final GA Master Recall: Top 30 Ultra-Probable Facts",
+          "backlog_note": "Final Lock-In: Calm Hinglish wrap-up story + final fresh news check",
+          "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
+          "format": "hinglish_roman_story_capsule",
+          "mcq_count": 10,
+          "new_mcqs": 4,
+          "cumulative_revision_mcqs": 6,
+          "estimated_minutes": 25
+        },
+        "quant": {
+          "syllabus_ref": "QA-U5.5",
+          "topic": "Final Quant Lock-In & Calm Drill",
+          "subtopics": [
+            "High-probability PYQ templates",
+            "Fraction/Square/Cube recall",
+            "Zero burnout confidence run"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "reasoning": {
+          "syllabus_ref": "RE-U6.3",
+          "topic": "Final Reasoning Lock-In & Calm Drill",
+          "subtopics": [
+            "Confidence set + rule flashcards",
+            "Rough-sheet strategy",
+            "Exam-day readiness"
+          ],
+          "difficulty": "revision",
+          "mode": "quiz_only_no_lesson",
+          "total_questions": 15,
+          "new_questions": 0,
+          "cumulative_revision_questions": 15,
+          "dual_solution_required": [
+            "shortcut_method",
+            "detailed_explanation"
+          ],
+          "estimated_minutes": 30
+        },
+        "descriptive_english": {
+          "task_type": "essay",
+          "syllabus_ref": "DE-E",
+          "marks": 30,
+          "time_minutes": 25,
+          "word_limit": {
+            "min": 220,
+            "max": 280,
+            "target": 250
+          },
+          "coaching_focus": "Final Confidence Essay (22 min)",
+          "title": "Viksit Bharat @2047: The Role of Deep, Transparent Capital Markets",
+          "evaluator_persona": "Strict 20-Year SEBI Grade A Management & English Mentor",
+          "estimated_minutes": 40
+        }
+      }
+    }
+  ]
+}

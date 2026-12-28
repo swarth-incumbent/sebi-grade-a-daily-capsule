@@ -1,0 +1,266 @@
+#!/usr/bin/env python3
+"""
+Zero-Cost Daily Content Pipeline for SEBI Grade A Master Prep PWA.
+1. Reads syllabus_p1_desc.md + plan_45d_p1_desc.json
+2. Pulls real last-24h finance/regulatory items from free official RSS feeds (RBI, SEBI, PIB, Economy)
+3. Calls Google Gemini Free Tier API in focused small batches:
+   - Batch 1: Hinglish (Roman script) GA Story Capsule + Fact-Lock + 10 cumulative MCQs
+   - Batch 2: 15 Quant Qs (new + cumulative Day 1..N-1) with Shortcut + Detailed solutions
+   - Batch 3: 15 Reasoning Qs (new + cumulative Day 1..N-1) with Shortcut + Detailed solutions
+   - Batch 4: Phase II Paper 1 Descriptive English prompt/passage + Model Answer
+4. Validates output via validate_questions.py and saves data/days/day-XX.json
+
+Requires env var: GEMINI_API_KEY (free key from Google AI Studio)
+Uses only Python stdlib — zero pip install overhead in GitHub Actions!
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PLAN_PATH = ROOT / "plan_45d_p1_desc.json"
+SYLLABUS_PATH = ROOT / "syllabus_p1_desc.md"
+DAYS_DIR = ROOT / "data" / "days"
+
+RSS_FEEDS = [
+    ("RBI Press", "https://rbi.org.in/pressreleases_rss.xml"),
+    ("RBI Notifications", "https://rbi.org.in/notifications_rss.xml"),
+    ("SEBI News", "https://www.sebi.gov.in/sebirss.xml"),
+    ("PIB Finance", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("ET Markets", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"),
+]
+
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+
+def fetch_rss_items(max_per_feed: int = 5) -> list[dict]:
+    items = []
+    headers = {"User-Agent": "Mozilla/5.0 (SEBI-Grade-A-Study-Bot/1.0)"}
+    for source, url in RSS_FEEDS:
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+            for item in root.findall(".//item")[:max_per_feed]:
+                title = (item.findtext("title") or "").strip()
+                pub = (item.findtext("pubDate") or "").strip()
+                desc = re.sub(r"<[^>]+>", "", (item.findtext("description") or "")).strip()[:220]
+                if title:
+                    items.append({"source": source, "date": pub[:16], "title": title, "summary": desc})
+        except Exception as exc:
+            print(f"[warn] RSS {source} skipped: {exc}", file=sys.stderr)
+    return items[:18]
+
+def call_gemini_json(prompt: str, api_key: str, retries: int = 3) -> dict:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={api_key}"
+    payload = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json"},
+    }).encode("utf-8")
+
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=payload,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            text = body["candidates"][0]["content"]["parts"][0]["text"]
+            text = re.sub(r"^```json\s*|\s*```$", "", text.strip(), flags=re.I)
+            return json.loads(text)
+        except Exception as exc:
+            print(f"[warn] Gemini attempt {attempt}/{retries} failed: {exc}", file=sys.stderr)
+            if attempt == retries:
+                raise
+            time.sleep(4 * attempt)
+    raise RuntimeError("Unreachable")
+
+def prior_topics_summary(plan: dict, day_num: int, section: str) -> str:
+    if day_num <= 1:
+        return "None (Day 1 — 100% new questions)."
+    lines = []
+    for d in plan["days"][: day_num - 1]:
+        m = d["modules"][section]
+        label = m.get("topic") or m.get("backlog_topic")
+        lines.append(f"Day {d['day']} ({m['syllabus_ref']}): {label}")
+    return "\n".join(lines[-20:])
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--day", type=int, help="Day number (1..45). Defaults to today's scheduled day.")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing JSON file.")
+    args = parser.parse_args()
+
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        print("Error: GEMINI_API_KEY environment variable is not set.", file=sys.stderr)
+        sys.exit(1)
+
+    plan = json.loads(PLAN_PATH.read_text(encoding="utf-8"))
+    if args.day:
+        day_num = args.day
+    else:
+        today_iso = dt.date.today().isoformat()
+        match = next((d["day"] for d in plan["days"] if d["date"] == today_iso), None)
+        if match:
+            day_num = match
+        else:
+            # Default to next missing day
+            existing = {int(p.stem.split("-")[1]) for p in DAYS_DIR.glob("day-*.json")}
+            day_num = next((d["day"] for d in plan["days"] if d["day"] not in existing), 45)
+
+    out_path = DAYS_DIR / f"day-{day_num:02d}.json"
+    if out_path.exists() and not args.force:
+        print(f"{out_path.name} already exists (use --force to regenerate).")
+        return
+
+    day_meta = next(d for d in plan["days"] if d["day"] == day_num)
+    rss_items = fetch_rss_items()
+    rss_blob = json.dumps(rss_items, ensure_ascii=False, indent=2) if rss_items else "No live RSS items reachable today — focus deeply on verified backlog topic."
+
+    print(f"Generating Day {day_num} ({day_meta['date']}) with {len(rss_items)} RSS items...")
+
+    # Batch 1: GA Hinglish Story Capsule + Fact-Lock + 10 MCQs
+    ga_m = day_meta["modules"]["ga"]
+    ga_prompt = f"""You are a 20-year SEBI Grade A faculty expert creating Day {day_num} General Awareness Capsule.
+Target Backlog Topic: {ga_m['backlog_topic']} ({ga_m['syllabus_ref']})
+Context Note: {ga_m['backlog_note']}
+Fresh Last-24h Official RSS Items (pick only SEBI/RBI/Economy/Finance-relevant ones):
+{rss_blob}
+Previous Days Covered (include {ga_m['cumulative_revision_mcqs']} cumulative revision MCQs from these):
+{prior_topics_summary(plan, day_num, 'ga')}
+
+STRICT STYLE RULE:
+- Write the story in NATURAL, VIVID, MEMORABLE **Hinglish in Roman script** (mix of Hindi + English, e.g., "Mumbai ke BKC office mein subah-subah jab Tuhin Kanta Pandey ne table pe file rakhi...").
+- Wrap exact exam numbers/dates/names inside ==double equals== so the UI highlights them automatically!
+- Follow the story with exact English bullets in fact_lock.
+- Never invent fake circular numbers or fake statistics. If referencing an uncertain RSS item, stick strictly to the RSS summary.
+
+Return ONLY valid JSON:
+{{
+  "story_title": "<catchy headline>",
+  "story_subtitle": "<1-line summary of fresh + backlog weave>",
+  "story_scenes": [
+    {{"label": "Scene 1 · ...", "paragraphs": ["...", "..."]}},
+    {{"label": "Scene 2 · ...", "paragraphs": ["...", "..."]}},
+    {{"label": "Scene 3 · ...", "paragraphs": ["...", "..."]}}
+  ],
+  "fresh_wire": [
+    {{"date": "...", "source": "...", "title": "...", "sebi_angle": "<why SEBI may ask this>"}}
+  ],
+  "fact_lock": [
+    {{"tag": "SEBI|RBI|MACRO|SCHEME|REPORT|STATIC", "text": "<crisp exact fact in English>"}}
+  ],
+  "mcqs": [
+    {{
+      "id": "ga{day_num}_1",
+      "syllabus_ref": "GA-U1",
+      "origin": "new|revision",
+      "source_day": <int>,
+      "difficulty": "easy|moderate|hard",
+      "question": "...",
+      "options": ["...", "...", "...", "...", "..."],
+      "correct_index": <0-4>,
+      "explanation": "..."
+    }}
+  ]
+}}
+Generate EXACTLY 10 MCQs ({ga_m['new_mcqs']} origin='new', {ga_m['cumulative_revision_mcqs']} origin='revision')."""
+    ga_data = call_gemini_json(ga_prompt, api_key)
+
+    # Batch 2 & 3: Quant & Reasoning (15 Qs each, dual solutions, solve-first)
+    def gen_quiz_batch(section: str) -> dict:
+        m = day_meta["modules"][section]
+        prompt = f"""You are a senior SEBI Grade A Phase I Paper 1 question setter.
+Section: {section.upper()} | Day {day_num}
+Today's Topic: {m['topic']} ({m['syllabus_ref']})
+Subtopics: {', '.join(m['subtopics'])} | Difficulty: {m['difficulty']}
+Split: EXACTLY {m['new_questions']} origin='new' questions from today's topic + {m['cumulative_revision_questions']} origin='revision' questions from previous days:
+{prior_topics_summary(plan, day_num, section)}
+
+ACCURACY GUARANTEE (CRITICAL):
+- Solve every single question step-by-step internally BEFORE locking options.
+- All 5 options MUST be distinct and mathematically/logically unambiguous.
+- Double-check that options[correct_index] EXACTLY matches your detailed_explanation final result.
+- Include BOTH methodologies for every single question (no pre-reading lesson needed):
+  1. "shortcut_method": fastest exam trick / elimination / mental math / diagram rule (<= 3 lines).
+  2. "detailed_explanation": complete step-by-step conceptual derivation from scratch.
+
+Return ONLY valid JSON:
+{{
+  "questions": [
+    {{
+      "id": "{section[0]}{day_num}_1",
+      "syllabus_ref": "{m['syllabus_ref']}",
+      "origin": "new|revision",
+      "source_day": <int>,
+      "difficulty": "moderate",
+      "question": "...",
+      "options": ["...", "...", "...", "...", "..."],
+      "correct_index": <0-4>,
+      "shortcut_method": "...",
+      "detailed_explanation": "..."
+    }}
+  ]
+}}
+Generate EXACTLY 15 questions."""
+        return call_gemini_json(prompt, api_key)
+
+    quant_data = gen_quiz_batch("quant")
+    reasoning_data = gen_quiz_batch("reasoning")
+
+    # Batch 4: Descriptive English
+    de_m = day_meta["modules"]["descriptive_english"]
+    de_prompt = f"""You are a strict 20-year SEBI Grade A Phase II Paper 1 Descriptive English teacher.
+Day {day_num} ({day_meta['weekday']}) Task: {de_m['task_type'].upper()} ({de_m['marks']} marks)
+Topic / Title: {de_m['title']}
+Coaching Focus: {de_m['coaching_focus']}
+Word Limit: {de_m['word_limit']['min']}–{de_m['word_limit']['max']} words (target {de_m['word_limit']['target']})
+
+Return ONLY valid JSON:
+{{
+  "task_type": "{de_m['task_type']}",
+  "prompt": "{de_m['title']}",
+  "structure_guide": "<concise 2-3 sentence Day-{day_num} coaching instruction explaining exact structure/rules before typing>",
+  "passage": "<original 320-380 word SEBI/finance editorial passage if task_type is precis or rc, else empty string>",
+  "questions": ["<5 RC questions if task_type is rc, else empty array>"],
+  "model_answer": "<high-scoring SEBI-standard model answer strictly within the word limit>",
+  "model_notes": ["<3 brief notes highlighting why this model answer scores 80%+>"]
+}}"""
+    de_data = call_gemini_json(de_prompt, api_key)
+
+    full_day = {
+        "day": day_num,
+        "date": day_meta["date"],
+        "weekday": day_meta["weekday"],
+        "generated_at": dt.datetime.utcnow().isoformat() + "Z",
+        "ga": ga_data,
+        "quant": quant_data,
+        "reasoning": reasoning_data,
+        "descriptive_english": de_data,
+    }
+
+    DAYS_DIR.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(full_day, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Wrote {out_path}")
+
+    # Run validation guard
+    import subprocess
+    res = subprocess.run([sys.executable, str(ROOT / "scripts" / "validate_questions.py"), str(out_path)])
+    if res.returncode != 0:
+        print("Validation flagged issues — please review output above.", file=sys.stderr)
+        sys.exit(1)
+
+if __name__ == "__main__":
+    main()

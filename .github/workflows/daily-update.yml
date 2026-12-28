@@ -1,0 +1,56 @@
+name: Daily SEBI Grade A Capsule & Quiz Update
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC (05:30 IST) on GitHub Actions free tier
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+    inputs:
+      day:
+        description: 'Optional Day number (1-45) to generate'
+        required: false
+        type: string
+      force:
+        description: 'Overwrite if already exists'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate daily capsule & quizzes (Free RSS + Gemini Free Tier)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.day }}" ]; then
+            ARGS="$ARGS --day ${{ inputs.day }}"
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          python scripts/daily_generate.py $ARGS
+
+      - name: Validate generated JSON
+        run: python scripts/validate_questions.py
+
+      - name: Commit & push new daily content
+        run: |
+          git config user.name "sebi-prep-bot"
+          git config user.email "sebi-prep-bot@users.noreply.github.com"
+          git add data/days/
+          git diff --staged --quiet || (git commit -m "chore(daily): generate SEBI Grade A daily capsule" && git push)
