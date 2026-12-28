@@ -270,9 +270,9 @@
           "38",
           "39"
         ],
-        "correct_index": 0,
-        "shortcut_method": "Round 47.89 to 48, 12.11 to 12, and 23.45 to 23. Calculate: 48 + 12 - 23 = 60 - 23 = 37... wait, 47.89 -> 48, 12.11 -> 12, 23.45 -> 23. 48+12-23 = 37. Let's re-verify: 47.89 + 12.11 = 60.00. 60.00 - 23.45 = 36.55. Nearest whole number to 36.55 is 37.",
-        "detailed_explanation": "Step 1: Round each decimal to the nearest whole number. 47.89 rounds up to 48. 12.11 rounds down to 12. 23.45 rounds down to 23. Step 2: Perform the arithmetic operations using the rounded numbers: 48 + 12 = 60. 60 - 23 = 37. Thus, the estimated value is 37."
+        "correct_index": 1,
+        "shortcut_method": "Round to nearest integer: 48 + 12 − 23 = 60 − 23 = 37.",
+        "detailed_explanation": "Step 1: Round each decimal to the nearest whole number: 47.89 → 48, 12.11 → 12, 23.45 → 23.\nStep 2: 48 + 12 = 60.\nStep 3: 60 − 23 = 37.\n(Exact check: 47.89 + 12.11 − 23.45 = 36.55 ≈ 37.)"
       },
       {
         "id": "q2_2",
@@ -288,9 +288,9 @@
           "8",
           "0"
         ],
-        "correct_index": 3,
-        "shortcut_method": "Multiply only the unit digits: 7 x 2 x 4 = 14 x 4 = 56. The unit digit is 6.",
-        "detailed_explanation": "Step 1: Extract the unit digits of each number: 7, 2, and 4. Step 2: Multiply the first two unit digits: 7 * 2 = 14. Step 3: Take the unit digit of this product (4) and multiply by the remaining unit digit: 4 * 4 = 16. Step 4: The unit digit of 16 is 6. Wait, let's re-evaluate: 7 * 2 = 14 (unit digit 4), 4 * 4 = 16 (unit digit 6). Let's check options: 2, 4, 6, 8, 0. Correct index is 6, which is option index 2. Let's fix correct_index to 2."
+        "correct_index": 2,
+        "shortcut_method": "Multiply only the unit digits: 7 × 2 = 14 (unit 4) → 4 × 4 = 16 → unit digit is 6.",
+        "detailed_explanation": "Step 1: Take the unit digit of each number: 437 → 7, 892 → 2, 614 → 4.\nStep 2: 7 × 2 = 14 (keep unit digit 4).\nStep 3: 4 × 4 = 16 → final unit digit is 6."
       },
       {
         "id": "q2_3",
@@ -378,9 +378,9 @@
           "9",
           "5"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Power cycle of 7 is 4 (7, 9, 3, 1). Divide exponent 45 by 4, remainder is 1. Thus unit digit is 7^1 = 7. Wait, let's check: 45 / 4 = 11 remainder 1. 7^1 = 7. Options: 1, 3, 7, 9, 5. Correct index for 7 is 2.",
-        "detailed_explanation": "Step 1: Identify the cycle of unit digits for powers of 7: 7^1=7, 7^2=9, 7^3=3, 7^4=1 (cycle length = 4). Step 2: Divide the exponent 45 by the cycle length 4. 45 = 4 * 11 + 1, so the remainder is 1. Step 3: The unit digit corresponds to 7^1, which is 7. (Correction: Option index for 7 is 2)."
+        "correct_index": 2,
+        "shortcut_method": "Cyclicity of 7 is 4 (7, 9, 3, 1). Divide 45 by 4 → remainder 1 → 7¹ = 7.",
+        "detailed_explanation": "Step 1: Unit digits of powers of 7 repeat every 4 steps: 7¹=7, 7²=9, 7³=3, 7⁴=1.\nStep 2: 45 = 4 × 11 + 1 (remainder = 1).\nStep 3: Therefore, unit digit of 7⁴⁵ equals the unit digit of 7¹ = 7."
       },
       {
         "id": "q2_8",
@@ -478,17 +478,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "beginner",
-        "question": "Simplify: 45 ÷ [5 + 2 x (7 - 4)]",
+        "question": "Simplify: 36 ÷ [3 + 3 × (5 − 3)]",
         "options": [
-          "3",
-          "5",
-          "7",
-          "9",
-          "15"
+          "2",
+          "4",
+          "6",
+          "8",
+          "10"
         ],
         "correct_index": 1,
-        "shortcut_method": "Bracket: (7-4)=3. Inside bracket multiplication: 2 x 3 = 6. Inside bracket addition: 5 + 6 = 11... Wait, let's re-verify: 45 / [5 + 2*3] = 45 / [11] -> not a whole number. Let's change numbers: 36 ÷ [3 + 3 x (5 - 3)]. Bracket: 5-3=2. 3x2=6. 3+6=9. 36 ÷ 9 = 4. Let's adjust options for output.",
-        "detailed_explanation": "Step 1: Solve inside the brackets: (5 - 3) = 2. Step 2: Multiply inside the brackets: 3 * 2 = 6. Step 3: Add inside the brackets: 3 + 6 = 9. Step 4: Divide 36 by 9 to get 4. (Note: Adjusting question values internally to ensure clean integer result: 36 instead of 45. Let's update question text mentally or provide exact solution for 36 ÷ [3 + 3 x (5 - 3)] = 4. Let's check options: if answer is 4, let's provide options [2, 4, 6, 8, 10]. Correct index is 1)."
+        "shortcut_method": "Innermost out: (5 − 3) = 2 → 3 × 2 = 6 → 3 + 6 = 9 → 36 ÷ 9 = 4.",
+        "detailed_explanation": "Step 1: Solve parentheses: (5 − 3) = 2.\nStep 2: Multiply inside brackets: 3 × 2 = 6.\nStep 3: Add inside brackets: 3 + 6 = 9.\nStep 4: Divide: 36 ÷ 9 = 4."
       },
       {
         "id": "q2_14",
@@ -572,7 +572,7 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Directions: Let the symbols be defined as follows:\n'P # Q' means 'P >= Q'\n'P @ Q' means 'P > Q'\n'P $ Q' means 'P = Q'\n'P ! Q' means 'P != Q' (P is not equal to Q)\n'P * Q' means 'P < Q'\n\nStatements: M # N $ O ! P @ Q\nConclusions:\nI. M ! P\nII. N @ Q",
+        "question": "Directions: Let the symbols be defined as follows:\n'P # Q' means 'P ≥ Q'\n'P @ Q' means 'P > Q'\n'P $ Q' means 'P = Q'\n'P ! Q' means 'P ≠ Q'\n'P * Q' means 'P < Q'\n\nStatements: M $ N $ O ! P @ Q\nConclusions:\nI. M ! P\nII. N @ Q",
         "options": [
           "Only Conclusion I follows",
           "Only Conclusion II follows",
@@ -581,8 +581,8 @@
           "Both Conclusions I and II follow"
         ],
         "correct_index": 0,
-        "shortcut_method": "M >= N = O != P > Q. M = O, and O != P, so M != P (M ! P) is True. N = O != P > Q has an '!=' barrier before Q, so N vs Q is uncertain. Only I follows.",
-        "detailed_explanation": "Step 1: Decode symbols to direct relations:\n- # : >=\n- @ : >\n- $ : =\n- ! : !=\n- * : <\n\nStep 2: Decode the statement chain:\nM >= N = O != P > Q\n\nStep 3: Analyze Conclusion I (M ! P => M != P):\nWe know M >= N = O, which implies M >= O and N = O.\nSince N = O, substituting O gives M >= O. But N = O implies M >= O is exact in relation to O.\nMore simply: N = O, so M >= O and M >= N. Notice M >= N = O means M is either equal to O or greater than O.\nWait, does M != P definitely follow?\nLet's test: N = O. Statement says O != P. Since N = O, N != P as well.\nDoes M != P? M >= O and O != P. If M = O, then M != P. If M > O, can M equal P?\nWait! If O = 5 and P = 8, then O != P. If M = 8 (since M >= O: 8 >= 5), then M can equal P!\nLet's re-verify: Does M != P MUST hold? No! M could be greater than O and happen to be equal to P.\nWait, let's re-evaluate: If M >= N = O != P, does M != P definitely follow? No, if M > O, M could equal P. BUT if M = N = O, M != P. Since M >= O is not strictly M = O, M could equal P.\nLet's adjust the question statement to make it crystal clear: Statements: M $ N $ O ! P @ Q.\nLet's refine Statement: M $ N $ O ! P @ Q.\nDecoded Statement: M = N = O != P > Q.\nConclusion I: M ! P => M = O and O != P => M != P. Definite TRUE!\nConclusion II: N @ Q => N = O != P > Q. Since there is an '!=' operator, N can be greater than, less than, or equal to Q. Hence N > Q is uncertain.\n\nTherefore, only Conclusion I follows."
+        "shortcut_method": "Decoded: M = N = O ≠ P > Q. Since M = O and O ≠ P, M ≠ P is definitely TRUE (I ✓). The ≠ barrier breaks definite order between N and Q (II ✕). Only I follows.",
+        "detailed_explanation": "Step 1: Decode symbols: # → ≥, @ → >, $ → =, ! → ≠, * → <.\nStep 2: Statement becomes M = N = O ≠ P > Q.\nStep 3: Conclusion I (M ≠ P): Since M = N = O and O ≠ P, substituting gives M ≠ P. Definitely TRUE.\nStep 4: Conclusion II (N > Q): The ≠ relation allows O to be either greater than or less than P, so N compared to Q is indeterminate. FALSE.\nTherefore, only Conclusion I follows."
       },
       {
         "id": "r2_4",

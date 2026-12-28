@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sebi-master-v4';
+const CACHE_NAME = 'sebi-master-v6';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -6,13 +6,17 @@ const STATIC_ASSETS = [
   './css/styles.css',
   './js/app.js',
   './js/data-loader.js',
-  './js/quiz-engine.js',
+  './js/home-module.js',
   './js/ga-module.js',
+  './js/quiz-hub.js',
   './js/descriptive-module.js',
+  './js/syllabus-module.js',
   './js/settings-module.js',
   './plan_45d_p1_desc.json',
   './syllabus_p1_desc.md',
+  './data/index.json',
   './data/days/day-01.json',
+  './data/days/day-02.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
 ];
@@ -45,7 +49,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  // Network-first for daily JSON & plan updates so new GitHub Actions content arrives immediately
   if (url.pathname.includes('/data/') || url.pathname.endsWith('plan_45d_p1_desc.json')) {
     event.respondWith(
       fetch(req)
@@ -61,7 +64,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first for static app shell
   event.respondWith(
     caches.match(req).then((cached) => {
       if (cached) return cached;

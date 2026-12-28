@@ -23,6 +23,19 @@ def check_options(q: dict, label: str, errors: list[str]):
     if not isinstance(idx, int) or idx < 0 or idx >= len(opts):
         errors.append(f"{label}: invalid correct_index {idx!r}")
 
+import re
+
+SCRATCHPAD_RE = re.compile(
+    r"(let's re-?verify|let's re-?evaluate|let's change|let's adjust|let's fix|correction:\s*option|wait,\s+let's|\bnot a whole number\b|adjusting question values|update question text mentally)",
+    re.I,
+)
+
+def check_no_scratchpad(q: dict, label: str, errors: list[str]):
+    for field in ("question", "shortcut_method", "detailed_explanation", "explanation"):
+        val = str(q.get(field) or "")
+        if SCRATCHPAD_RE.search(val):
+            errors.append(f"{label}.{field}: contains leaked LLM scratchpad text")
+
 def validate_file(path: Path) -> list[str]:
     errors: list[str] = []
     try:
@@ -46,6 +59,7 @@ def validate_file(path: Path) -> list[str]:
         errors.append(f"ga.mcqs: expected >=5 MCQs, got {len(mcqs)}")
     for i, q in enumerate(mcqs, 1):
         check_options(q, f"ga.mcqs[{i}]", errors)
+        check_no_scratchpad(q, f"ga.mcqs[{i}]", errors)
         if not q.get("explanation"):
             errors.append(f"ga.mcqs[{i}]: missing explanation")
 
@@ -64,6 +78,7 @@ def validate_file(path: Path) -> list[str]:
             if not q.get("question"):
                 errors.append(f"{label}: empty question stem")
             check_options(q, label, errors)
+            check_no_scratchpad(q, label, errors)
             if not q.get("shortcut_method"):
                 errors.append(f"{label}: missing shortcut_method")
             if not q.get("detailed_explanation"):

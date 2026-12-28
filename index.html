@@ -4,20 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#14533C" />
-  <meta name="description" content="SEBI Grade A 45-Day Master Prep PWA: Hinglish GA story capsules, cumulative 15-question Quant & Reasoning drills with dual Shortcut & Detailed solutions, and strict 20-year mentor Descriptive English evaluation." />
-  <title>SEBI Grade A Master Prep — Paper 1 &amp; Descriptive</title>
+  <meta name="description" content="SEBI Grade A 45-Day Master Prep PWA: Hinglish GA stories, cumulative Quant & Reasoning drills, Phase 1 Paper 1 Mock Simulator, and strict 20-year mentor Descriptive English evaluation." />
+  <title>SEBI Grade A Daily Capsule — P1 &amp; Descriptive</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" href="./assets/icon-192.png" />
   <link rel="apple-touch-icon" href="./assets/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
-      <div class="brand" id="brand-home" role="button" tabindex="0" aria-label="Go to Today overview">
+      <div class="brand" id="brand-home" role="button" tabindex="0" aria-label="Go to Home">
         <img src="./assets/icon-192.png" alt="SEBI Master" class="brand-mark" width="32" height="32" />
         <div class="brand-copy">
           <span class="brand-title">SEBI Grade A</span>
@@ -25,45 +25,53 @@
         </div>
       </div>
 
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-pill active" data-tab="home" id="nav-home">Home</button>
+        <button type="button" class="nav-pill" data-tab="ga" id="nav-ga">GA Story</button>
+        <button type="button" class="nav-pill" data-tab="quiz" id="nav-quiz">Quiz</button>
+        <button type="button" class="nav-pill" data-tab="descriptive" id="nav-descriptive">Descriptive</button>
+        <button type="button" class="nav-pill" data-tab="syllabus" id="nav-syllabus">Syllabus</button>
+        <button type="button" class="nav-pill" data-tab="settings" id="nav-settings">Settings</button>
+      </nav>
+
       <div class="topbar-controls">
-        <div class="day-switcher" aria-label="Select study day">
-          <button type="button" class="icon-btn" id="btn-prev-day" aria-label="Previous day" title="Previous day">‹</button>
-          <select id="day-select" class="day-select" aria-label="Day number"></select>
-          <button type="button" class="icon-btn" id="btn-next-day" aria-label="Next day" title="Next day">›</button>
+        <div class="day-chip" id="day-chip" title="Jump to study day">
+          <button type="button" class="chip-arrow" id="btn-prev-day" aria-label="Previous day">‹</button>
+          <select id="day-select" class="day-select" aria-label="Select study day"></select>
+          <button type="button" class="chip-arrow" id="btn-next-day" aria-label="Next day">›</button>
         </div>
-
-        <button type="button" class="streak-chip" id="btn-open-progress" title="Daily progress summary">
-          <span id="streak-text">Day 1 / 45</span>
-        </button>
-
-        <button type="button" class="icon-btn" id="btn-theme-toggle" aria-label="Toggle dark mode" title="Toggle reading theme">◐</button>
-        <button type="button" class="icon-btn" id="btn-open-settings" aria-label="Open settings" title="Settings &amp; Free API Key">⚙</button>
+        <button type="button" class="icon-btn" id="btn-theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+        <button type="button" class="icon-btn mobile-only-btn" id="btn-mobile-settings" aria-label="Open Settings" title="Settings &amp; Backup">⚙</button>
       </div>
     </div>
-
-    <nav class="nav-tabs" id="nav-tabs" aria-label="Primary modules">
-      <div class="nav-tabs-inner">
-        <button type="button" class="nav-tab active" data-tab="today" id="tab-today">Today</button>
-        <button type="button" class="nav-tab" data-tab="ga" id="tab-ga">GA Story <span class="tab-count" id="count-ga">10</span></button>
-        <button type="button" class="nav-tab" data-tab="quant" id="tab-quant">Quant <span class="tab-count" id="count-quant">15</span></button>
-        <button type="button" class="nav-tab" data-tab="reasoning" id="tab-reasoning">Reasoning <span class="tab-count" id="count-reasoning">15</span></button>
-        <button type="button" class="nav-tab" data-tab="descriptive" id="tab-descriptive">Descriptive</button>
-        <button type="button" class="nav-tab" data-tab="roadmap" id="tab-roadmap">45-Day Plan</button>
-      </div>
-    </nav>
   </header>
 
   <main class="main-shell" id="main-content" tabindex="-1">
-    <div class="loading-state" id="loading-state">Loading your SEBI Grade A study desk…</div>
+    <div class="loading-state">Loading your SEBI Grade A study desk…</div>
   </main>
 
-  <dialog class="modal" id="settings-modal" aria-labelledby="settings-title">
-    <div class="modal-head">
-      <h2 id="settings-title">Settings &amp; Zero-Cost Setup</h2>
-      <button type="button" class="icon-btn" id="btn-close-settings" aria-label="Close settings">✕</button>
-    </div>
-    <div class="modal-body" id="settings-body"></div>
-  </dialog>
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Mobile navigation">
+    <button type="button" class="bottom-tab active" data-tab="home" aria-label="Home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Home</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="ga" aria-label="GA Story">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22zM20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5a2.5 2.5 0 0 1 2.5 2z"/></svg>
+      <span>GA Story</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="quiz" aria-label="Quiz & Mock">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+      <span>Quiz</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="descriptive" aria-label="Descriptive English">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg>
+      <span>Write</span>
+    </button>
+    <button type="button" class="bottom-tab" data-tab="syllabus" aria-label="Syllabus">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span>Syllabus</span>
+    </button>
+  </nav>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

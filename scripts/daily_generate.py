@@ -218,6 +218,7 @@ ACCURACY GUARANTEE (CRITICAL):
 - Solve every single question step-by-step internally BEFORE locking options.
 - All 5 options MUST be distinct and mathematically/logically unambiguous.
 - Double-check that options[correct_index] EXACTLY matches your detailed_explanation final result.
+- NEVER include internal thinking, self-corrections, "Wait", "Let's re-verify", or "Let's adjust" inside any JSON field. Emit ONLY polished final student-facing text.
 - Include BOTH methodologies for every single question (no pre-reading lesson needed):
   1. "shortcut_method": fastest exam trick / elimination / mental math / diagram rule (<= 3 lines).
   2. "detailed_explanation": complete step-by-step conceptual derivation from scratch.
@@ -279,6 +280,15 @@ Return ONLY valid JSON:
     DAYS_DIR.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(full_day, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {out_path}")
+
+    # Update lightweight manifest listing all available generated days
+    avail = sorted(int(p.stem.split("-")[1]) for p in DAYS_DIR.glob("day-*.json") if p.stem.split("-")[1].isdigit())
+    index_path = ROOT / "data" / "index.json"
+    index_path.write_text(
+        json.dumps({"available_days": avail, "last_updated": dt.date.today().isoformat()}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Updated {index_path} -> {len(avail)} day(s) available")
 
     # Run validation guard
     import subprocess
