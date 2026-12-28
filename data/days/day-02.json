@@ -4,81 +4,93 @@
   "weekday": "Tuesday",
   "generated_at": "2026-12-28T18:14:29.755480Z",
   "ga": {
-    "story_title": "Inflation Ka Recoil: RBI Ka Rate Hike, Liquidity Crunch Aur Monetary Corridor Ka Magic",
-    "story_subtitle": "Oct-Dec 2026 mein CPI inflation 6% target se upar nikalne par RBI ne tight ki monetary policy, jabki market mein ₹3.53 trillion ka deficit chamka.",
+    "story_title": "Bazaar Mein Cash Ki Kami: Mehngai Ka Hamla, Government Bonds Aur Digital Payments Ke Naye Rules",
+    "story_subtitle": "Day 2 — Har technical shabd aur short form ko aam bhasha mein samjho: interest rates, cash squeeze, sarkari bonds aur naye payment rules.",
     "story_scenes": [
       {
-        "label": "Scene 1 · Inflation Ka Attack aur MPC Ka Repo Counter-Strike",
+        "label": "Scene 1 · Mehngai Ka Jump Aur Interest Rate Corridor Ki Kahani",
         "paragraphs": [
-          "RBI Ke Mint Road headquarters mein December ki thand mein mahaul kafi garam tha. Reason? Consumer Price Index (CPI) inflation October 2026 mein ==6.09%== aur November 2026 mein ==6.17%== tak pahunch gayi thi, jo RBI ke upper tolerance band ==6.00%== ko breach kar chuki thi.",
-          "Inflation ko tame karne ke liye RBI Monetary Policy Committee (MPC) ne Oct-Dec 2026 cycle ke dauran Repo Rate mein cumulative ==75 bps== ki hike kar di. Monetary policy corridor ke tehat, Standing Deposit Facility (SDF) rate floor ban gaya aur Marginal Standing Facility (MSF) rate ceiling, jisse market liquidity ko tightly anchor kiya gaya."
+          "Central bank ka ek main kaam hai: desh mein roz ke samaan ki mehngai — **Consumer Price Index** (retail inflation) — ko ==4%== ke aas-paas rakhna. Ismein ==2%== upar ya neeche ki chhoot hai, yaani safe zone hai ==2% se 6%==. October 2026 mein ye limit toot gayi (==6.09%==) aur November mein aur badh kar ==6.17%== pahunch gayi!",
+          "Mehngai thandi karne ke liye 6-member **Monetary Policy Committee** (3 members central bank ke andar se + 3 external experts government dwara appointed) ne October–December 2026 mein apna main bank loan rate (**Repo Rate**) kul milakar ==0.75% (75 basis points)== badha kar ==6.00%== kar diya. Socho jaise ek kamra ho: neeche ka floor hai **Standing Deposit Facility** (==5.75%==, jahan banks apna extra cash bina girvi jama karte hain), beech mein main rate (==6.00%==), aur upar ki chhat hai **Marginal Standing Facility** (==6.25%==, jahan banks emergency loan lete hain). Isi poore setup ko simple bhasha mein **Liquidity Adjustment Facility** (daily cash balance karne wala system) kehte hain."
         ]
       },
       {
-        "label": "Scene 2 · Market Mein Cash Crunch Aur ₹36,000 Crore Ka G-Sec Auction",
+        "label": "Scene 2 · Jab Market Se Cash Gayab Hua — ₹3.53 Trillion Ki Kami Aur ₹36,000 Crore Ke Bonds",
         "paragraphs": [
-          "Monetary tightening aur global oil market mein tension (Brent crude crossing ==$90 per barrel==) ki wajah se Indian banking system mein severe cash squeeze dekhne ko mila. Banking-system liquidity deficit badhkar ==₹3.53 trillion== tak pahunch gaya.",
-          "Isi liquidity deficit ke beech, ==28 December 2026== ko RBI ne Government of India ki taraf se ==₹36,000 crore== ke dated securities ke sale (re-issue) ki announcement ki. Parallelly, State Governments ke securities ka switch/conversion bhi ==₹14,050 crore== ke aggregate amount ke liye launch kiya gaya."
+          "Jab loans mehenge ho gaye aur videsh se kachha tel (**Brent crude oil**) ==$90 per barrel== se upar nikal gaya, toh banks ke paas roz ke len-den ke liye cash ki bhari kami pad gayi. **Banking-system liquidity deficit** (yaani market mein banks ko jitna cash chahiye tha usse kitna kam tha) ==28 December 2026== tak ==₹3.53 trillion== (lagbhag ₹3.53 lakh crore) pahunch gaya!",
+          "Isi beech ==28 December 2026== ko central bank ne government ki taraf se ==₹36,000 crore== ke lambe samay wale **Government of India Dated Securities** (sarkari udhaar ke patra/bonds jin par fixed interest milta hai) ki auction announce ki. Saath mein State Governments ke purane bonds badalne (**switch/conversion**) ka ==₹14,050 crore== ka program bhi chalaya gaya."
         ]
       },
       {
-        "label": "Scene 3 · Year-End Regulations: DPSS Master Directions & ARC/CIC Amendments",
+        "label": "Scene 3 · Saal Ke Aakhiri Dinon Mein Customer Safety Aur Loan Recovery Ke Naye Rules",
         "paragraphs": [
-          "Tough monetary policy ke saath-saath RBI ne regulatory governance par bhi strict action liya. ==24 December 2026== ko RBI ke Department of Payment and Settlement Systems (DPSS) ne teen crucial Directions issue kiye: ==Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026==, ==Payment Systems – Operational Governance Directions, 2026==, aur ==Payment Systems – Miscellaneous Directions, 2026==.",
-          "Iske alawa, ==22 December 2026== ko RBI ne Asset Reconstruction Companies (ARC) Second Amendment Directions aur Credit Information Companies (CIC) Amendment Directions 2026 bhi issue karke financial sector integrity ko lock kar diya."
+          "Sirf interest rates par nahi, customers ki safety par bhi strictness badhi. ==24 December 2026== ko central bank ke payment department (**Department of Payment and Settlement Systems**) ne teen naye rules jaari kiye: online payments mein customers ki suraksha (**Digital Payments – Customer Protection Directions, 2026**), payment companies ka kaam-kaaj theek rakhne wale rules (**Operational Governance Directions, 2026**), aur baaki rules (**Miscellaneous Directions, 2026**).",
+          "Usse do din pehle, ==22 December 2026== ko do aur badlaav aaye: pehla **Asset Reconstruction Companies** (woh companies jo banks ke doobe hue loans khareed kar recover karti hain) ke naye amendment rules, aur doosra **Credit Information Companies** (woh agencies jo tumhara loan repayment score record rakhti hain) ke naye amendment rules."
         ]
       }
     ],
     "fresh_wire": [
       {
-        "date": "Mon, 28 Dec 2026",
-        "source": "ET Markets / RBI",
-        "title": "Banking system liquidity deficit touches ₹3.53 trillion amid high oil prices",
-        "sebi_angle": "Directly impacts money market yields, short-term debt mutual fund NAVs, and commercial paper rates tested in SEBI exams."
+        "date": "28 Dec 2026",
+        "source": "Market & Central Bank Feed",
+        "title": "Cash Deficit Hits ₹3.53 Trillion As Oil Crosses $90/Barrel",
+        "tag": "Trap",
+        "note": "Trap: ₹3.53 trillion = ₹3.53 lakh crore (NOT ₹35,300 crore). Tight cash pushes short-term interest rates UP and bond prices DOWN."
       },
       {
-        "date": "Mon, 28 Dec 2026",
-        "source": "RBI Press",
-        "title": "Auction of Government of India Dated Securities for ₹36,000 crore",
-        "sebi_angle": "GoI debt borrowing schedules and auction mechanics are standard questions in SEBI Grade A Financial Markets section."
+        "date": "28 Dec 2026",
+        "source": "Central Bank Notice",
+        "title": "Government Dated Bond Auction Worth ₹36,000 Crore",
+        "tag": "Frequently Asked",
+        "note": "Frequently Asked: Do not mix up the ₹36,000 crore central government bond sale with the separate ₹14,050 crore state bond switch."
       },
       {
-        "date": "Thu, 24 Dec 2026",
-        "source": "RBI Notifications",
-        "title": "Master Directions on Digital Payments Customer Protection & Operational Governance",
-        "sebi_angle": "Payment system regulations and fintech customer protection frameworks form part of RBI/SEBI regulatory awareness."
+        "date": "24 Dec 2026",
+        "source": "Central Bank Rules",
+        "title": "Three New Digital Payment Safety & Governance Directions (2026)",
+        "tag": "Frequently Asked",
+        "note": "Frequently Asked: Know the three buckets — Customer Protection, Operational Governance, and Miscellaneous — issued on 24 December 2026."
       },
       {
-        "date": "Tue, 22 Dec 2026",
-        "source": "RBI Notifications",
-        "title": "RBI issues ARC Second Amendment Directions & CIC Amendment Directions 2026",
-        "sebi_angle": "Stipulations regarding credit rating, debt resolution, and ARC governance are core Banking & Financial Sector topics."
+        "date": "22 Dec 2026",
+        "source": "Central Bank Rules",
+        "title": "Updates For Bad-Loan Recovery Firms & Credit-Score Agencies",
+        "tag": "Trap",
+        "note": "Trap: Both rules were updated on 22 December 2026 — Asset Reconstruction Companies (Second Amendment) and Credit Information Companies (Amendment)."
       }
     ],
     "fact_lock": [
       {
-        "tag": "MACRO",
-        "text": "India's CPI inflation surged past the RBI upper tolerance limit (6.00%) to reach 6.09% in October 2026 and 6.17% in November 2026."
+        "tag": "TRAP",
+        "text": "Inflation targeting band is 4% (±2%), meaning safe range is 2% to 6%. Both October (6.09%) and November (6.17%) 2026 broke above 6%."
       },
       {
-        "tag": "RBI",
-        "text": "RBI MPC executed a cumulative rate hike of 75 basis points (bps) during the Oct–Dec 2026 tightening cycle to curb inflationary pressures."
+        "tag": "RATES",
+        "text": "The Monetary Policy Committee has 6 members: 3 from the central bank (including the Governor, who holds a casting vote in a tie) + 3 external government-appointed members."
       },
       {
-        "tag": "RBI",
-        "text": "The Liquidity Adjustment Facility (LAF) corridor consists of Standing Deposit Facility (SDF) as the floor rate, Policy Repo Rate as the benchmark, and Marginal Standing Facility (MSF) as the ceiling rate."
+        "tag": "TRAP",
+        "text": "Standing Deposit Facility (lower floor, 5.75%) absorbs banks' extra cash WITHOUT collateral, unlike traditional reverse repo which uses government securities."
       },
       {
-        "tag": "MACRO",
-        "text": "Banking-system liquidity deficit in India touched ₹3.53 trillion on December 28, 2026, exacerbated by elevated oil prices above $90/barrel."
+        "tag": "ECONOMY",
+        "text": "Banking cash shortage (liquidity deficit) reached ₹3.53 trillion (₹3.53 lakh crore) on 28 December 2026 alongside crude oil above $90 per barrel."
       },
       {
-        "tag": "RBI",
-        "text": "RBI announced the auction (re-issue) of GoI Dated Securities worth ₹36,000 crore on December 28, 2026."
+        "tag": "FREQUENT",
+        "text": "28 December 2026 bond notices: Central Government Dated Securities re-issue auction = ₹36,000 crore | State Governments bond switch/conversion = ₹14,050 crore."
       },
       {
-        "tag": "RBI",
-        "text": "On December 24, 2026, RBI notified the Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 and Payment Systems Operational Governance Directions, 2026."
+        "tag": "RULES",
+        "text": "24 December 2026 payment rules covered three areas: Customer Protection, Operational Governance, and Miscellaneous Directions, 2026."
+      },
+      {
+        "tag": "RULES",
+        "text": "22 December 2026 credit rules updated bad-loan recovery firms (Asset Reconstruction Companies — Second Amendment) and credit-score agencies (Credit Information Companies — Amendment)."
+      },
+      {
+        "tag": "FREQUENT",
+        "text": "Day 1 Recall: 216th Market Board Meeting (22 Dec 2026) cut small-company public issue minimum application from ₹2 lakh to ₹1 lakh and raised minimum allottees from 200 to 500."
       }
     ],
     "mcqs": [
@@ -87,34 +99,34 @@
         "syllabus_ref": "GA-U2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "moderate",
-        "question": "During the Oct–Nov 2026 period, retail inflation in India breached the upper tolerance threshold of the RBI target band. What were the CPI inflation readings for October 2026 and November 2026 respectively?",
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding the flexible inflation-targeting framework and late-2026 retail inflation:\nI. The medium-term target is 4% with a tolerance band of 2% to 6%.\nII. Retail inflation stood at 6.17% in October 2026 and eased slightly to 6.09% in November 2026.\nIII. Under the central bank law, the committee has 6 members — 3 internal and 3 external — with the Governor holding a casting vote in case of a tie.\nWhich statements are correct?",
         "options": [
-          "5.50% and 5.80%",
-          "6.09% and 6.17%",
-          "6.50% and 6.80%",
-          "5.90% and 6.00%",
-          "6.17% and 6.09%"
+          "Only I and II",
+          "Only I and III",
+          "Only II and III",
+          "Only I",
+          "I, II and III"
         ],
         "correct_index": 1,
-        "explanation": "CPI inflation reached 6.09% in October 2026 and rose further to 6.17% in November 2026, breaching the RBI upper tolerance ceiling of 6.00% (4% +/- 2%)."
+        "explanation": "Trap in Statement II: October and November figures are SWAPPED! October was 6.09% and November climbed higher to 6.17%. Statements I and III are both correct."
       },
       {
         "id": "ga2_2",
         "syllabus_ref": "GA-U2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "easy",
-        "question": "Under the Liquidity Adjustment Facility (LAF) framework of the RBI, which instrument acts as the floor rate without requiring collateral for absorbing liquidity?",
+        "difficulty": "hard",
+        "question": "Which feature correctly distinguishes the Standing Deposit Facility (floor of the daily rate corridor) from a traditional Reverse Repo operation?",
         "options": [
-          "Marginal Standing Facility (MSF)",
-          "Cash Reserve Ratio (CRR)",
-          "Standing Deposit Facility (SDF)",
-          "Statutory Liquidity Ratio (SLR)",
-          "Variable Rate Reverse Repo (VRRR)"
+          "It lends emergency money to banks at 0.25% above the main rate",
+          "It absorbs extra bank cash WITHOUT requiring government-bond collateral",
+          "It applies only to private foreign investors",
+          "It locks cash permanently for 5 years",
+          "It must always remain higher than the Bank Rate"
         ],
-        "correct_index": 2,
-        "explanation": "Standing Deposit Facility (SDF) is a uncollateralized liquidity absorption mechanism that acts as the floor of the LAF corridor, set 25 bps below the Repo Rate."
+        "correct_index": 1,
+        "explanation": "The key exam distinction: Standing Deposit Facility takes extra cash from banks at 5.75% (0.25% below the 6.00% main lending rate) WITHOUT handing over collateral bonds."
       },
       {
         "id": "ga2_3",
@@ -122,50 +134,50 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "In late December 2026, Indian money markets faced liquidity pressures resulting in a banking-system liquidity deficit of which of the following magnitudes?",
+        "question": "On December 28, 2026, India's banking-system cash shortage (liquidity deficit) touched which level, and how much is that in lakh crore rupees?",
         "options": [
-          "₹1.25 trillion",
-          "₹2.10 trillion",
-          "₹3.53 trillion",
-          "₹4.80 trillion",
-          "₹5.00 trillion"
+          "₹0.35 trillion (₹35,300 crore)",
+          "₹1.53 trillion (₹1.53 lakh crore)",
+          "₹3.53 trillion (₹3.53 lakh crore)",
+          "₹5.35 trillion (₹5.35 lakh crore)",
+          "₹3.53 billion (₹353 crore)"
         ],
         "correct_index": 2,
-        "explanation": "As reported on December 28, 2026, banking-system liquidity recorded a deficit of ₹3.53 trillion driven by high crude oil prices and currency demand."
+        "explanation": "1 trillion = 1 lakh crore. On 28 December 2026, the cash deficit touched ₹3.53 trillion (₹3.53 lakh crore), pushing up short-term market borrowing costs."
       },
       {
         "id": "ga2_4",
-        "syllabus_ref": "GA-U2",
+        "syllabus_ref": "GA-U4",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "moderate",
-        "question": "On December 28, 2026, the Reserve Bank of India announced the auction (re-issue) of GoI Dated Securities for a total notified amount of:",
+        "difficulty": "hard",
+        "question": "Consider the two government-bond notices dated December 28, 2026:\nI. Re-issue auction of Central Government dated securities was notified for ₹36,000 crore.\nII. State Governments' security switch/conversion amounted to ₹14,050 crore.\nWhich is/are correct?",
         "options": [
-          "₹20,000 crore",
-          "₹28,000 crore",
-          "₹36,000 crore",
-          "₹45,000 crore",
-          "₹50,000 crore"
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II",
+          "Both amounts were ₹36,000 crore each"
         ],
         "correct_index": 2,
-        "explanation": "RBI announced the auction (re-issue) of two GoI Dated Securities for a notified amount of ₹36,000 crore on December 28, 2026."
+        "explanation": "Watch out for amount-swap traps: ₹36,000 crore was the Central Government dated-securities auction, and ₹14,050 crore was the State Governments' bond switch/conversion."
       },
       {
         "id": "ga2_5",
         "syllabus_ref": "GA-U2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "hard",
-        "question": "On December 24, 2026, RBI released master directions specifically focusing on which aspect of digital financial infrastructure?",
+        "difficulty": "moderate",
+        "question": "Which set accurately names the three regulatory directions issued by the central bank's payment and settlement department on December 24, 2026?",
         "options": [
-          "Digital Payments – Customer Protection Directions, 2026",
-          "Central Bank Digital Currency (CBDC) Cross-Border Rules",
-          "Crypto Asset Trading Guidelines, 2026",
-          "Fintech NBFC Peer-to-Peer Lending Framework",
-          "Unified Payments Interface International Settlement Rules"
+          "Customer Protection, Operational Governance, and Miscellaneous Directions, 2026",
+          "Crypto Exchanges, Peer Lending, and Digital Gold Directions, 2026",
+          "Cross-Border Remittance, Forex Cards, and Cash Limit Directions, 2026",
+          "Cheque Clearing, ATM Pricing, and Credit Card Caps Directions, 2026",
+          "Only Customer Protection (the other two were cancelled)"
         ],
         "correct_index": 0,
-        "explanation": "On December 24, 2026, RBI issued the Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026 alongside Operational Governance Directions."
+        "explanation": "All three — Digital Payments Customer Protection, Payment Systems Operational Governance, and Payment Systems Miscellaneous Directions, 2026 — were issued on 24 December 2026."
       },
       {
         "id": "ga2_6",
@@ -173,50 +185,50 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Which regulatory update was notified by the Reserve Bank of India on December 22, 2026 regarding credit ecosystem entities?",
+        "question": "Which two types of credit-system entities received amendment directions from the central bank on December 22, 2026?",
         "options": [
-          "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
-          "Credit Rating Agencies Registration Norms",
-          "Peer-to-Peer Credit Risk Guidelines",
-          "Commercial Banks NPA Classification Rules",
-          "External Commercial Borrowings Master Circular"
+          "Insurance Brokers and Stock Exchanges",
+          "Bad-Loan Recovery Firms (Asset Reconstruction Companies) and Credit-Score Agencies (Credit Information Companies)",
+          "Mutual Funds and Pension Trustees",
+          "Microfinance Self-Help Groups and Cooperative Banks only",
+          "Venture Capital Funds and Commodity Depositories"
         ],
-        "correct_index": 0,
-        "explanation": "On December 22, 2026, RBI issued the Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 (along with ARC Second Amendment Directions)."
+        "correct_index": 1,
+        "explanation": "On 22 December 2026, the central bank released the Asset Reconstruction Companies (Second Amendment) Directions and Credit Information Companies (Amendment) Directions, 2026."
       },
       {
         "id": "ga2_7",
         "syllabus_ref": "GA-U1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "During the 216th SEBI Board Meeting held on December 22, 2026, what key policy approval was granted regarding mutual fund frameworks?",
+        "difficulty": "hard",
+        "question": "Which of the following statements about the December 22, 2026 market-board meeting (216th meeting) is INCORRECT?",
         "options": [
-          "Total abolition of expense ratios",
-          "Introduction of 'MF Lite' framework for passive mutual fund schemes",
-          "Mandatory 50% allocation to small-cap stocks",
-          "Banning of Index Funds for retail investors",
-          "Creation of a sovereign wealth mutual fund"
+          "Minimum application size for small-company public share issues was reduced to ₹1 lakh",
+          "An independent Monitoring Agency becomes mandatory for all public issues regardless of size",
+          "Minimum investor consent rule for private pooled funds (Alternative Investment Funds) was unified at 75% by value",
+          "Same-day (T+0) settlement was made compulsory for every stock in India starting December 22, 2026",
+          "Physical gold and silver held by commodity exchange-traded funds must stay with registered vault managers"
         ],
-        "correct_index": 1,
-        "explanation": "In its 216th Board Meeting, SEBI approved the 'MF Lite' regulatory framework to reduce compliance burden for entities managing passive funds."
+        "correct_index": 3,
+        "explanation": "Big exam trap: Same-day (T+0) settlement is an OPTIONAL pilot introduced back in March 2024 — NOT a mandatory rule passed in December 2026! Next-day (T+1) remains the standard cycle."
       },
       {
         "id": "ga2_8",
-        "syllabus_ref": "GA-U1",
+        "syllabus_ref": "GA-U2",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "What is the primary target medium-term CPI inflation rate mandated for the RBI Monetary Policy Committee under the flexible inflation targeting framework?",
+        "difficulty": "hard",
+        "question": "If the central bank hikes the main bank borrowing rate by 0.50% in December 2026 after a 0.25% hike in October 2026, reaching 6.00%, what was the main rate just BEFORE the October 2026 tightening began?",
         "options": [
-          "3.0%",
-          "4.0%",
-          "5.0%",
-          "6.0%",
-          "2.0%"
+          "5.00%",
+          "5.25%",
+          "5.50%",
+          "5.75%",
+          "6.75%"
         ],
         "correct_index": 1,
-        "explanation": "The RBI inflation target is 4.0% CPI with a tolerance band of +/- 2% (i.e., 2% to 6%)."
+        "explanation": "Working backwards tests comprehension instead of rote memory: 6.00% − 0.75% cumulative hike (0.50% Dec + 0.25% Oct) = 5.25% before October 2026."
       },
       {
         "id": "ga2_9",
@@ -224,33 +236,33 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "As per SEBI guidelines revised in December 2026, what is the mandatory settlement timeline introduced for optional implementation in equity cash markets?",
+        "question": "In the December 2026 equity settlement framework in India, which statement is accurate regarding T+1 versus T+0 cycles?",
         "options": [
-          "T+2 Settlement",
-          "T+1 Settlement",
-          "T+0 Same-day Settlement",
-          "T+3 Settlement",
-          "Instantaneous 24/7 Settlement"
+          "T+2 is mandatory and T+1 is optional",
+          "T+1 (next working day) is mandatory across equities, while T+0 (same day) remains optional",
+          "T+0 replaced T+1 completely in 2025",
+          "T+3 is used for all retail investors",
+          "Both T+0 and T+1 were abolished in December 2026"
         ],
-        "correct_index": 2,
-        "explanation": "SEBI introduced optional T+0 (same-day) settlement for equity cash markets in addition to the prevailing T+1 cycle."
+        "correct_index": 1,
+        "explanation": "Frequently tested distinction: Next-day (T+1) settlement has been mandatory since January 2023, while same-day (T+0) settlement operates only as an optional beta pilot (launched March 2024)."
       },
       {
         "id": "ga2_10",
-        "syllabus_ref": "GA-U1",
+        "syllabus_ref": "GA-U3",
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Under the Monetary Policy Framework Agreement, how many members constitute the Monetary Policy Committee (MPC) of the Reserve Bank of India?",
+        "question": "Consider the following pairs of regulatory chairpersons verified in December 2026:\nI. Insurance regulator — Ajay Seth\nII. Pension regulator — S. Ramann\nIII. Insolvency and bankruptcy board — Rahul Madan\nHow many pairs are correctly matched?",
         "options": [
-          "5 members (3 RBI, 2 External)",
-          "6 members (3 RBI, 3 External)",
-          "7 members (4 RBI, 3 External)",
-          "4 members (2 RBI, 2 External)",
-          "9 members (5 RBI, 4 External)"
+          "None",
+          "Only one pair",
+          "Only two pairs",
+          "All three pairs",
+          "Cannot be determined"
         ],
-        "correct_index": 1,
-        "explanation": "The MPC consists of 6 members: 3 official RBI representatives (including the Governor) and 3 external members appointed by the Central Government."
+        "correct_index": 3,
+        "explanation": "All three pairs match the official 21 December 2026 stability sub-committee press release exactly."
       }
     ]
   },
@@ -261,26 +273,26 @@
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Estimate the value of the following expression by rounding each number to the nearest whole number: 47.89 + 12.11 - 23.45",
+        "difficulty": "moderate",
+        "question": "Find the approximate value:   (47.92 × 15.04) ÷ 11.98 + 18.89 × 4.02 ≈ ?",
         "options": [
-          "36",
-          "37",
-          "35",
-          "38",
-          "39"
+          "126",
+          "132",
+          "136",
+          "140",
+          "145"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Round to nearest integer: 48 + 12 − 23 = 60 − 23 = 37.",
-        "detailed_explanation": "Step 1: Round each decimal to the nearest whole number: 47.89 → 48, 12.11 → 12, 23.45 → 23.\nStep 2: 48 + 12 = 60.\nStep 3: 60 − 23 = 37.\n(Exact check: 47.89 + 12.11 − 23.45 = 36.55 ≈ 37.)"
+        "correct_index": 2,
+        "shortcut_method": "Round cleanly: (48 ÷ 12) × 15 + 19 × 4 = 4 × 15 + 76 = 60 + 76 = 136.",
+        "detailed_explanation": "Step 1: Replace close decimals: 47.92 ≈ 48, 15.04 ≈ 15, 11.98 ≈ 12, 18.89 ≈ 19, 4.02 ≈ 4.\nStep 2: First term: (48 × 15) ÷ 12 = 4 × 15 = 60.\nStep 3: Second term: 19 × 4 = 76.\nStep 4: 60 + 76 = 136."
       },
       {
         "id": "q2_2",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "What is the unit digit of the product: 437 x 892 x 614?",
+        "difficulty": "hard",
+        "question": "What is the unit digit of:   (437)⁶⁵ × (896)⁴¹ × (513)⁵⁷ ?",
         "options": [
           "2",
           "4",
@@ -289,242 +301,242 @@
           "0"
         ],
         "correct_index": 2,
-        "shortcut_method": "Multiply only the unit digits: 7 × 2 = 14 (unit 4) → 4 × 4 = 16 → unit digit is 6.",
-        "detailed_explanation": "Step 1: Take the unit digit of each number: 437 → 7, 892 → 2, 614 → 4.\nStep 2: 7 × 2 = 14 (keep unit digit 4).\nStep 3: 4 × 4 = 16 → final unit digit is 6."
+        "shortcut_method": "Cyclicity 4: 65÷4 rem 1 → 7¹=7.  Any power of 6 ends in 6.  57÷4 rem 1 → 3¹=3.  Multiply unit digits: 7 × 6 × 3 = 126 → 6.",
+        "detailed_explanation": "Step 1: Unit digit of 437⁶⁵ = unit digit of 7⁶⁵. Since 65 = 4×16 + 1, unit digit is 7¹ = 7.\nStep 2: Any positive power of 6 ends in 6.\nStep 3: Unit digit of 513⁵⁷ = unit digit of 3⁵⁷. Since 57 = 4×14 + 1, unit digit is 3¹ = 3.\nStep 4: 7 × 6 = 42 (keep 2) → 2 × 3 = 6."
       },
       {
         "id": "q2_3",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Approximate the value of 5.98 x 14.02 to the nearest integer.",
+        "difficulty": "moderate",
+        "question": "Find approximate value:   (39.89% of 649.8) + √783.9 − (19.95% of 320.2) ≈ ?",
         "options": [
-          "80",
-          "82",
-          "84",
-          "85",
-          "90"
+          "212",
+          "219",
+          "224",
+          "229",
+          "238"
         ],
         "correct_index": 2,
-        "shortcut_method": "Round 5.98 to 6 and 14.02 to 14. Multiply 6 x 14 = 84.",
-        "detailed_explanation": "Step 1: Round 5.98 to the nearest integer, which is 6. Step 2: Round 14.02 to the nearest integer, which is 14. Step 3: Multiply the rounded values: 6 * 14 = 84."
+        "shortcut_method": "40% of 650 = 260.  √784 = 28.  20% of 320 = 64.  260 + 28 − 64 = 224.",
+        "detailed_explanation": "Step 1: 39.89% ≈ 40%, 649.8 ≈ 650 → 0.40 × 650 = 260.\nStep 2: √783.9 ≈ √784 = 28 (since 28² = 784).\nStep 3: 19.95% ≈ 20%, 320.2 ≈ 320 → 0.20 × 320 = 64.\nStep 4: 260 + 28 − 64 = 224."
       },
       {
         "id": "q2_4",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Find the approximate value of √145 using estimation.",
+        "difficulty": "hard",
+        "question": "Find approximate value:   √2601.4 + ∛2197.2 + (14.98)² ≈ ?",
         "options": [
-          "11",
-          "12",
-          "13",
-          "14",
-          "15"
+          "272",
+          "282",
+          "289",
+          "296",
+          "305"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Recognize that 12^2 = 144 and 13^2 = 169. Since 145 is very close to 144, the square root is approximately 12.",
-        "detailed_explanation": "Step 1: Identify the perfect squares closest to 145. We know 12^2 = 144 and 13^2 = 169. Step 2: Since 145 is extremely close to 144, its square root will be just slightly above 12, making 12 the best approximation."
+        "correct_index": 2,
+        "shortcut_method": "50²=2500 & ends in 1 → √2601 = 51.  13³=2197 → 13.  15² = 225.  51 + 13 + 225 = 289.",
+        "detailed_explanation": "Step 1: √2601.4 ≈ √2601 = 51.\nStep 2: ∛2197.2 ≈ ∛2197 = 13.\nStep 3: (14.98)² ≈ 15² = 225.\nStep 4: 51 + 13 + 225 = 289."
       },
       {
         "id": "q2_5",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "What is the approximate value of 39.2% of 450?",
+        "difficulty": "hard",
+        "question": "Find approximate ?:   √? ≈ (34.98% of 480.2) − (11.96)²",
         "options": [
-          "160",
-          "170",
-          "175",
-          "180",
-          "190"
+          "484",
+          "529",
+          "576",
+          "625",
+          "676"
         ],
-        "correct_index": 3,
-        "shortcut_method": "Approximate 39.2% as 40%. Calculate 40% of 450: 0.40 x 450 = 180.",
-        "detailed_explanation": "Step 1: Round 39.2% to a convenient percentage, 40%. Step 2: Convert 40% to a fraction or decimal: 40/100 = 2/5 or 0.4. Step 3: Multiply by 450: 0.4 * 450 = 180."
+        "correct_index": 2,
+        "shortcut_method": "35% of 480 = (7/20)×480 = 168.  12² = 144.  √? ≈ 168 − 144 = 24 → ? ≈ 24² = 576.",
+        "detailed_explanation": "Step 1: 34.98% of 480.2 ≈ 35% of 480 = 168.\nStep 2: (11.96)² ≈ 12² = 144.\nStep 3: √? ≈ 168 − 144 = 24.\nStep 4: Square both sides: ? ≈ 24² = 576."
       },
       {
         "id": "q2_6",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Evaluate by rounding to the nearest ten: 184 + 316 - 225",
+        "difficulty": "hard",
+        "question": "Find approximate value:   (3.99/7.02) × 839.8 + (24.02 × 14.96) ÷ 8.99 ≈ ?",
         "options": [
-          "270",
-          "275",
-          "280",
-          "285",
-          "290"
+          "492",
+          "508",
+          "520",
+          "534",
+          "550"
         ],
-        "correct_index": 0,
-        "shortcut_method": "Round to nearest tens: 184->180, 316->320, 225->230. Compute: 180 + 320 - 230 = 270.",
-        "detailed_explanation": "Step 1: Round 184 to the nearest ten -> 180. Step 2: Round 316 to the nearest ten -> 320. Step 3: Round 225 to the nearest ten -> 230. Step 4: Perform calculation: 180 + 320 = 500; 500 - 230 = 270."
+        "correct_index": 2,
+        "shortcut_method": "(4/7)×840 = 4×120 = 480.  (24×15)/9 = 360/9 = 40.  480 + 40 = 520.",
+        "detailed_explanation": "Step 1: Approximate to clean ratios: (4/7) × 840 = 4 × 120 = 480.\nStep 2: (24 × 15) ÷ 9 = 360 ÷ 9 = 40.\nStep 3: 480 + 40 = 520."
       },
       {
         "id": "q2_7",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "What is the unit digit of (7)^45?",
+        "difficulty": "hard",
+        "question": "What is the unit digit of:   7⁹⁵ − 3⁵⁸ ?",
         "options": [
-          "1",
-          "3",
+          "2",
+          "4",
+          "6",
           "7",
-          "9",
-          "5"
+          "8"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Cyclicity of 7 is 4 (7, 9, 3, 1). Divide 45 by 4 → remainder 1 → 7¹ = 7.",
-        "detailed_explanation": "Step 1: Unit digits of powers of 7 repeat every 4 steps: 7¹=7, 7²=9, 7³=3, 7⁴=1.\nStep 2: 45 = 4 × 11 + 1 (remainder = 1).\nStep 3: Therefore, unit digit of 7⁴⁵ equals the unit digit of 7¹ = 7."
+        "correct_index": 1,
+        "shortcut_method": "7⁹⁵ → 95÷4 rem 3 → 7³ ends in 3.  3⁵⁸ → 58÷4 rem 2 → 3²=9.  Trap: borrow 10! 13 − 9 = 4 (NOT −6).",
+        "detailed_explanation": "Step 1: For 7⁹⁵, cycle length is 4. 95 = 4×23 + 3 → unit digit of 7³ = 3.\nStep 2: For 3⁵⁸, cycle length is 4. 58 = 4×14 + 2 → unit digit of 3² = 9.\nStep 3: Since 7⁹⁵ > 3⁵⁸, subtract with borrow: 13 − 9 = 4."
       },
       {
         "id": "q2_8",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Estimate the product 19.8 x 5.1 / 2.05",
+        "difficulty": "moderate",
+        "question": "Find approximate value:   1799.6 ÷ 15.02 ÷ 3.98 × 7.01 ≈ ?",
         "options": [
-          "40",
-          "50",
-          "60",
-          "70",
-          "80"
+          "192",
+          "202",
+          "210",
+          "220",
+          "232"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Round numbers: 19.8 -> 20, 5.1 -> 5, 2.05 -> 2. Compute: (20 x 5) / 2 = 100 / 2 = 50.",
-        "detailed_explanation": "Step 1: Approximate each number: 19.8 ≈ 20, 5.1 ≈ 5, 2.05 ≈ 2. Step 2: Substitute into the expression: (20 * 5) / 2. Step 3: Simplify: 100 / 2 = 50."
+        "correct_index": 2,
+        "shortcut_method": "Left-to-right: 1800 ÷ 15 = 120 → 120 ÷ 4 = 30 → 30 × 7 = 210.",
+        "detailed_explanation": "Step 1: Round numbers: 1800 ÷ 15 ÷ 4 × 7.\nStep 2: Perform divisions and multiplication strictly left to right: 1800 ÷ 15 = 120.\nStep 3: 120 ÷ 4 = 30.\nStep 4: 30 × 7 = 210."
       },
       {
         "id": "q2_9",
         "syllabus_ref": "QA-U1.2",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "beginner",
-        "question": "Find the approximate value of 74.9% of 800 + 24.8% of 400",
+        "difficulty": "moderate",
+        "question": "Find approximate value:   (74.9% of 799.8) + (24.8% of 399.6) − (12.02)² ≈ ?",
         "options": [
-          "650",
-          "680",
-          "700",
-          "720",
-          "750"
+          "532",
+          "546",
+          "556",
+          "568",
+          "582"
         ],
         "correct_index": 2,
-        "shortcut_method": "74.9% is approx 3/4. 24.8% is approx 1/4. Calculate: (3/4 of 800) + (1/4 of 400) = 600 + 100 = 700.",
-        "detailed_explanation": "Step 1: Approximate percentages as fractions: 74.9% ≈ 75% = 3/4, and 24.8% ≈ 25% = 1/4. Step 2: Compute 3/4 of 800 = 600. Step 3: Compute 1/4 of 400 = 100. Step 4: Add them together: 600 + 100 = 700."
+        "shortcut_method": "3/4 of 800 = 600.  1/4 of 400 = 100.  12² = 144.  700 − 144 = 556.",
+        "detailed_explanation": "Step 1: 74.9% ≈ 3/4, so (3/4) × 800 = 600.\nStep 2: 24.8% ≈ 1/4, so (1/4) × 400 = 100.\nStep 3: (12.02)² ≈ 144.\nStep 4: 600 + 100 − 144 = 556."
       },
       {
         "id": "q2_10",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "Simplify using BODMAS: 24 + 12 ÷ 4 x 2 - 6",
+        "difficulty": "moderate",
+        "question": "Simplify:   [165 − {(2/3) of 72 + 18}] × 2 + 14 = ?",
         "options": [
-          "20",
-          "22",
-          "24",
-          "26",
-          "28"
+          "194",
+          "206",
+          "212",
+          "220",
+          "234"
         ],
         "correct_index": 2,
-        "shortcut_method": "Apply BODMAS (Division & Multiplication first): 12 ÷ 4 = 3; 3 x 2 = 6. Then addition & subtraction: 24 + 6 - 6 = 24.",
-        "detailed_explanation": "Step 1: Division: 12 ÷ 4 = 3. Step 2: Multiplication: 3 * 2 = 6. The expression becomes 24 + 6 - 6. Step 3: Addition and Subtraction from left to right: 24 + 6 = 30, then 30 - 6 = 24."
+        "shortcut_method": "(2/3)×72 = 48 → 48+18 = 66 → 165−66 = 99 → 99×2 + 14 = 198 + 14 = 212.",
+        "detailed_explanation": "Step 1: Evaluate 'of' inside curly brackets: (2/3) × 72 = 48.\nStep 2: 48 + 18 = 66.\nStep 3: 165 − 66 = 99.\nStep 4: 99 × 2 + 14 = 198 + 14 = 212."
       },
       {
         "id": "q2_11",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "Evaluate: 50 - [20 + {10 - (5 + 2)}]",
+        "difficulty": "hard",
+        "question": "Evaluate:   (85² − 65²) ÷ 20 + 62.5% of 192 = ?",
         "options": [
-          "23",
-          "25",
-          "27",
-          "29",
-          "31"
+          "250",
+          "260",
+          "270",
+          "280",
+          "295"
         ],
         "correct_index": 2,
-        "shortcut_method": "Solve innermost brackets first: (5+2)=7. Then {10-7}=3. Then [20+3]=23. Finally 50-23 = 27.",
-        "detailed_explanation": "Step 1: Innermost parentheses: (5 + 2) = 7. Step 2: Curly braces: {10 - 7} = 3. Step 3: Square brackets: [20 + 3] = 23. Step 4: Subtraction from 50: 50 - 23 = 27."
+        "shortcut_method": "(85+65)(85−65)/20 = 150×20/20 = 150!  5/8 × 192 = 120.  150 + 120 = 270.",
+        "detailed_explanation": "Step 1: Use (a² − b²) = (a + b)(a − b): (85 + 65)(85 − 65) = 150 × 20.\nStep 2: Dividing by 20 cancels neatly to 150.\nStep 3: 62.5% = 5/8 → (5/8) × 192 = 120.\nStep 4: 150 + 120 = 270."
       },
       {
         "id": "q2_12",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "Find the value of 15 + 3 x (8 - 5) ÷ 3",
+        "difficulty": "hard",
+        "question": "Find x:   2^(3x − 1) × 4ˣ = 8⁶ × 2",
         "options": [
-          "16",
-          "17",
-          "18",
-          "19",
-          "20"
+          "2.5",
+          "3.5",
+          "4",
+          "5",
+          "6"
         ],
         "correct_index": 2,
-        "shortcut_method": "Bracket: (8-5) = 3. Expression: 15 + 3 x 3 ÷ 3. Division/Multiplication: 3 x 3 ÷ 3 = 3. Addition: 15 + 3 = 18.",
-        "detailed_explanation": "Step 1: Brackets: (8 - 5) = 3. Expression is now 15 + 3 * 3 ÷ 3. Step 2: Multiplication and Division from left to right: 3 * 3 = 9, then 9 ÷ 3 = 3. Step 3: Addition: 15 + 3 = 18."
+        "shortcut_method": "All base 2: (3x − 1) + 2x = 18 + 1 → 5x − 1 = 19 → 5x = 20 → x = 4.",
+        "detailed_explanation": "Step 1: Rewrite with base 2: 4ˣ = 2^(2x), 8⁶ = (2³)⁶ = 2¹⁸.\nStep 2: Left side: 2^(3x − 1 + 2x) = 2^(5x − 1).\nStep 3: Right side: 2¹⁸ × 2¹ = 2¹⁹.\nStep 4: Equate exponents: 5x − 1 = 19 → 5x = 20 → x = 4."
       },
       {
         "id": "q2_13",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "Simplify: 36 ÷ [3 + 3 × (5 − 3)]",
+        "difficulty": "moderate",
+        "question": "Simplify:   288 ÷ [6 + 3 × (9 − 5)] × 7 − 29 = ?",
         "options": [
-          "2",
-          "4",
-          "6",
-          "8",
-          "10"
+          "72",
+          "79",
+          "83",
+          "89",
+          "96"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Innermost out: (5 − 3) = 2 → 3 × 2 = 6 → 3 + 6 = 9 → 36 ÷ 9 = 4.",
-        "detailed_explanation": "Step 1: Solve parentheses: (5 − 3) = 2.\nStep 2: Multiply inside brackets: 3 × 2 = 6.\nStep 3: Add inside brackets: 3 + 6 = 9.\nStep 4: Divide: 36 ÷ 9 = 4."
+        "correct_index": 2,
+        "shortcut_method": "Bracket: (9−5)=4 → 3×4=12 → 6+12=18.  288 ÷ 18 = 16.  16 × 7 − 29 = 112 − 29 = 83.",
+        "detailed_explanation": "Step 1: Inner bracket: (9 − 5) = 4.\nStep 2: Multiply inside square bracket: 3 × 4 = 12 → 6 + 12 = 18.\nStep 3: Left-to-right divide & multiply: 288 ÷ 18 = 16 → 16 × 7 = 112.\nStep 4: 112 − 29 = 83."
       },
       {
         "id": "q2_14",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "What is the value of 8 + 8 x 8 ÷ 8 - 8?",
+        "difficulty": "hard",
+        "question": "Find ?:   [3¾ + 1⅚ − 1¹⁄₁₂] × 8 + √1156 = ?",
         "options": [
-          "0",
-          "8",
-          "16",
-          "64",
-          "72"
+          "58",
+          "65",
+          "70",
+          "76",
+          "84"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Perform multiplication/division first: 8 x 8 ÷ 8 = 8. Expression: 8 + 8 - 8 = 8.",
-        "detailed_explanation": "Step 1: Multiplication and Division: 8 * 8 = 64, then 64 ÷ 8 = 8. Step 2: The expression becomes 8 + 8 - 8. Step 3: Addition and subtraction from left to right: 8 + 8 = 16, then 16 - 8 = 8."
+        "correct_index": 2,
+        "shortcut_method": "Whole: 3+1−1 = 3.  Fractions (base 12): (9+10−1)/12 = 18/12 = 1.5.  Total 4.5 × 8 = 36.  36 + 34 = 70.",
+        "detailed_explanation": "Step 1: Convert to twelfths: 45/12 + 22/12 − 13/12 = 54/12 = 9/2 = 4.5.\nStep 2: 4.5 × 8 = 36.\nStep 3: √1156 = 34 (34² = 1156).\nStep 4: 36 + 34 = 70."
       },
       {
         "id": "q2_15",
         "syllabus_ref": "QA-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "beginner",
-        "question": "Simplify: 18 - 3 x 2 + 6 ÷ 3",
+        "difficulty": "moderate",
+        "question": "Evaluate:   (0.64 ÷ 0.016) + (11.11% of 279) − (25% of 148) = ?",
         "options": [
-          "10",
-          "12",
-          "14",
-          "16",
-          "18"
+          "26",
+          "31",
+          "34",
+          "38",
+          "45"
         ],
         "correct_index": 2,
-        "shortcut_method": "Multiplication & Division first: 3 x 2 = 6 and 6 ÷ 3 = 2. Expression: 18 - 6 + 2 = 14.",
-        "detailed_explanation": "Step 1: Perform multiplication: 3 * 2 = 6. Step 2: Perform division: 6 ÷ 3 = 2. Step 3: Rewrite the expression: 18 - 6 + 2. Step 4: Perform addition and subtraction from left to right: 18 - 6 = 12, 12 + 2 = 14."
+        "shortcut_method": "640 ÷ 16 = 40.  11.11% = 1/9 → 279/9 = 31.  1/4 of 148 = 37.  40 + 31 − 37 = 34.",
+        "detailed_explanation": "Step 1: Shift decimals ×1000: 0.64 ÷ 0.016 = 640 ÷ 16 = 40.\nStep 2: 11.11% ≈ 1/9 → 279 ÷ 9 = 31.\nStep 3: 25% of 148 = 148 ÷ 4 = 37.\nStep 4: 40 + 31 − 37 = 34."
       }
     ]
   },
@@ -589,7 +601,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "moderate",
         "question": "Directions: Study the given information and answer the question.\n'W @ X' means 'W > X'\n'W # X' means 'W >= X'\n'W $ X' means 'W = X'\n'W % X' means 'W <= X'\n'W * X' means 'W < X'\n\nStatements: W @ X, X # Y, Y $ Z, Z % K\nConclusions:\nI. W @ Z\nII. X # Z",
         "options": [
           "Only Conclusion I follows",
@@ -607,7 +619,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "moderate",
         "question": "Directions: Decode the symbols as follows:\n'A # B' means 'A >= B'\n'A @ B' means 'A > B'\n'A $ B' means 'A = B'\n'A % B' means 'A <= B'\n'A * B' means 'A < B'\n\nStatements: H # I, I $ J, J % K\nConclusions:\nI. H @ J\nII. H $ J",
         "options": [
           "Only Conclusion I follows",
@@ -625,7 +637,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "moderate",
         "question": "Directions: In the following questions, symbols @, #, $, %, and * are used:\n'P @ Q' means 'P > Q'\n'P # Q' means 'P >= Q'\n'P $ Q' means 'P = Q'\n'P % Q' means 'P <= Q'\n'P * Q' means 'P < Q'\n\nStatements: F @ G; H % G; H # K\nConclusions:\nI. F @ K\nII. G # K",
         "options": [
           "Only Conclusion I follows",
@@ -643,7 +655,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "moderate",
         "question": "Directions: Given the symbol definitions:\n'@' represents '>', '#' represents '>=', '$' represents '=', '%' represents '<=', '*' represents '<'.\n\nWhich of the following symbols should replace the question mark (?) in the statement 'P @ Q ? R # S $ T' to make the conclusion 'P @ T' definitely true?",
         "options": [
           "Either @, #, or $",
@@ -661,7 +673,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "moderate",
         "question": "Directions: Symbols are defined as follows:\n'A ! B' means 'A is not equal to B'\n'A @ B' means 'A is greater than B'\n'A $ B' means 'A is equal to B'\n\nStatements: X @ Y ! Z $ W\nConclusions:\nI. Z ! Y\nII. X @ W",
         "options": [
           "Only Conclusion I follows",
@@ -679,7 +691,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 2,
-        "difficulty": "intermediate",
+        "difficulty": "hard",
         "question": "Directions: Symbols @, #, $, %, and * are defined as:\n'A @ B' means 'A > B'\n'A # B' means 'A >= B'\n'A $ B' means 'A = B'\n'A % B' means 'A <= B'\n'A * B' means 'A < B'\n\nStatements: U % V, V * W, W $ X, X # Y\nConclusions:\nI. U * X\nII. V * Y",
         "options": [
           "Only Conclusion I follows",
@@ -769,7 +781,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "intermediate",
+        "difficulty": "hard",
         "question": "Statements: X > Y >= Z; W < V <= Z; U = V\nConclusions:\nI. X > V\nII. Y >= U",
         "options": [
           "Only Conclusion I follows",
@@ -787,7 +799,7 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "intermediate",
+        "difficulty": "hard",
         "question": "Statements: A != B = C > D\nConclusions:\nI. A != C\nII. B > D",
         "options": [
           "Only Conclusion I follows",

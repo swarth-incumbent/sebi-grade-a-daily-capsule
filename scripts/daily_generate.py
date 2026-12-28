@@ -158,34 +158,40 @@ def main():
 
     # Batch 1: GA Hinglish Story Capsule + Fact-Lock + 10 MCQs
     ga_m = day_meta["modules"]["ga"]
-    ga_prompt = f"""You are a 20-year SEBI Grade A faculty expert creating Day {day_num} General Awareness Capsule.
+    ga_prompt = f"""You are a veteran Indian banking & financial-market exam faculty creating Day {day_num} General Awareness Capsule.
 Target Backlog Topic: {ga_m['backlog_topic']} ({ga_m['syllabus_ref']})
 Context Note: {ga_m['backlog_note']}
-Fresh Last-24h Official RSS Items (pick only SEBI/RBI/Economy/Finance-relevant ones):
+Fresh Last-24h Official RSS Items (pick only economy, banking, market, policy & governance-relevant ones):
 {rss_blob}
 Previous Days Covered (include {ga_m['cumulative_revision_mcqs']} cumulative revision MCQs from these):
 {prior_topics_summary(plan, day_num, 'ga')}
 
-STRICT STYLE RULE:
-- Write the story in NATURAL, VIVID, MEMORABLE **Hinglish in Roman script** (mix of Hindi + English, e.g., "Mumbai ke BKC office mein subah-subah jab Tuhin Kanta Pandey ne table pe file rakhi...").
-- Wrap exact exam numbers/dates/names inside ==double equals== so the UI highlights them automatically!
-- Follow the story with exact English bullets in fact_lock.
-- Never invent fake circular numbers or fake statistics. If referencing an uncertain RSS item, stick strictly to the RSS summary.
+STRICT LANGUAGE & CLARITY RULES (CRITICAL):
+- Write the story in NATURAL, SIMPLE, VIVID **Hinglish in Roman script** (mix of everyday Hindi + easy English) so a beginner remembers every fact effortlessly.
+- **NO unexplained jargon, keywords, technical terminologies, or short forms anywhere** (story, fresh_wire, fact_lock, or explanations). Whenever a short form or technical term MUST appear (e.g., for exam recognition), ALWAYS spell out its full meaning in plain everyday words right next to it (e.g., instead of "SDF 5.75% aur MSF 6.25%", write "ek rate jis par banks apna extra paisa Reserve Bank ke paas bina girvi rakhe jama karte hain (Standing Deposit Facility — 5.75%), aur ek rate jis par emergency mein banks mehenga loan lete hain (Marginal Standing Facility — 6.25%)").
+- Wrap key exam numbers/dates/names inside ==double equals== so the UI highlights them.
+- In `fresh_wire`, do NOT keep repeating "SEBI", "Phase I GA", "Phase II Paper 2", or official press-release codes as filler. Simply give a short crisp `note` starting with either **"Trap:"** or **"Frequently Asked:"** telling the student what subtle detail examiners twist.
+- Never invent fake circular numbers, fake dates, or unverified policy claims. Stick strictly to the RSS summaries and verified backlog context.
+
+STRICT DIFFICULTY RULE (EXAM-LEVEL OR HARDER):
+- Public officer exams test deep multi-statement traps, NOT trivial one-liners.
+- At least 5 of the 10 MCQs MUST be **multi-statement** ("Consider the following statements: I..., II..., III... Which of the above is/are correct?"), **INCORRECT-statement**, or **close numerical/threshold swap traps**.
+- Every MCQ explanation must be plain English with zero unexplained abbreviations.
 
 Return ONLY valid JSON:
 {{
-  "story_title": "<catchy headline>",
-  "story_subtitle": "<1-line summary of fresh + backlog weave>",
+  "story_title": "<catchy plain-language headline>",
+  "story_subtitle": "<1-line plain summary — no acronym soup>",
   "story_scenes": [
     {{"label": "Scene 1 · ...", "paragraphs": ["...", "..."]}},
     {{"label": "Scene 2 · ...", "paragraphs": ["...", "..."]}},
     {{"label": "Scene 3 · ...", "paragraphs": ["...", "..."]}}
   ],
   "fresh_wire": [
-    {{"date": "...", "source": "...", "title": "...", "sebi_angle": "<why SEBI may ask this>"}}
+    {{"date": "...", "source": "...", "title": "<plain title>", "tag": "Trap|Frequently Asked", "note": "<crisp 1-line warning without repeating exam names>"}}
   ],
   "fact_lock": [
-    {{"tag": "SEBI|RBI|MACRO|SCHEME|REPORT|STATIC", "text": "<crisp exact fact in English>"}}
+    {{"tag": "TRAP|FREQUENT|RATES|MARKETS|ECONOMY|RULES|STATIC", "text": "<plain-English exact fact; spell out any short form in brackets>"}}
   ],
   "mcqs": [
     {{
@@ -193,30 +199,36 @@ Return ONLY valid JSON:
       "syllabus_ref": "GA-U1",
       "origin": "new|revision",
       "source_day": <int>,
-      "difficulty": "easy|moderate|hard",
+      "difficulty": "moderate|hard",
       "question": "...",
       "options": ["...", "...", "...", "...", "..."],
       "correct_index": <0-4>,
-      "explanation": "..."
+      "explanation": "<plain English explanation, no unexplained short forms>"
     }}
   ]
 }}
 Generate EXACTLY 10 MCQs ({ga_m['new_mcqs']} origin='new', {ga_m['cumulative_revision_mcqs']} origin='revision')."""
     ga_data = call_gemini_json(ga_prompt, api_key)
 
-    # Batch 2 & 3: Quant & Reasoning (15 Qs each, dual solutions, solve-first)
+    # Batch 2 & 3: Quant & Reasoning (15 Qs each, exam-level or harder, dual solutions, solve-first)
     def gen_quiz_batch(section: str) -> dict:
         m = day_meta["modules"][section]
-        prompt = f"""You are a senior SEBI Grade A Phase I Paper 1 question setter.
+        prompt = f"""You are a tough senior Indian officer-level exam question setter (Bank PO Mains / Regulatory Officer Grade A standard).
 Section: {section.upper()} | Day {day_num}
 Today's Topic: {m['topic']} ({m['syllabus_ref']})
-Subtopics: {', '.join(m['subtopics'])} | Difficulty: {m['difficulty']}
+Subtopics: {', '.join(m['subtopics'])} | Target Floor: EXAM-LEVEL OR HARDER (no easy school-level warmups!)
 Split: EXACTLY {m['new_questions']} origin='new' questions from today's topic + {m['cumulative_revision_questions']} origin='revision' questions from previous days:
 {prior_topics_summary(plan, day_num, section)}
 
+DIFFICULTY FLOOR (CRITICAL):
+- NEVER write trivial one-step school arithmetic (NO "5.98 x 14.02", NO "8 + 8 x 8 / 8 - 8", NO "184 + 316 - 225", NO simple single-line direct inequalities with zero traps).
+- QUANT: Every question must take 2–4 real steps (mixed fractions, nested roots/surds, decimal approximations with close options, percentage-to-fraction combos, multi-condition word problems, exponent/equation traps, or two-variable comparisons). Mix ~60% moderate-hard + ~40% hard.
+- REASONING: Include multi-statement bridges (3–4 segments), coded symbols (including "neither greater nor smaller", "not equal to"), complementary either-or traps, "Only a few" / negation traps, and close distractors.
+- Avoid unexplained jargon or short forms in explanations — write plain, crisp English steps.
+
 ACCURACY GUARANTEE (CRITICAL):
 - Solve every single question step-by-step internally BEFORE locking options.
-- All 5 options MUST be distinct and mathematically/logically unambiguous.
+- All 5 options MUST be distinct, close/plausible distractors, and mathematically/logically unambiguous.
 - Double-check that options[correct_index] EXACTLY matches your detailed_explanation final result.
 - NEVER include internal thinking, self-corrections, "Wait", "Let's re-verify", or "Let's adjust" inside any JSON field. Emit ONLY polished final student-facing text.
 - Include BOTH methodologies for every single question (no pre-reading lesson needed):
@@ -231,7 +243,7 @@ Return ONLY valid JSON:
       "syllabus_ref": "{m['syllabus_ref']}",
       "origin": "new|revision",
       "source_day": <int>,
-      "difficulty": "moderate",
+      "difficulty": "moderate|hard",
       "question": "...",
       "options": ["...", "...", "...", "...", "..."],
       "correct_index": <0-4>,
@@ -248,21 +260,23 @@ Generate EXACTLY 15 questions."""
 
     # Batch 4: Descriptive English
     de_m = day_meta["modules"]["descriptive_english"]
-    de_prompt = f"""You are a strict 20-year SEBI Grade A Phase II Paper 1 Descriptive English teacher.
+    de_prompt = f"""You are a strict 20-year senior Descriptive English teacher for Indian regulatory officer exams.
 Day {day_num} ({day_meta['weekday']}) Task: {de_m['task_type'].upper()} ({de_m['marks']} marks)
 Topic / Title: {de_m['title']}
 Coaching Focus: {de_m['coaching_focus']}
 Word Limit: {de_m['word_limit']['min']}–{de_m['word_limit']['max']} words (target {de_m['word_limit']['target']})
 
+Use clear, simple, formal English without unnecessary jargon or unexplained short forms (always spell out any term on first mention).
+
 Return ONLY valid JSON:
 {{
   "task_type": "{de_m['task_type']}",
   "prompt": "{de_m['title']}",
-  "structure_guide": "<concise 2-3 sentence Day-{day_num} coaching instruction explaining exact structure/rules before typing>",
-  "passage": "<original 320-380 word SEBI/finance editorial passage if task_type is precis or rc, else empty string>",
-  "questions": ["<5 RC questions if task_type is rc, else empty array>"],
-  "model_answer": "<high-scoring SEBI-standard model answer strictly within the word limit>",
-  "model_notes": ["<3 brief notes highlighting why this model answer scores 80%+>"]
+  "structure_guide": "<concise 2-3 sentence Day-{day_num} plain-English coaching blueprint explaining exact structure/rules before typing>",
+  "passage": "<original 320-380 word finance/economy editorial passage if task_type is precis or rc, else empty string>",
+  "questions": ["<5 sharp inference/paraphrase RC questions if task_type is rc, else empty array>"],
+  "model_answer": "<high-scoring crisp model answer strictly within the word limit>",
+  "model_notes": ["<3 brief plain-English notes highlighting what earns high marks>"]
 }}"""
     de_data = call_gemini_json(de_prompt, api_key)
 

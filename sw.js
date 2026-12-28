@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sebi-master-v6';
+const CACHE_NAME = 'sebi-master-v7';
 const STATIC_ASSETS = [
   './',
   './index.html',

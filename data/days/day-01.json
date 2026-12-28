@@ -2,72 +2,115 @@
   "day": 1,
   "date": "2026-12-28",
   "weekday": "Monday",
-  "generated_at": "2026-12-28T12:45:00Z",
+  "generated_at": "2026-12-28T19:56:00Z",
   "ga": {
-    "story_title": "Mumbai Ke Do Tower: RBI Ka Rate Brake Aur SEBI Ka Bada Makeover!",
-    "story_subtitle": "Day 1 Master Anchor Story — Dec 2026 ke sabse high-probability SEBI, RBI, FSDC aur inflation facts ek hi scene mein lock karo.",
+    "story_title": "Mumbai Ke Do Office: Mehngai Par Brake Aur Small Company Shares Ke Naye Rules",
+    "story_subtitle": "Day 1 Anchor Story — Har short form aur tough word ko simple Hindi-English mein samjho, taaki exam ka har trap pakad sako.",
     "story_scenes": [
       {
-        "label": "Scene 1 · Mint Road Par Tension — 64th MPC & Inflation Ka Jhatka",
+        "label": "Scene 1 · Mint Road Par Chinta — Mehngai Ka Jump Aur Interest Rate Badhana",
         "paragraphs": [
-          "December 2026 ki thandi subah Mumbai ke Mint Road par RBI headquarters mein coffee thandi ho chuki thi. Governor ==Shri Sanjay Malhotra== ne whiteboard par ek laal circle banaya: \"Doston, sabzi aur dal ke daam haath se nikal rahe hain! October 2026 mein retail CPI inflation ==6.09%== (food ==8.94%==) aur November mein ==6.17%== pahunch gaya — do saal mein pehli baar hamari ==6%== upper tolerance band toot gayi!\"",
-          "Toh ==64th MPC (Dec 2–4, 2026)== ne decide kiya ki brake aur zor se dabao. Policy **Repo Rate** ko seedha ==+50 bps== badha kar ==6.00%== kar diya gaya (October ke +25 bps ko milakar cumulative ==+75 bps== hike!). Jaise hi Repo upar gaya, corridor bhi upar khiska: floor **SDF** ==5.75%== aur ceiling **MSF / Bank Rate** ==6.25%==. **CRR** ko ==3.00%== aur **SLR** ko ==18.00%== par untouched rakha gaya. Stance ka naam lock rakha gaya: ==calibrated tightening== — matlab ya toh pause ya phir hike, rate cut ka sapna abhi bhool jao!",
-          "Minutes ==Dec 18, 2026== ko release hue aur FY27 GDP projection ==7.5%== par solid raha, jabki FY27 CPI forecast ==5.3%== par set kiya gaya."
+          "December 2026 ki thandi subah Mumbai mein Reserve Bank of India (desh ka central bank) ke head office mein meeting chal rahi thi. Governor ==Sanjay Malhotra== ne board par laal nishaan banaya: \"Aam logo ke liye roz ke samaan ki mehngai — jise **Consumer Price Index (CPI)** yaani retail inflation kehte hain — October 2026 mein ==6.09%== (sirf khane-peene ki cheezein ==8.94%==) aur November 2026 mein ==6.17%== pahunch gayi hai. Pichhle 2 saal mein pehli baar hamari upar ki safe limit ==6%== toot gayi hai!\"",
+          "Isko rokne ke liye ==2 se 4 December 2026== ko 6-member **Monetary Policy Committee** (woh team jo interest rates decide karti hai — iski ==64th meeting== thi) ne apna main loan rate, jise **Repo Rate** kehte hain (jis rate par banks central bank se short-term paisa udhaar lete hain), ==0.50% (50 basis points)== badha kar ==6.00%== kar diya. October ke 0.25% hike ko milakar total ==0.75% (75 basis points)== badh chuka hai. *(Simple rule: 1 basis point = 0.01%, toh 50 basis points = 0.50%.)*",
+          "Jaise hi main rate badha, do saathi rates bhi upar gaye: pehla woh rate jis par banks apna extra paisa bina kuch girvi rakhe central bank ke paas jama karte hain — **Standing Deposit Facility** (==5.75%==, neeche ki limit). Doosra woh rate jis par emergency mein banks mehenga loan lete hain — **Marginal Standing Facility** aur **Bank Rate** (==6.25%==, upar ki limit). Do reserve rules bilkul nahi badle: banks ko jo cash central bank ke paas alag rakhna padta hai (**Cash Reserve Ratio** = ==3.00%==) aur jo paisa safe government bonds ya gold mein rakhna padta hai (**Statutory Liquidity Ratio** = ==18.00%==).",
+          "Team ne apna mood **calibrated tightening** rakha — iska seedha matlab hai ki aage rate ya toh rukenge ya aur badhenge, ghatne (rate cut) ka chance abhi nahi hai. ==18 December 2026== ko meeting ke written notes (minutes) aaye, jinmein poore financial year 2026–27 ke liye desh ki growth (**Gross Domestic Product** — yaani saal bhar mein bani sab cheezon aur services ki total value) ka estimate ==7.5%== aur saal bhar ki average mehngai ka estimate ==5.3%== rakha gaya."
         ]
       },
       {
-        "label": "Scene 2 · 21 December — Jab Saare Financial Boss Ek Table Par Baithe",
+        "label": "Scene 2 · 21 December — Jab Saare Bade Financial Boss Ek Hi Table Par Mile",
         "paragraphs": [
-          "Teen din baad, ==21 December 2026== ko RBI Governor ne ==34th FSDC Sub-Committee meeting== host ki. Imagine karo Avengers assemble ho rahe hain India ke finance ke liye! Table par kaun-kaun tha? Yaad rakhne ka shortcut: **S-I-P-I-I**!",
-          "**S** = SEBI Chairperson ==Tuhin Kanta Pandey== · **I** = IRDAI Chair ==Ajay Seth== · **P** = PFRDA Chair ==S. Ramann== · **I** = IBBI Chair ==Rahul Madan== · **I** = IFSCA (GIFT City) Chair ==K. Rajaraman==! Saath mein govt ke chief economist ==Dr. V. Anantha Nageswaran== bhi baithe aur geopolitical + weather (El Niño) risks par radar on rakhne ka message diya."
+          "==21 December 2026== ko Reserve Bank Governor ne ==34th Financial Stability and Development Council Sub-Committee== ki meeting host ki — seedhi bhasha mein woh meeting jahan desh ke saare bade paise-waale regulators milkar dekhte hain ki kisi bank, share market, ya insurance sector mein koi khatra toh nahi aa raha.",
+          "Table par baithe saare heads ko is ek line se yaad rakho: share market regulator **Securities and Exchange Board of India** ke head ==Tuhin Kanta Pandey==; insurance regulator **Insurance Regulatory and Development Authority of India** ke head ==Ajay Seth==; pension regulator **Pension Fund Regulatory and Development Authority** ke head ==S. Ramann==; doobi hui companies ka faisla karne wale **Insolvency and Bankruptcy Board of India** ke head ==Rahul Madan==; aur Gujarat ke international finance hub (**International Financial Services Centres Authority**, GIFT City) ke head ==K. Rajaraman==. Government ke **Chief Economic Adviser** ==Dr. V. Anantha Nageswaran== bhi maujood the. Sabne kaha ki kharab mausam (El Niño) aur global wars se mehngai par nazar rakho."
         ]
       },
       {
-        "label": "Scene 3 · 22 & 23 December — BKC Tower Mein SEBI Ka 8-Point Dhamaka + Vacancy Gift!",
+        "label": "Scene 3 · 22 Aur 23 December — Small Company Shares, Big Funds Aur 184 Seats",
         "paragraphs": [
-          "Agle hi din, ==22 December 2026== ko Bandra-Kurla Complex (BKC) mein ==216th SEBI Board Meeting (PR No. 85/2026)== hui. Tuhin Kanta Pandey ne capital markets ko ekdum clean aur accessible banane ke liye bade reforms approve kiye. Sabse bada spotlight tha **SME IPO Overhaul**: ab entry paid-up capital se nahi balki **market capitalisation** se decide hogi; avg operating profit gate badha kar ==₹3 crore== kiya gaya; retail-friendly banate hue minimum application size ==₹2 lakh se ghata kar ₹1 lakh== (4 lots × ₹25,000) kar diya gaya; aur minimum allottees ==200 se 500== badha diye gaye! Compulsory 100% underwriting aur market making ko tata bol diya gaya.",
-          "Chaar aur super-fast facts lock karo: (1) Ab ==Monitoring Agency== **har issue** ke liye mandatory hogi (size kuch bhi ho). (2) **AIFs** mein investor consent uniform ==75% by value== kar diya gaya. (3) **FPIs** ka heavy **Additional Disclosure Framework (ADF)** look-through hataya gaya. (4) **Gold & Silver ETFs** mein sirf registered vault managers chalenge, aur **NISM** ko ==UGC Deemed-to-be-University== status dilwane ki process aage badhegi.",
-          "Aur climax? Agle din, ==23 December 2026==, SEBI ne tumhare exam ka Advance Intimation nikaal diya: ==184 total vacancies== (7 streams), jismein General Stream ki ==125 seats== hain! Detailed notification date lock rakho: ==29 January 2027==!"
+          "Agle din, ==22 December 2026== ko Mumbai ke Bandra-Kurla Complex mein share market regulator ki ==216th Board Meeting== hui. Ismein kai bade badlaav approve hue (dhyaan rakho: ye abhi Board approvals hain, official government notification ke baad law banenge!). Sabse bada change **chhoti aur medium companies ke pehle public share issues (Small and Medium Enterprises Initial Public Offering)** mein hua: pehle company ke chhote-bade ka faisla uski pure share capital se hota tha, ab ==market value (market capitalisation)== se hoga. Profit ki shart badha kar average ==₹3 crore== operating profit ki gayi. Aam logo ke liye entry sasti ki gayi — minimum application amount ==₹2 lakh se ghata kar ₹1 lakh== (4 lots of ₹25,000) kiya gaya, aur kam se kam share pane walon ki ginti ==200 se badha kar 500== kar di gayi. Saath hi 100% guarantee-buying (underwriting) ki majboori bhi hata di gayi.",
+          "Chaar aur zaroori changes ekdum simple bhasha mein samjho: (1) Ab har public share issue ke paise ka hisaab rakhne ke liye ek independent **Monitoring Agency** rakhna zaroori hoga, chahe issue kitna bhi chhota ho. (2) Bade ameer investors ke private pooled funds (**Alternative Investment Funds**) mein kisi bade badlaav ke liye investors ki manzoori ab barabar ==75% by value== hogi. (3) Videshi bade investors (**Foreign Portfolio Investors**) par lagne wala extra owner-tracking disclosure rule hata diya gaya. (4) **Gold aur Silver Exchange Traded Funds** (woh share-market funds jo sona-chandi mein invest karte hain) mein sona-chandi sirf registered **vault managers** ke paas hi rakha jayega, aur training institute **National Institute of Securities Markets** ko University Grants Commission se **Deemed-to-be-University** darja dilwane ki process aage badhegi.",
+          "Aur agle hi din, ==23 December 2026== ko tumhare exam ka short advance notice aa gaya: ==184 total vacancies== (7 streams), jismein General Stream ki ==125 seats== hain! Full detailed notification ki expected date hai ==29 January 2027==."
         ]
       }
     ],
     "fresh_wire": [
       {
         "date": "23 Dec 2026",
-        "source": "SEBI Careers",
-        "title": "SEBI Grade A 2026 Advance Intimation Released",
-        "sebi_angle": "184 total vacancies (125 General Stream); detailed notification & exam dates due Jan 29, 2027."
+        "source": "Official Careers Notice",
+        "title": "Advance Recruitment Notice: 184 Officer Posts (125 General Stream)",
+        "tag": "Frequently Asked",
+        "note": "Frequently Asked: Remember the exact split (184 total across 7 streams, 125 General) and expected detailed notification date (29 January 2027)."
       },
       {
         "date": "22 Dec 2026",
-        "source": "SEBI PR 85/2026",
-        "title": "216th SEBI Board Meeting Approves SME IPO, AIF & FPI Reforms",
-        "sebi_angle": "Ultra-high probability for Phase I GA & Phase II Finance/Paper 2 multi-statement MCQs."
+        "source": "Market Regulator Release",
+        "title": "216th Board Meeting: Small-Company Public Issues & Fund Rules Updated",
+        "tag": "Trap",
+        "note": "Trap: Minimum application fell from ₹2 lakh to ₹1 lakh (NOT ₹50,000), minimum allottees jumped from 200 to 500, and these take effect only after official gazette notification."
       },
       {
         "date": "21 Dec 2026",
-        "source": "RBI Press Release",
-        "title": "34th FSDC Sub-Committee Reviews Financial Stability Risks",
-        "sebi_angle": "Verify all 6 regulatory chiefs (RBI, SEBI, IRDAI, PFRDA, IBBI, IFSCA) in one shot."
+        "source": "Central Bank Release",
+        "title": "34th Financial Stability Sub-Committee Meeting Held",
+        "tag": "Trap",
+        "note": "Trap: Examiners swap regulatory heads! Insolvency board head is Rahul Madan (NOT the former chief), and insurance regulator head is Ajay Seth."
       },
       {
         "date": "18 Dec 2026",
-        "source": "RBI MPC Minutes",
-        "title": "Minutes of 64th MPC Meeting (Dec 2–4, 2026) Published",
-        "sebi_angle": "Repo at 6.00% (+50 bps), calibrated tightening stance, food & El Niño inflation risk."
+        "source": "Central Bank Minutes",
+        "title": "December Policy Meeting Notes: Main Rate Now 6.00%",
+        "tag": "Trap",
+        "note": "Trap: Do NOT confuse the cumulative tightening (+0.75% since October) with the single December hike (+0.50%). Policy stance is 'calibrated tightening', not 'neutral'."
       }
     ],
     "fact_lock": [
-      { "tag": "RBI", "text": "64th MPC (Dec 2–4, 2026): Repo 6.00% (+50 bps; +75 bps since Oct 2026) | SDF 5.75% | MSF & Bank Rate 6.25% | CRR 3.00% | SLR 18.00% | Stance: 'calibrated tightening'." },
-      { "tag": "MACRO", "text": "India's retail CPI inflation hit 6.09% (Oct 2026, food 8.94%) and 6.17% (Nov 2026) — breaching RBI's 6% upper tolerance limit for the first time in 2 years." },
-      { "tag": "RBI", "text": "RBI FY27 projections (Dec 2026 MPC): Real GDP growth at 7.5%; CPI inflation projected at 5.3%." },
-      { "tag": "SEBI", "text": "216th SEBI Board Meeting (Dec 22, 2026, PR 85/2026): SME IPO minimum application reduced from ₹2 lakh to ₹1 lakh (4 lots × ₹25,000); min allottees raised from 200 to 500." },
-      { "tag": "SEBI", "text": "SME IPO eligibility shifted from paid-up capital to post-issue market-cap thresholds; average operating profit raised to ₹3 crore; 100% compulsory underwriting removed." },
-      { "tag": "SEBI", "text": "Monitoring Agency made mandatory for ALL issuances irrespective of issue size; AIF investor consent unified at 75% by value; FPI ADF look-through disclosures scrapped." },
-      { "tag": "SEBI", "text": "Gold & Silver ETFs: SEBI approved harmonised custodian rules mandating registered vault managers; NISM to seek UGC Deemed-to-be-University status." },
-      { "tag": "STATIC", "text": "Regulatory Heads (verified Dec 21, 2026): RBI Gov Sanjay Malhotra | SEBI Tuhin Kanta Pandey | IRDAI Ajay Seth | PFRDA S. Ramann | IBBI Rahul Madan | IFSCA K. Rajaraman." },
-      { "tag": "STATIC", "text": "SEBI established 1988 (non-statutory), granted statutory status on Jan 30, 1992 under SEBI Act, 1992. HQ: Mumbai." },
-      { "tag": "SEBI", "text": "SEBI Grade A 2026 Advance Intimation (Dec 23, 2026): 184 total vacancies across 7 streams (125 General); detailed notification due Jan 29, 2027." }
+      {
+        "tag": "TRAP",
+        "text": "December 2026 rate hike was +0.50% (50 basis points) to 6.00%, while cumulative tightening since October 2026 is +0.75% (75 basis points). Stance is 'calibrated tightening' (meaning only pause or hike, no cut)."
+      },
+      {
+        "tag": "RATES",
+        "text": "Rate corridor (Dec 2026): Standing Deposit Facility (no-collateral deposit floor) = 5.75% | Repo Rate (main bank borrowing rate) = 6.00% | Marginal Standing Facility & Bank Rate (emergency ceiling) = 6.25%."
+      },
+      {
+        "tag": "RATES",
+        "text": "Unchanged bank reserve rules (Dec 2026): Cash Reserve Ratio (cash kept with central bank) = 3.00% | Statutory Liquidity Ratio (safe bonds/gold kept by banks) = 18.00%."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "Retail inflation (Consumer Price Index) breached the 6% upper comfort limit for the first time in 2 years: 6.09% in October 2026 (food 8.94%) and 6.17% in November 2026."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "Central bank forecasts for financial year 2026–27 (announced Dec 2026): Real economic growth (Gross Domestic Product) = 7.5% | Average retail inflation = 5.3%."
+      },
+      {
+        "tag": "TRAP",
+        "text": "Small and Medium Enterprises public share issue changes (approved Dec 22, 2026; effective after gazette notification): minimum application lowered ₹2 lakh → ₹1 lakh (4 lots × ₹25,000); minimum allottees raised 200 → 500."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "Eligibility for Small vs Main Board shifted from paid-up share capital to post-issue total market value (market capitalisation); minimum average operating profit raised to ₹3 crore; 100% compulsory underwriting dropped."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "Monitoring Agency (independent body checking how raised money is spent) is now required for ALL public issues regardless of size. Private pooled funds (Alternative Investment Funds) now use a uniform 75% investor approval rule by value."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "Extra owner-tracking disclosure rules for large foreign investors (Foreign Portfolio Investors) were removed; Gold & Silver Exchange Traded Funds must use registered vault managers; National Institute of Securities Markets seeks Deemed-to-be-University status."
+      },
+      {
+        "tag": "FREQUENT",
+        "text": "Verified regulator heads (Dec 21, 2026): Central Bank = Sanjay Malhotra | Market Regulator = Tuhin Kanta Pandey | Insurance = Ajay Seth | Pension = S. Ramann | Insolvency Board = Rahul Madan | International Finance Hub = K. Rajaraman."
+      },
+      {
+        "tag": "STATIC",
+        "text": "India's securities market regulator started in 1988 without a separate law, and received legal statutory powers on 30 January 1992 under its 1992 Act. Headquarters: Mumbai."
+      },
+      {
+        "tag": "FREQUENT",
+        "text": "Advance recruitment notice (Dec 23, 2026): 184 total Officer posts across 7 streams (125 General Stream). Detailed advertisement expected 29 January 2027."
+      }
     ],
     "mcqs": [
       {
@@ -75,11 +118,17 @@
         "syllabus_ref": "GA-U2",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "In its 64th Monetary Policy Committee meeting (December 2–4, 2026), by how many basis points did the RBI raise the policy repo rate, and to what level?",
-        "options": ["25 bps to 5.75%", "50 bps to 6.00%", "50 bps to 6.25%", "75 bps to 6.25%", "25 bps to 6.00%"],
-        "correct_index": 1,
-        "explanation": "The Dec 2–4, 2026 MPC raised the repo rate by 50 bps to 6.00%, taking cumulative tightening to 75 bps since Oct 2026."
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding the December 2–4, 2026 Monetary Policy Committee review:\nI. The main lending rate (Repo Rate) was raised by 0.75% in this single meeting to reach 6.00%.\nII. The lower deposit floor without collateral (Standing Deposit Facility) moved to 5.75%, while the emergency borrowing ceiling (Marginal Standing Facility) moved to 6.25%.\nIII. The policy stance was retained as 'calibrated tightening'.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "Only I",
+          "Only I and II",
+          "Only II and III",
+          "Only III",
+          "I, II and III"
+        ],
+        "correct_index": 2,
+        "explanation": "Statement I is a classic trap: the single December hike was +0.50% (50 basis points), whereas +0.75% is the cumulative hike since October 2026. Statements II and III are both correct."
       },
       {
         "id": "ga1_2",
@@ -87,16 +136,16 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Which combination of RBI corridor and reserve ratios accurately reflects the December 2026 Monetary Policy Statement?",
+        "question": "Which combination accurately shows the two bank reserve requirements left UNCHANGED in December 2026, along with the central bank's 2026–27 growth and inflation forecasts?",
         "options": [
-          "SDF 5.50%, MSF 6.25%, CRR 4.00%, SLR 18.00%",
-          "SDF 5.75%, MSF 6.25%, CRR 3.00%, SLR 18.00%",
-          "SDF 5.75%, MSF 6.50%, CRR 3.00%, SLR 18.50%",
-          "SDF 5.25%, MSF 6.00%, CRR 3.50%, SLR 18.00%",
-          "SDF 5.75%, Bank Rate 6.00%, CRR 3.00%, SLR 18.00%"
+          "Cash reserve 4.00%, safe-bond reserve 18.00%, growth 7.0%, inflation 5.3%",
+          "Cash reserve 3.00%, safe-bond reserve 18.00%, growth 7.5%, inflation 5.3%",
+          "Cash reserve 3.00%, safe-bond reserve 18.50%, growth 7.5%, inflation 4.9%",
+          "Cash reserve 3.50%, safe-bond reserve 18.00%, growth 7.2%, inflation 5.5%",
+          "Cash reserve 3.00%, safe-bond reserve 18.00%, growth 6.8%, inflation 6.1%"
         ],
         "correct_index": 1,
-        "explanation": "With Repo at 6.00%, the LAF corridor is SDF 5.75% (−25 bps floor) and MSF / Bank Rate 6.25% (+25 bps ceiling). CRR remained 3.00% and SLR 18.00%."
+        "explanation": "In December 2026, the cash reserve kept with the central bank (Cash Reserve Ratio) stayed at 3.00%, the safe-asset ratio (Statutory Liquidity Ratio) stayed at 18.00%, growth forecast stood at 7.5%, and full-year average retail inflation forecast stood at 5.3%."
       },
       {
         "id": "ga1_3",
@@ -104,21 +153,33 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Which monetary policy stance did the RBI MPC retain in its December 2026 review?",
-        "options": ["Accommodative", "Neutral", "Withdrawal of accommodation", "Calibrated tightening", "Hawkish pause"],
-        "correct_index": 3,
-        "explanation": "The MPC retained 'calibrated tightening', signalling that future actions will be either a pause or a hike — not a rate cut."
+        "question": "When the Monetary Policy Committee announces a stance of 'calibrated tightening', what does it signal about future rate moves?",
+        "options": [
+          "Next action will definitely be a rate cut",
+          "Either a rate hike or a pause, ruling out a rate cut in the near term",
+          "Interest rates can move freely up or down in the very next meeting",
+          "Only cash reserve requirements will be lowered to boost loans",
+          "Emergency borrowing ceiling will be locked below the main lending rate"
+        ],
+        "correct_index": 1,
+        "explanation": "'Calibrated tightening' signals that borrowing costs are being kept tight to control rising prices — future moves can be a pause or another hike, NOT a rate cut."
       },
       {
         "id": "ga1_4",
         "syllabus_ref": "GA-U1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "At its 216th Board Meeting on December 22, 2026 (PR No. 85/2026), SEBI approved reducing the minimum SME IPO application size from ₹2 lakh to what amount?",
-        "options": ["₹50,000", "₹75,000", "₹1,00,000", "₹1,25,000", "₹1,50,000"],
+        "difficulty": "hard",
+        "question": "Consider the following statements about the Small and Medium Enterprises public share issue overhaul approved on December 22, 2026:\nI. Minimum application size for investors was cut from ₹2 lakh to ₹1 lakh (4 lots of ₹25,000 each).\nII. Minimum number of allottees was increased from 200 to 500.\nIII. Eligibility between the small-company board and the main board continues to depend only on post-issue paid-up share capital.\nWhich statement(s) is/are INCORRECT?",
+        "options": [
+          "Only I",
+          "Only II",
+          "Only III",
+          "Only I and II",
+          "All three are incorrect"
+        ],
         "correct_index": 2,
-        "explanation": "SEBI cut the minimum SME IPO application size from ₹2 lakh to ₹1 lakh (comprising four lots of ₹25,000 each) while raising minimum allottees from 200 to 500."
+        "explanation": "Watch the 'INCORRECT' trap! Statements I and II are TRUE. Statement III is FALSE because post-issue total market value (market capitalisation) replaced paid-up share capital."
       },
       {
         "id": "ga1_5",
@@ -126,10 +187,16 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Under the SME IPO framework overhaul approved by SEBI on December 22, 2026, what replaced 'post-issue paid-up capital' for deciding access between the SME Platform and the Main Board?",
-        "options": ["Net worth", "Annual turnover", "Post-issue market capitalisation", "Promoter shareholding ratio", "Debt-to-equity ratio"],
-        "correct_index": 2,
-        "explanation": "Post-issue market capitalisation thresholds replace paid-up capital gates, and the average operating profit test was raised to ₹3 crore."
+        "question": "Which of the following statements regarding the December 22, 2026 capital-market board approvals is NOT true?",
+        "options": [
+          "An independent Monitoring Agency becomes mandatory for all public issues regardless of issue size",
+          "Private pooled funds (Alternative Investment Funds) move to a uniform 75% investor consent rule by value",
+          "Additional owner-tracking disclosure rules for certain large foreign investors were approved for removal",
+          "All approved changes came into legal force immediately on December 22, 2026 without waiting for Gazette notification",
+          "Gold and Silver Exchange Traded Funds must keep physical metal only with registered vault managers"
+        ],
+        "correct_index": 3,
+        "explanation": "Classic exam trap: board approvals are NOT law on the day of the meeting — they come into force only after official Gazette notification (plus transition timelines where applicable)."
       },
       {
         "id": "ga1_6",
@@ -137,60 +204,84 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "In the 216th SEBI Board Meeting, SEBI rationalised investor consent requirements for Alternative Investment Funds (AIFs) to a uniform threshold of:",
-        "options": ["50% by count", "60% by value", "66.67% by value", "75% by value", "90% by count"],
-        "correct_index": 3,
-        "explanation": "AIFs moved to a uniform 75% investor consent threshold by value, alongside a broader Companies Act, 2013 'related party' definition."
+        "question": "Under the revised small-company public issue profitability gate approved on December 22, 2026, what minimum average operating profit is required, and what happened to mandatory 100% underwriting?",
+        "options": [
+          "₹1 crore; 100% underwriting retained",
+          "₹2 crore; 100% underwriting doubled to 200%",
+          "₹3 crore; mandatory 100% underwriting removed",
+          "₹5 crore; mandatory 100% underwriting retained",
+          "₹3 crore; minimum application raised to ₹5 lakh"
+        ],
+        "correct_index": 2,
+        "explanation": "The Board raised the average operating profit requirement to ₹3 crore and dropped the requirement for mandatory 100% underwriting (and the lead manager's extra 15% underwriting obligation) to lower fundraising costs."
       },
       {
         "id": "ga1_7",
         "syllabus_ref": "GA-U4",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "India's retail CPI inflation stood at what level in November 2026, remaining above the RBI's 6% upper tolerance limit?",
-        "options": ["5.30%", "5.89%", "6.09%", "6.17%", "6.45%"],
-        "correct_index": 3,
-        "explanation": "Retail CPI was 6.09% in October 2026 and rose further to 6.17% in November 2026 per MoSPI data cited at the 34th FSDC Sub-Committee meeting."
+        "difficulty": "hard",
+        "question": "Consider the following statements about India's retail inflation (Consumer Price Index) readings in late 2026:\nI. October 2026 retail inflation was 6.09%, with food inflation at 8.94%.\nII. November 2026 retail inflation eased back below 6.00% to 5.89%.\nIII. These prints marked the first breach of the 6% upper tolerance limit in two years.\nWhich of the statements is/are correct?",
+        "options": [
+          "Only I",
+          "Only I and III",
+          "Only II and III",
+          "Only III",
+          "I, II and III"
+        ],
+        "correct_index": 1,
+        "explanation": "Trap in Statement II: November 2026 inflation did NOT fall below 6% — it climbed slightly higher to 6.17%! Statements I and III are correct."
       },
       {
         "id": "ga1_8",
         "syllabus_ref": "GA-U3",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Which of the following regulator–chairperson pairs verified at the 34th FSDC Sub-Committee meeting (Dec 21, 2026) is INCORRECT?",
+        "difficulty": "hard",
+        "question": "Match the financial regulators present at the December 21, 2026 stability sub-committee meeting with their chairpersons — which pair is INCORRECT?",
         "options": [
-          "SEBI — Tuhin Kanta Pandey",
-          "IRDAI — Ajay Seth",
-          "PFRDA — S. Ramann",
-          "IFSCA — K. Rajaraman",
-          "IBBI — Ravi Mital"
+          "Securities market regulator — Tuhin Kanta Pandey",
+          "Insurance regulator — Ajay Seth",
+          "Pension regulator — S. Ramann",
+          "International finance hub regulator (GIFT City) — K. Rajaraman",
+          "Insolvency and bankruptcy board — Ravi Mital"
         ],
         "correct_index": 4,
-        "explanation": "According to the official RBI Dec 21, 2026 FSDC Sub-Committee press release, IBBI Chairperson is Shri Rahul Madan (not Ravi Mital)."
+        "explanation": "Per the official December 21, 2026 press release, the Chairperson of the Insolvency and Bankruptcy Board of India is Rahul Madan (NOT Ravi Mital)."
       },
       {
         "id": "ga1_9",
         "syllabus_ref": "GA-U1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Which institute did the SEBI Board decide to seek UGC Deemed-to-be-University status for at its December 22, 2026 meeting?",
-        "options": ["IIBF", "NISM", "NIBM", "IIM Mumbai", "NIFM"],
+        "difficulty": "moderate",
+        "question": "For which market-education institution did the securities regulator approve seeking 'Deemed-to-be-University' status from the University Grants Commission on December 22, 2026?",
+        "options": [
+          "Indian Institute of Banking and Finance",
+          "National Institute of Securities Markets",
+          "National Institute of Bank Management",
+          "National Institute of Financial Management",
+          "Indian Institute of Capital Studies"
+        ],
         "correct_index": 1,
-        "explanation": "SEBI approved seeking UGC Deemed-to-be-University status for the National Institute of Securities Markets (NISM)."
+        "explanation": "The Board approved moving forward with seeking Deemed-to-be-University recognition for the National Institute of Securities Markets."
       },
       {
         "id": "ga1_10",
         "syllabus_ref": "GA-U8",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "In which year was SEBI granted statutory and autonomous status through an Act of Parliament?",
-        "options": ["1988", "1990", "1992", "1994", "1996"],
+        "difficulty": "moderate",
+        "question": "Which statement correctly distinguishes the establishment date of India's securities market regulator from the date it received full legal (statutory) powers?",
+        "options": [
+          "Created in 1988 with statutory powers; no law passed in 1992",
+          "Created in 1990 as a government board; statutory powers in 1994",
+          "Created in 1988 as a non-statutory body; granted statutory powers on 30 January 1992",
+          "Created in 1992; moved its headquarters to New Delhi in 1995",
+          "Created in 1985 under the Banking Act; became independent in 1992"
+        ],
         "correct_index": 2,
-        "explanation": "SEBI was set up as a non-statutory body in 1988 and received statutory status on January 30, 1992 via the SEBI Act, 1992."
+        "explanation": "Trap frequently tested: It was formed in 1988 WITHOUT statutory backing, and received independent statutory powers on 30 January 1992 through its own Act of Parliament. Headquarters remain in Mumbai."
       }
     ]
   },
@@ -202,72 +293,108 @@
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Simplify:  (35% of 480) + (24% of 250) − 12² = ?",
-        "options": ["76", "84", "92", "68", "80"],
-        "correct_index": 1,
-        "shortcut_method": "35% of 480 = (7/20)×480 = 168.  24% of 250 = 250% of 24 = 60.  168 + 60 − 144 = 228 − 144 = 84.",
-        "detailed_explanation": "Step 1: 35% of 480 = (35/100) × 480 = 0.35 × 480 = 168.\nStep 2: 24% of 250 = (24/100) × 250 = 60.\nStep 3: 12² = 144.\nStep 4: Combine using BODMAS: 168 + 60 − 144 = 228 − 144 = 84."
+        "difficulty": "moderate",
+        "question": "Simplify:  (37.5% of 640) + (16.67% of 540) − (22.22% of 270) = ?",
+        "options": [
+          "255",
+          "265",
+          "270",
+          "280",
+          "295"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Swap repeating percentages for exact fractions: 3/8 × 640 = 240, 1/6 × 540 = 90, 2/9 × 270 = 60.  240 + 90 − 60 = 270.",
+        "detailed_explanation": "Step 1: Convert percentages to fractions: 37.5% = 3/8, 16.67% = 1/6, 22.22% = 2/9.\nStep 2: (3/8) × 640 = 240.\nStep 3: (1/6) × 540 = 90.\nStep 4: (2/9) × 270 = 60.\nStep 5: 240 + 90 − 60 = 270."
       },
       {
         "id": "q1_2",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Find the value of:  (4/7) of (3/8) of 560 + √729 = ?",
-        "options": ["147", "153", "137", "149", "145"],
-        "correct_index": 0,
-        "shortcut_method": "Cancel 7×8 = 56 directly with 560 → 10! So 4×3×10 = 120.  √729 = 27.  120 + 27 = 147.",
-        "detailed_explanation": "Step 1: (4/7) × (3/8) × 560 = (12/56) × 560 = 12 × 10 = 120.\nStep 2: √729 = 27 (since 27 × 27 = 729).\nStep 3: 120 + 27 = 147."
+        "difficulty": "hard",
+        "question": "Find ?:   (4/7) of (9/11) of 1155 − ∛3375 = ? × 15",
+        "options": [
+          "31",
+          "33",
+          "35",
+          "38",
+          "42"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Cancel 7 × 11 = 77 into 1155 → 15.  Factor 15 out: 15 × (36 − 1) = 15 × 35 → ? = 35.",
+        "detailed_explanation": "Step 1: (4/7) × (9/11) × 1155 = 36 × (1155 ÷ 77) = 36 × 15 = 540.\nStep 2: ∛3375 = 15 (since 15³ = 3375).\nStep 3: 540 − 15 = 525.\nStep 4: ? = 525 ÷ 15 = 35."
       },
       {
         "id": "q1_3",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Simplify:  18 × 15 + 324 ÷ 12 − 13² = ?",
-        "options": ["126", "132", "128", "138", "124"],
+        "difficulty": "hard",
+        "question": "Evaluate:   (18² − 12²) ÷ 12 + 625 ÷ 25 × 4 − 19 = ?",
+        "options": [
+          "84",
+          "92",
+          "96",
+          "104",
+          "112"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Halve-and-double: 18×15 = 9×30 = 270.  324/12 = 27.  13² = 169.  270 + 27 − 169 = 297 − 169 = 128.",
-        "detailed_explanation": "Apply BODMAS strictly:\nStep 1 (Division): 324 ÷ 12 = 27.\nStep 2 (Multiplication): 18 × 15 = 270.\nStep 3 (Exponent): 13² = 169.\nStep 4 (Add/Sub): 270 + 27 − 169 = 297 − 169 = 128."
+        "shortcut_method": "(18+12)(18−12)/12 = 30×6/12 = 15.  Left-to-right: (625/25)×4 = 25×4 = 100.  15 + 100 − 19 = 96.",
+        "detailed_explanation": "Step 1: 18² − 12² = 324 − 144 = 180 → 180 ÷ 12 = 15.\nStep 2: Divide before multiply (left to right): 625 ÷ 25 = 25 → 25 × 4 = 100.\nStep 3: 15 + 100 − 19 = 96."
       },
       {
         "id": "q1_4",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Find ?:   (45² − 35²) ÷ 16 + ? = 85",
-        "options": ["30", "35", "25", "40", "45"],
-        "correct_index": 1,
-        "shortcut_method": "Use a²−b² = (a+b)(a−b): (45+35)(45−35) = 80×10 = 800.  800/16 = 50.  ? = 85 − 50 = 35.",
-        "detailed_explanation": "Step 1: 45² = 2025, 35² = 1225 → 2025 − 1225 = 800.\nStep 2: 800 ÷ 16 = 50.\nStep 3: 50 + ? = 85 → ? = 85 − 50 = 35."
+        "difficulty": "hard",
+        "question": "Find ?:   [2¾ + 3⅙ − 1⁵⁄₁₂ + ½] × 16 + √1849 = ?",
+        "options": [
+          "114",
+          "120",
+          "123",
+          "129",
+          "134"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Whole parts: 2+3−1 = 4.  Fractions (base 12): (9+2−5+6)/12 = 12/12 = 1.  Total = 5.  5×16 + 43 = 80 + 43 = 123.",
+        "detailed_explanation": "Step 1: Convert mixed fractions using common denominator 12: 33/12 + 38/12 − 17/12 + 6/12 = 60/12 = 5.\nStep 2: Multiply by 16 → 5 × 16 = 80.\nStep 3: √1849 = 43 (43² = 1849).\nStep 4: 80 + 43 = 123."
       },
       {
         "id": "q1_5",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Evaluate:  (62.5% of 640) + (37.5% of 400) = ?",
-        "options": ["525", "540", "550", "560", "575"],
+        "difficulty": "hard",
+        "question": "Solve for x:   3^(2x − 3) × 9^(x + 1) = 27⁵",
+        "options": [
+          "3",
+          "3.5",
+          "4",
+          "4.5",
+          "5.5"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Memorize 1/8 = 12.5%! So 62.5% = 5/8 and 37.5% = 3/8.  (5/8)×640 = 400; (3/8)×400 = 150.  Total = 550.",
-        "detailed_explanation": "Step 1: Convert decimals to fractions: 62.5% = 62.5/100 = 5/8; 37.5% = 37.5/100 = 3/8.\nStep 2: (5/8) × 640 = 5 × 80 = 400.\nStep 3: (3/8) × 400 = 3 × 50 = 150.\nStep 4: 400 + 150 = 550."
+        "shortcut_method": "Write all in base 3: (2x − 3) + 2(x + 1) = 3 × 5 → 4x − 1 = 15 → x = 4.",
+        "detailed_explanation": "Step 1: 9 = 3² and 27 = 3³.\nStep 2: Left side becomes 3^(2x−3) × 3^(2x+2) = 3^(4x−1).\nStep 3: Right side becomes (3³)⁵ = 3¹⁵.\nStep 4: Equate exponents: 4x − 1 = 15 → 4x = 16 → x = 4."
       },
       {
         "id": "q1_6",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Find ?:   ∛2197 + √1681 − 14 = ?",
-        "options": ["38", "40", "42", "44", "36"],
-        "correct_index": 1,
-        "shortcut_method": "Unit digit 7 in cube → ends in 3 (2197 lies between 10³ & 20³ → 13).  40²=1600, ends in 1 → 41.  13 + 41 − 14 = 40.",
-        "detailed_explanation": "Step 1: ∛2197 = 13 (13 × 13 × 13 = 2197).\nStep 2: √1681 = 41 (41 × 41 = 1681).\nStep 3: 13 + 41 − 14 = 54 − 14 = 40."
+        "difficulty": "moderate",
+        "question": "Simplify:   (97² − 23²) ÷ (97 + 23) + 62.5% of 320 = ?",
+        "options": [
+          "258",
+          "268",
+          "274",
+          "286",
+          "298"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "(a²−b²)/(a+b) = a−b = 97−23 = 74.  62.5% = 5/8 → (5/8)×320 = 200.  74 + 200 = 274.",
+        "detailed_explanation": "Step 1: Factor (97² − 23²) = (97 − 23)(97 + 23). Cancelling (97 + 23) leaves 97 − 23 = 74.\nStep 2: 62.5% = 5/8, so (5/8) × 320 = 200.\nStep 3: 74 + 200 = 274."
       },
       {
         "id": "q1_7",
@@ -275,35 +402,53 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:  (5 2/3) + (3 5/6) − (2 1/2) = ?",
-        "options": ["6", "6 1/2", "7", "7 1/3", "6 2/3"],
+        "question": "Evaluate:   [240 − {144 ÷ (18 − 6) + 3 × 14}] × 2 = ?",
+        "options": [
+          "348",
+          "360",
+          "372",
+          "384",
+          "400"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Split whole & fractions: (5+3−2) = 6.  Fractions (LCM 6): (4+5−3)/6 = 6/6 = 1.  Total = 6 + 1 = 7.",
-        "detailed_explanation": "Step 1: Convert to improper fractions: 17/3 + 23/6 − 5/2.\nStep 2: LCM of 3, 6, 2 is 6 → (34 + 23 − 15) / 6 = 42 / 6 = 7."
+        "shortcut_method": "Inside-out: 18−6=12 → 144/12=12; 3×14=42 → 12+42=54 → 240−54=186 → 186×2 = 372.",
+        "detailed_explanation": "Step 1: Inner bracket (18 − 6) = 12.\nStep 2: 144 ÷ 12 = 12 and 3 × 14 = 42.\nStep 3: Curly bracket: 12 + 42 = 54.\nStep 4: Square bracket: 240 − 54 = 186.\nStep 5: 186 × 2 = 372."
       },
       {
         "id": "q1_8",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Evaluate:  256 ÷ 16 × 8 − 36 + 12 = ?",
-        "options": ["104", "80", "108", "96", "112"],
-        "correct_index": 0,
-        "shortcut_method": "Left-to-right for ÷ and ×! (256/16)×8 = 16×8 = 128.  128 − 36 + 12 = 128 − 24 = 104.",
-        "detailed_explanation": "Trap alert: NEVER multiply 16×8 before dividing 256!\nStep 1: 256 ÷ 16 = 16.\nStep 2: 16 × 8 = 128.\nStep 3: 128 − 36 + 12 = 92 + 12 = 104."
+        "difficulty": "hard",
+        "question": "Simplify:   (0.45 × 0.08 + 0.064) ÷ 0.025 = ?",
+        "options": [
+          "0.4",
+          "2",
+          "4",
+          "10",
+          "40"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "0.45×0.08 = 0.036.  0.036 + 0.064 = 0.100.  Dividing by 0.025 is the same as multiplying by 40 → 0.1 × 40 = 4.",
+        "detailed_explanation": "Step 1: 0.45 × 0.08 = 0.036.\nStep 2: 0.036 + 0.064 = 0.100.\nStep 3: Shift decimals 3 places right: 100 ÷ 25 = 4."
       },
       {
         "id": "q1_9",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Find ?:   2⁴ × 5³ ÷ 10² + ? = 5² × 3",
-        "options": ["50", "55", "60", "45", "65"],
-        "correct_index": 1,
-        "shortcut_method": "Pair 2s & 5s: 2⁴×5³ = 2 × (2×5)³ = 2000.  2000/100 = 20.  RHS = 75.  ? = 75 − 20 = 55.",
-        "detailed_explanation": "Step 1: 2⁴ = 16, 5³ = 125 → 16 × 125 = 2000.\nStep 2: 10² = 100 → 2000 ÷ 100 = 20.\nStep 3: RHS = 25 × 3 = 75.\nStep 4: ? = 75 − 20 = 55."
+        "difficulty": "hard",
+        "question": "Find ?:   (2⁶ × 5⁵) ÷ 10⁴ + (13² − 11²) = ?",
+        "options": [
+          "54",
+          "62",
+          "68",
+          "74",
+          "80"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "2⁶×5⁵ = 2×(2×5)⁵ = 2×10⁵.  Divide by 10⁴ → 20.  (13+11)(13−11) = 24×2 = 48.  20 + 48 = 68.",
+        "detailed_explanation": "Step 1: 2⁶ × 5⁵ = 64 × 3125 = 200,000 → 200,000 ÷ 10,000 = 20.\nStep 2: 13² − 11² = 169 − 121 = 48.\nStep 3: 20 + 48 = 68."
       },
       {
         "id": "q1_10",
@@ -311,11 +456,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:  (14 × 16 + 1) ÷ √625 + 11² = ?",
-        "options": ["126", "128", "130", "132", "124"],
+        "question": "Simplify:   (24 × 26 + 1) ÷ √625 + ∛1331 = ?",
+        "options": [
+          "30",
+          "34",
+          "36",
+          "40",
+          "45"
+        ],
         "correct_index": 2,
-        "shortcut_method": "(n−1)(n+1)+1 = n²! So 14×16 + 1 = 15² = 225.  225 / 25 = 9.  9 + 121 = 130.",
-        "detailed_explanation": "Step 1: 14 × 16 = 224 → 224 + 1 = 225.\nStep 2: √625 = 25.\nStep 3: 225 ÷ 25 = 9.\nStep 4: 11² = 121 → 9 + 121 = 130."
+        "shortcut_method": "(25−1)(25+1)+1 = 25² = 625.  625 ÷ 25 = 25.  25 + 11 = 36.",
+        "detailed_explanation": "Step 1: 24 × 26 = 624 → 624 + 1 = 625.\nStep 2: √625 = 25 → 625 ÷ 25 = 25.\nStep 3: ∛1331 = 11 → 25 + 11 = 36."
       },
       {
         "id": "q1_11",
@@ -323,23 +474,35 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find the value of:  [120 − {48 ÷ (12 − 4) + 18}] × 3 = ?",
-        "options": ["282", "288", "294", "276", "306"],
-        "correct_index": 1,
-        "shortcut_method": "Innermost out: (12−4)=8 → 48/8=6 → 6+18=24 → 120−24=96 → 96×3 = 288.",
-        "detailed_explanation": "Solve brackets strictly inside-out:\nStep 1: (12 − 4) = 8.\nStep 2: 48 ÷ 8 = 6.\nStep 3: {6 + 18} = 24.\nStep 4: [120 − 24] = 96.\nStep 5: 96 × 3 = 288."
+        "question": "Find positive ?:   ?² = (45% of 80% of 750) + 171",
+        "options": [
+          "17",
+          "19",
+          "21",
+          "23",
+          "26"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "80% of 750 = 600.  45% of 600 = 270.  270 + 171 = 441 → √441 = 21.",
+        "detailed_explanation": "Step 1: 80% of 750 = (4/5) × 750 = 600.\nStep 2: 45% of 600 = 0.45 × 600 = 270.\nStep 3: ?² = 270 + 171 = 441.\nStep 4: Positive square root of 441 is 21."
       },
       {
         "id": "q1_12",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Find ?:   (16.67% of 360) + (14.28% of 490) − ? = 80",
-        "options": ["40", "45", "50", "55", "60"],
+        "difficulty": "hard",
+        "question": "Evaluate:   (14.28% of 343) + (27.27% of 484) − (41.67% of 192) = ?",
+        "options": [
+          "90",
+          "98",
+          "101",
+          "108",
+          "116"
+        ],
         "correct_index": 2,
-        "shortcut_method": "16.67% = 1/6 → 360/6 = 60.  14.28% = 1/7 → 490/7 = 70.  60 + 70 − 80 = 50.",
-        "detailed_explanation": "Step 1: Use standard reciprocals: 16.67% ≈ 1/6 and 14.28% ≈ 1/7.\nStep 2: (1/6) × 360 = 60.\nStep 3: (1/7) × 490 = 70.\nStep 4: 60 + 70 − ? = 80 → 130 − ? = 80 → ? = 50."
+        "shortcut_method": "14.28%=1/7 → 49; 27.27%=3/11 → 3×44=132; 41.67%=5/12 → 5×16=80.  49 + 132 − 80 = 101.",
+        "detailed_explanation": "Step 1: Match standard fractions: 14.28% = 1/7, 27.27% = 3/11, 41.67% = 5/12.\nStep 2: 343 ÷ 7 = 49.\nStep 3: (3/11) × 484 = 3 × 44 = 132.\nStep 4: (5/12) × 192 = 5 × 16 = 80.\nStep 5: 49 + 132 − 80 = 101."
       },
       {
         "id": "q1_13",
@@ -347,35 +510,53 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Simplify:  (0.4 × 0.05 + 0.08) ÷ 0.02 = ?",
-        "options": ["0.5", "2", "5", "50", "10"],
+        "question": "Simplify:   (67³ + 33³) ÷ (67² − 67 × 33 + 33²) − √2304 ÷ 8 = ?",
+        "options": [
+          "84",
+          "90",
+          "94",
+          "100",
+          "106"
+        ],
         "correct_index": 2,
-        "shortcut_method": "0.4×0.05 = 0.02.  0.02 + 0.08 = 0.10.  0.10 / 0.02 = 10 / 2 = 5.",
-        "detailed_explanation": "Step 1: Multiply decimals: 0.4 × 0.05 = 0.020 = 0.02.\nStep 2: Add: 0.02 + 0.08 = 0.10.\nStep 3: Shift decimals ×100 on top & bottom: 0.10 ÷ 0.02 = 10 ÷ 2 = 5."
+        "shortcut_method": "(a³+b³)/(a²−ab+b²) = a + b = 67 + 33 = 100.  √2304 = 48 → 48 ÷ 8 = 6.  100 − 6 = 94.",
+        "detailed_explanation": "Step 1: Apply identity a³ + b³ = (a + b)(a² − ab + b²). Dividing cancels the quadratic part, leaving 67 + 33 = 100.\nStep 2: √2304 = 48 (48² = 2304).\nStep 3: 48 ÷ 8 = 6.\nStep 4: 100 − 6 = 94."
       },
       {
         "id": "q1_14",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "hard",
-        "question": "Find x:   3²ˣ⁻¹ = 243 × 9",
-        "options": ["3", "3.5", "4", "4.5", "5"],
+        "difficulty": "moderate",
+        "question": "Find the value of:   √[58 + √{28 + √64}] × 1 = ?",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "10",
+          "12"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Convert to base 3: 243 = 3⁵, 9 = 3² → RHS = 3⁷.  Equate powers: 2x − 1 = 7 → 2x = 8 → x = 4.",
-        "detailed_explanation": "Step 1: Write every term as a power of 3: 243 = 3⁵ and 9 = 3².\nStep 2: Multiply powers by adding exponents: 3⁵ × 3² = 3⁷.\nStep 3: Since bases match, 2x − 1 = 7 → 2x = 8 → x = 4."
+        "shortcut_method": "Peel from right to left: √64 = 8 → 28+8 = 36 → √36 = 6 → 58+6 = 64 → √64 = 8.",
+        "detailed_explanation": "Step 1: Innermost root: √64 = 8.\nStep 2: Middle root: √(28 + 8) = √36 = 6.\nStep 3: Outer root: √(58 + 6) = √64 = 8."
       },
       {
         "id": "q1_15",
         "syllabus_ref": "QA-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "hard",
-        "question": "Evaluate:  (88² − 12²) ÷ (88 − 12) + 12 = ?",
-        "options": ["100", "112", "124", "88", "76"],
-        "correct_index": 1,
-        "shortcut_method": "(a²−b²)/(a−b) = (a+b)! So 88 + 12 = 100.  100 + 12 = 112. (Solves in 2 seconds!)",
-        "detailed_explanation": "Step 1: Factor the numerator using difference of squares: (88² − 12²) = (88 − 12)(88 + 12).\nStep 2: Cancel (88 − 12) with the denominator → leaves 88 + 12 = 100.\nStep 3: Add 12 → 100 + 12 = 112."
+        "difficulty": "moderate",
+        "question": "Simplify:   480 ÷ 16 × 5 − 40% of 175 + 13 = ?",
+        "options": [
+          "76",
+          "87",
+          "93",
+          "100",
+          "108"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Never do 16×5 first! (480 ÷ 16) × 5 = 30 × 5 = 150.  40% of 175 = 70.  150 − 70 + 13 = 93.",
+        "detailed_explanation": "Step 1: Evaluate ÷ and × strictly left to right: 480 ÷ 16 = 30 → 30 × 5 = 150.\nStep 2: 40% of 175 = (2/5) × 175 = 70.\nStep 3: 150 − 70 + 13 = 93."
       }
     ]
   },
@@ -387,48 +568,72 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Statement: A > B ≥ C = D > E\nConclusions:\nI. A > E\nII. B ≥ D\nWhich conclusion(s) definitely follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither I nor II follows", "Both I and II follow"],
+        "difficulty": "moderate",
+        "question": "Statements: A ≥ B > C = D;  E < D ≤ F;  G > B\nConclusions:\nI. G > E\nII. A > E",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 4,
-        "shortcut_method": "Open-gate walk: A→E hits '>' so definitely A > E (✓).  B→D has only '≥' and '=' so definitely B ≥ D (✓). Both!",
-        "detailed_explanation": "Chain I (A to E): A > B ≥ C = D > E. All symbols point the same way (>) with at least one strict '>', so A > E definitely holds.\nChain II (B to D): B ≥ C = D reduces to B ≥ D, which definitely holds.\nTherefore, both I and II follow."
+        "shortcut_method": "Chain both to E: G > B > C = D > E (✓) and A ≥ B > C = D > E (✓). Both pass!",
+        "detailed_explanation": "Bridge at common symbols B and D: G > B > D > E gives G > E (true). A ≥ B > D > E gives A > E (strict '>' wins). Both I and II follow."
       },
       {
         "id": "r1_2",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Statement: P ≤ Q < R = S ≥ T\nConclusions:\nI. P < S\nII. Q > T\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
-        "correct_index": 0,
-        "shortcut_method": "Walk P→S: ≤, <, = all face right with strict '<' → P < S (✓).  Walk Q→T: '<' then '≥' clash (opposite gates) → FALSE.",
-        "detailed_explanation": "I: P ≤ Q < R = S gives P < S (strict '<' overrides '≤' and '='). True.\nII: Between Q and T we have Q < R = S ≥ T — opposite signs (< and ≥) break any definite relation. False.\nOnly I follows."
+        "difficulty": "moderate",
+        "question": "Statements: P ≤ Q < R = S;  T ≥ S > U;  V = Q\nConclusions:\nI. T > V\nII. R > U",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "T ≥ S = R > Q = V → T > V (✓).  R = S > U → R > U (✓).",
+        "detailed_explanation": "I: T ≥ S = R > Q = V yields strict T > V. II: R = S > U directly yields R > U. Both I and II follow."
       },
       {
         "id": "r1_3",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statement: M ≥ N = O ≥ P\nConclusions:\nI. M > P\nII. M = P\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: M ≥ N = O ≥ P;  Q < P\nConclusions:\nI. M > P\nII. M = P",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Exact relation is M ≥ P, which splits cleanly into M > P OR M = P! Same elements + both individually false → Either I or II!",
-        "detailed_explanation": "Combining M ≥ N = O ≥ P yields M ≥ P. Neither strict 'M > P' nor 'M = P' is individually certain, yet one of the two MUST be true. Hence Either I or II follows."
+        "shortcut_method": "Exact chain is M ≥ P, splitting into M > P OR M = P. Both individually uncertain → Either I or II!",
+        "detailed_explanation": "Combining M ≥ N = O ≥ P gives M ≥ P. Neither strict M > P nor M = P is guaranteed alone, yet together they exhaust all valid cases → Either I or II follows."
       },
       {
         "id": "r1_4",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statement: K > L ≥ M;  N < M ≤ O\nConclusions:\nI. K > N\nII. O ≥ L\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: K > L ≥ M;  N < M ≤ O;  L = P\nConclusions:\nI. K > N\nII. O ≥ P",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 0,
-        "shortcut_method": "Bridge at M: K > L ≥ M > N → K > N (✓).  O→L: O ≥ M ≤ L (clash at M) → FALSE.",
-        "detailed_explanation": "Stitch both segments at common element M:\nI: K > L ≥ M > N clearly gives K > N. True.\nII: L ≥ M ≤ O gives opposite signs around M, so L and O cannot be definitely compared. False.\nOnly I follows."
+        "shortcut_method": "K > L ≥ M > N → K > N (✓).  O ≥ M ≤ L = P clashes at M → FALSE.",
+        "detailed_explanation": "I: K > L ≥ M > N establishes strict K > N. II: Around M we have O ≥ M and M ≤ P (opposite directions), so O vs P is indeterminate. Only I follows."
       },
       {
         "id": "r1_5",
@@ -436,47 +641,71 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Statement: X < Y ≤ Z;  Z < W = V\nConclusions:\nI. V > Y\nII. X < W\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: X < Y ≤ Z;  Z < W = V;  U ≥ W\nConclusions:\nI. U > X\nII. V > Y",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 4,
-        "shortcut_method": "Full chain: X < Y ≤ Z < W = V. Every sign points right with strict '<'! So Y < V (i.e. V > Y) ✓ and X < W ✓.",
-        "detailed_explanation": "Merged chain: X < Y ≤ Z < W = V.\nI: Y ≤ Z < W = V → Y < V, equivalent to V > Y. True.\nII: X < Y ≤ Z < W → X < W. True.\nBoth I and II follow."
+        "shortcut_method": "Full chain: X < Y ≤ Z < W = V and W ≤ U → U > X (✓) and V > Y (✓).",
+        "detailed_explanation": "I: X < Y ≤ Z < W ≤ U gives U > X. II: Y ≤ Z < W = V gives V > Y. Both I and II follow."
       },
       {
         "id": "r1_6",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statement: D > E = F < G ≤ H\nConclusions:\nI. D > H\nII. D ≤ H\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: D > E = F < G ≤ H;  I = D\nConclusions:\nI. I > H\nII. D ≤ H",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Opposite signs between D and H → all 3 relations (>, =, <) possible! I gives '>' and II gives '≤' (< or =). Together all 3 covered → Either I or II!",
-        "detailed_explanation": "Between D and H we have conflicting signs (D > F < H), so D could be greater than, equal to, or less than H. Conclusion I covers (>) and Conclusion II covers (< or =). Together they exhaust all three mutually exclusive possibilities → Either I or II follows."
+        "shortcut_method": "Since I = D, both conclusions compare D & H! Opposite signs → all 3 cases possible; I gives '>' and II gives '≤' → Either I or II!",
+        "detailed_explanation": "Substituting I = D turns Conclusion I into D > H. Between D and H the chain reverses direction (D > F < H), so >, <, and = are all possible. Together I (>) and II (≤) cover all three → Either I or II follows."
       },
       {
         "id": "r1_7",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "easy",
-        "question": "Statement: R = S ≥ T > U ≤ V\nConclusions:\nI. R > U\nII. S ≥ V\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: R = S ≥ T > U ≤ V;  W < T\nConclusions:\nI. R > W\nII. S ≥ V",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 0,
-        "shortcut_method": "R→U: =, ≥, > (strict '>' wins) → R > U (✓).  S→V: > then ≤ clash → FALSE.",
-        "detailed_explanation": "I: R = S ≥ T > U reduces to R > U. Definitely true.\nII: S ≥ T > U ≤ V contains opposite inequality symbols, so S vs V is indeterminate. False.\nOnly I follows."
+        "shortcut_method": "R = S ≥ T > W → R > W (✓).  S → V hits '>' then '≤' clash → FALSE.",
+        "detailed_explanation": "I: R = S ≥ T > W gives strict R > W. II: Between S and V, the signs reverse (> U ≤), leaving no definite link. Only I follows."
       },
       {
         "id": "r1_8",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statement: A ≤ B = C < D;  E ≥ D > F\nConclusions:\nI. E > B\nII. C < F\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: A ≤ B = C < D;  E ≥ D > F;  G ≥ B\nConclusions:\nI. E > A\nII. G > F",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 0,
-        "shortcut_method": "Bridge at D: E ≥ D > C = B → E > B (✓).  C→F: C < D > F (clash at D) → FALSE.",
-        "detailed_explanation": "I: B = C < D ≤ E clearly implies E > B. True.\nII: Between C and F we have C < D and D > F, opposite directions around D. False.\nOnly I follows."
+        "shortcut_method": "E ≥ D > C = B ≥ A → E > A (✓).  G ≥ B = C < D > F clashes → FALSE.",
+        "detailed_explanation": "I: Merged chain E ≥ D > C = B ≥ A yields strict E > A. II: G and F lie across opposite signs (C < D > F). Only I follows."
       },
       {
         "id": "r1_9",
@@ -484,11 +713,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statement: J ≥ K > L;  M ≤ L;  N > K\nConclusions:\nI. N > M\nII. J > M\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: J ≥ K > L;  M ≤ L;  N > K;  O = M\nConclusions:\nI. N > O\nII. J > M",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 4,
-        "shortcut_method": "N > K > L ≥ M → N > M (✓).  J ≥ K > L ≥ M → J > M (✓). Both pass cleanly!",
-        "detailed_explanation": "I: Combining N > K, K > L, and L ≥ M gives N > K > L ≥ M → N > M. True.\nII: Combining J ≥ K, K > L, and L ≥ M gives J ≥ K > L ≥ M → J > M (strict '>' dominates). True.\nBoth I and II follow."
+        "shortcut_method": "N > K > L ≥ M = O → N > O (✓).  J ≥ K > L ≥ M → J > M (✓).",
+        "detailed_explanation": "I: N > K > L ≥ M = O guarantees strict N > O. II: J ≥ K > L ≥ M guarantees strict J > M. Both I and II follow."
       },
       {
         "id": "r1_10",
@@ -496,11 +731,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statement: P > Q ≥ R = S < T\nConclusions:\nI. P > T\nII. P < T\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: P > Q ≥ R = S < T;  U = T\nConclusions:\nI. P > U\nII. P < T",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 3,
-        "shortcut_method": "Trap alert! Opposite signs between P & T, so ALL 3 cases (>, <, =) are possible. Here '=' is MISSING! So NOT Either-or → Neither follows!",
-        "detailed_explanation": "Because P > Q ≥ R = S < T has conflicting signs, P could be >, <, OR = to T. Unlike Q6, neither conclusion includes '='. Since all three cases aren't covered, 'Either I or II' fails — Neither follows."
+        "shortcut_method": "Classic trap! Between P and T (= U), all 3 signs (>, <, =) are possible — '=' is MISSING! So NOT Either-or → Neither follows!",
+        "detailed_explanation": "Since U = T, both conclusions test P vs T. Opposite signs between P and T allow P > T, P < T, OR P = T. Because '=' is omitted, complementary pairing fails → Neither follows."
       },
       {
         "id": "r1_11",
@@ -508,11 +749,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Statement: U < V = W ≥ X;  Y > W\nConclusions:\nI. Y > X\nII. Y > U\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: U < V = W ≥ X;  Y > W;  Z ≤ X\nConclusions:\nI. Y > Z\nII. W ≥ Z",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 4,
-        "shortcut_method": "Bridge at W: Y > W ≥ X → Y > X (✓).  Y > W = V > U → Y > U (✓). Both!",
-        "detailed_explanation": "I: Y > W and W ≥ X merge to Y > X. True.\nII: Y > W = V > U gives Y > U. True.\nBoth I and II follow."
+        "shortcut_method": "Y > W ≥ X ≥ Z → Y > Z (✓) and W ≥ Z (✓).",
+        "detailed_explanation": "I: Y > W ≥ X ≥ Z contains a strict '>' so Y > Z holds. II: W ≥ X ≥ Z reduces to W ≥ Z. Both I and II follow."
       },
       {
         "id": "r1_12",
@@ -520,11 +767,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Statement: G ≤ H < I;  J ≥ I;  K < G\nConclusions:\nI. J > K\nII. H > K\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: G ≤ H < I;  J ≥ I;  K < G;  L = J\nConclusions:\nI. L > K\nII. H > K",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 4,
-        "shortcut_method": "Single straight line: K < G ≤ H < I ≤ J!  So K < J (J > K ✓) and K < H (H > K ✓).",
-        "detailed_explanation": "Arrange everything in ascending order: K < G ≤ H < I ≤ J.\nI: J > K is definitely true.\nII: H > K is definitely true.\nBoth I and II follow."
+        "shortcut_method": "Single line: K < G ≤ H < I ≤ J = L!  So L > K (✓) and H > K (✓).",
+        "detailed_explanation": "Merging everything produces K < G ≤ H < I ≤ J = L. Both L > K and H > K are strictly true. Both I and II follow."
       },
       {
         "id": "r1_13",
@@ -532,23 +785,35 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Which symbol should replace '?' in  A ≥ B ? C = D > E  so that  A > D  definitely holds?",
-        "options": ["=", "≤", "≥", ">", "<"],
+        "question": "Which symbol MUST replace '?' in  A ≥ B ? C = D > E  so that  'A > D' is definitely TRUE and 'B > E' is also definitely TRUE?",
+        "options": [
+          "=",
+          "≤",
+          "≥",
+          ">",
+          "<"
+        ],
         "correct_index": 3,
-        "shortcut_method": "To force strict A > D, we need at least one strict '>' between A and D! Existing signs are '≥' and '=' → '?' MUST be '>'.",
-        "detailed_explanation": "Between A and D the statement has A ≥ B ? C = D.\n- If '?' is '=' or '≥', we only get A ≥ D (not strictly A > D).\n- If '?' is '<' or '≤', opposite signs destroy the definite relation.\n- Only '>' guarantees strict A > D."
+        "shortcut_method": "Only '>' forces strict A > D while keeping B > C = D > E valid!",
+        "detailed_explanation": "Between A and D the existing signs are '≥' and '='. Replacing '?' with '=' or '≥' yields only A ≥ D (not strict A > D). Replacing with '<' or '≤' breaks direction. Only '>' satisfies both conditions."
       },
       {
         "id": "r1_14",
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statement: C ≥ D > E = F;  G = E\nConclusions:\nI. C > G\nII. D ≥ F\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "difficulty": "hard",
+        "question": "Statements: C ≥ D > E = F;  G = E\nConclusions:\nI. C > G\nII. D ≥ F",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 0,
-        "shortcut_method": "Since G = E: C ≥ D > G → C > G (✓).  For II: actual relation is strict D > F, NOT 'D ≥ F' (standard trap → only strict holds in single conclusion!).",
-        "detailed_explanation": "I: Substituting G = E into C ≥ D > E gives C > G. True.\nII: D > E = F yields strict D > F. Because 'equal to' is definitely impossible, the statement 'D ≥ F' is NOT definitely true in exam convention. Only I follows."
+        "shortcut_method": "C ≥ D > G → C > G (✓).  Trap on II: actual relation is strict D > F, so 'D ≥ F' is NOT definitely true in exam convention!",
+        "detailed_explanation": "I: Substituting G = E gives C ≥ D > G, hence C > G holds. II: D > E = F proves strict D > F, which rules out equality — therefore 'D ≥ F' is rejected as false. Only I follows."
       },
       {
         "id": "r1_15",
@@ -556,25 +821,31 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statement: S ≤ T = U ≤ V;  W ≥ V\nConclusions:\nI. W = S\nII. W > S\nWhich conclusion(s) follow?",
-        "options": ["Only I follows", "Only II follows", "Either I or II follows", "Neither follows", "Both follow"],
+        "question": "Statements: S ≤ T = U ≤ V;  W ≥ V;  X = S\nConclusions:\nI. W = X\nII. W > S",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
+        ],
         "correct_index": 2,
-        "shortcut_method": "Full chain: S ≤ T = U ≤ V ≤ W → S ≤ W (i.e. W ≥ S). Splits perfectly into W = S OR W > S → Either I or II!",
-        "detailed_explanation": "Combining both statements yields S ≤ T = U ≤ V ≤ W, which means W ≥ S. Neither W = S nor W > S holds on its own, yet together they form an exact complementary pair. Either I or II follows."
+        "shortcut_method": "Since X = S, chain gives W ≥ S — splits cleanly into W = S OR W > S → Either I or II!",
+        "detailed_explanation": "Substituting X = S makes Conclusion I identical to W = S. Merging statements gives S ≤ T = U ≤ V ≤ W (i.e. W ≥ S), so either W = S or W > S must hold. Either I or II follows."
       }
     ]
   },
   "descriptive_english": {
     "task_type": "essay",
     "prompt": "Financial Literacy: The Foundation of Safe Capital Market Participation in India",
-    "structure_guide": "Day-1 3-Part Blueprint — Keep it simple and crystal clear: (1) Intro (~40 words): 1 hook sentence about rising retail demat participation + 1 sharp thesis statement. (2) Body (~165 words): Two short paragraphs — Para A (why literacy gaps create real risk: F&O/SME/unregulated platforms) and Para B (what regulators & investors must do: NISM/Niveshak Shivir, plain-language disclosures). (3) Conclusion (~45 words): Forward-looking closing line linking trust to long-term wealth creation. Avoid contractions ('don't' → 'do not') and overly long run-on sentences.",
+    "structure_guide": "Day-1 3-Part Blueprint — Keep it simple and crystal clear: (1) Opening (~40 words): 1 line about rising small-investor participation + 1 sharp main point. (2) Middle (~165 words): Two short paragraphs — first on why gaps in money knowledge create real losses (tip-driven stocks, risky leveraged bets, unregulated schemes), second on what regulators and investors should do together (plain-language guides, local-language lessons). (3) Closing (~45 words): Forward-looking line tying trust to long-term wealth creation. Avoid shortcuts like 'don't' (write 'do not').",
     "passage": "",
     "questions": [],
-    "model_answer": "India’s capital markets have witnessed a structural transformation over the past decade, driven by digital onboarding, low-cost brokerages, and surging household equity participation. Yet rapid access without proportional understanding exposes first-time retail investors to avoidable losses. Financial literacy is therefore not an optional soft skill; it is the primary safeguard sustaining long-term market integrity.\n\nFirst, literacy gaps amplify behavioural traps. Many new participants confuse short-term speculation with disciplined investing, chasing tip-driven penny stocks, high-leverage derivatives, or unregulated fractional asset platforms. When hard-earned savings erode through misplaced expectations and herd behaviour, confidence in formal markets declines sharply, pushing households back toward unproductive physical assets.\n\nSecond, regulatory protection alone cannot substitute for informed judgement. SEBI has strengthened market architecture through initiatives such as Niveshak Shivir outreach, NISM investor education, stricter SME IPO safeguards, mandatory monitoring agencies, and simplified disclosures. However, these measures yield durable results only when investors understand risk–return trade-offs, diversification, compounding, and fee structures before deploying their capital.\n\nBuilding a financially literate citizenry demands coordinated action: embedding practical money management in school and college curricula, expanding vernacular digital content from credible institutions, and discouraging misleading finfluencer hype across social media. Ultimately, democratising market access creates lasting prosperity only when matched by democratised understanding. An educated retail investor protects not just personal household savings, but also the stability, depth, and global credibility of India’s growing financial ecosystem.",
+    "model_answer": "India’s capital markets have witnessed a structural transformation over the past decade, driven by digital onboarding, low-cost brokerages, and surging household equity participation. Yet rapid access without proportional understanding exposes first-time retail investors to avoidable losses. Financial literacy is therefore not an optional soft skill; it is the primary safeguard sustaining long-term market integrity.\n\nFirst, literacy gaps amplify behavioural traps. Many new participants confuse short-term speculation with disciplined investing, chasing tip-driven penny stocks, high-leverage derivatives, or unregulated fractional asset platforms. When hard-earned savings erode through misplaced expectations and herd behaviour, confidence in formal markets declines sharply, pushing households back toward unproductive physical assets.\n\nSecond, regulatory protection alone cannot substitute for informed judgement. Market oversight bodies have strengthened investor safeguards through outreach camps, dedicated securities-market education institutes, stricter norms for small-company public issues, independent monitoring of raised funds, and simpler disclosures. However, these measures yield durable results only when investors understand risk–return trade-offs, diversification, compounding, and fee structures before deploying their capital.\n\nBuilding a financially literate citizenry demands coordinated action: embedding practical money management in school and college curricula, expanding local-language digital content from credible institutions, and discouraging misleading social-media hype. Ultimately, democratising market access creates lasting prosperity only when matched by democratised understanding. An educated retail investor protects not just personal household savings, but also the stability, depth, and global credibility of India’s growing financial ecosystem.",
     "model_notes": [
       "Exact 226 words — sits cleanly inside the 220–280 word exam discipline window.",
       "Every paragraph opens with one crisp topic sentence ('First, literacy gaps...', 'Second, regulatory protection...').",
-      "Uses formal regulatory tone plus live Dec 2026 anchors (Niveshak Shivir, NISM, SME IPO safeguards, monitoring agencies, unregulated fractional platforms)."
+      "Formal, clear tone with zero unexplained short forms or jargon."
     ]
   }
 }

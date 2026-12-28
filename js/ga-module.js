@@ -55,16 +55,22 @@ export function renderGAModule(container, { dayMeta, dayContent, state, onProgre
 
     ${ga.fresh_wire && ga.fresh_wire.length > 0 ? `
       <section class="section-card">
-        <div class="eyebrow">Live Radar · Official RSS</div>
-        <h2 style="font-size:1.25rem;margin-bottom:0.2rem;">Fresh Regulatory &amp; Macro Updates</h2>
+        <div class="eyebrow">Recent Updates</div>
+        <h2 style="font-size:1.25rem;margin-bottom:0.2rem;">Latest News &amp; Exam Traps</h2>
         <div class="fresh-items">
-          ${ga.fresh_wire.map((item) => `
+          ${ga.fresh_wire.map((item) => {
+            const tag = item.tag || '';
+            const pillCls = tag.toLowerCase().includes('trap') ? 'redpen' : 'brass';
+            return `
             <div class="fresh-item">
-              <div class="fresh-item-meta">${esc(item.date)} · ${esc(item.source)}</div>
-              <div style="font-weight:700;margin-bottom:0.25rem;">${esc(item.title)}</div>
-              <p style="color:var(--muted);font-size:0.8rem;margin:0;">${esc(item.sebi_angle)}</p>
-            </div>
-          `).join('')}
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.35rem;">
+                <span class="fresh-item-meta" style="margin:0;">${esc(item.date)}${item.source ? ` · ${esc(item.source)}` : ''}</span>
+                ${tag ? `<span class="pill ${pillCls}">${esc(tag)}</span>` : ''}
+              </div>
+              <div style="font-weight:700;margin-bottom:0.3rem;">${esc(item.title)}</div>
+              <p style="color:var(--ink-soft);font-size:0.83rem;line-height:1.48;margin:0;">${esc(item.note || item.sebi_angle || '')}</p>
+            </div>`;
+          }).join('')}
         </div>
       </section>
     ` : ''}
