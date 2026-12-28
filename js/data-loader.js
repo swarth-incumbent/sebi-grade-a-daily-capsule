@@ -109,17 +109,25 @@ export async function fetchPlan() {
   return res.json();
 }
 
-export async function fetchAvailableDays() {
+export async function fetchDayIndex() {
   try {
     const res = await fetch('./data/index.json', { cache: 'no-cache' });
     if (res.ok) {
       const json = await res.json();
-      if (Array.isArray(json.available_days) && json.available_days.length > 0) {
-        return json.available_days.map(Number).sort((a, b) => a - b);
-      }
+      const avail = Array.isArray(json.available_days) && json.available_days.length > 0
+        ? json.available_days.map(Number).sort((a, b) => a - b)
+        : [1];
+      const ga = Array.isArray(json.ga_days) ? json.ga_days.map(Number).sort((a, b) => a - b) : avail;
+      const practice = Array.isArray(json.practice_days) ? json.practice_days.map(Number).sort((a, b) => a - b) : avail;
+      return { available_days: avail, ga_days: ga, practice_days: practice };
     }
   } catch { /* fallback below */ }
-  return [1];
+  return { available_days: [1], ga_days: [1], practice_days: [1] };
+}
+
+export async function fetchAvailableDays() {
+  const idx = await fetchDayIndex();
+  return idx.available_days;
 }
 
 const dayCache = new Map();

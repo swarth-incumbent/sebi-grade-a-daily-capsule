@@ -1,17 +1,26 @@
-name: Daily SEBI Grade A Capsule & Quiz Update
+name: Daily General Awareness Auto-Update (GA Only)
 
 on:
   schedule:
-    # Runs daily at 00:00 UTC (05:30 IST) on GitHub Actions free tier
+    # Runs daily at 00:00 UTC (05:30 IST) — updates ONLY General Awareness!
+    # Quant, Reasoning & Descriptive English are NEVER overwritten by cron.
     - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       day:
-        description: 'Optional Day number (1-45) to generate'
+        description: 'Optional Day number (1-45) to update'
         required: false
         type: string
+      mode:
+        description: 'Generation mode (default: ga-only)'
+        required: false
+        default: 'ga-only'
+        type: choice
+        options:
+          - ga-only
+          - all
       force:
-        description: 'Overwrite if already exists'
+        description: 'Overwrite existing section(s) for that day'
         required: false
         default: false
         type: boolean
@@ -31,12 +40,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generate daily capsule & quizzes (Free RSS + Gemini Free Tier)
+      - name: Generate fresh GA story & MCQs (Free RSS + Gemini Free Tier)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.8-flash
         run: |
-          ARGS=""
+          MODE="${{ inputs.mode || 'ga-only' }}"
+          ARGS="--mode $MODE"
           if [ -n "${{ inputs.day }}" ]; then
             ARGS="$ARGS --day ${{ inputs.day }}"
           fi
@@ -48,9 +58,9 @@ jobs:
       - name: Validate generated JSON
         run: python scripts/validate_questions.py
 
-      - name: Commit & push new daily content
+      - name: Commit & push fresh daily GA
         run: |
           git config user.name "sebi-prep-bot"
           git config user.email "sebi-prep-bot@users.noreply.github.com"
           git add data/days/ data/index.json
-          git diff --staged --quiet || (git commit -m "chore(daily): generate SEBI Grade A daily capsule" && git push)
+          git diff --staged --quiet || (git commit -m "chore(daily-ga): refresh today's GA story & MCQs" && git push)

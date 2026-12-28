@@ -88,16 +88,18 @@ function setActiveTab(tab, quizConfig = null) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function renderMissingDayNotice(label, dayMeta) {
+function renderMissingDayNotice(label, dayMeta, isGa = false) {
   const padded = String(dayMeta.day).padStart(2, '0');
   const latestAvail = Math.max(...availableDays, 1);
   return `
     <section class="section-card" style="text-align:center;padding:2rem 1.35rem;">
-      <span class="pill brass">Scheduled · Not Generated Yet</span>
-      <h2 style="font-size:1.35rem;margin:0.65rem 0 0.45rem;">Day ${dayMeta.day} ${esc(label)} Is Queued for Auto-Generation</h2>
+      <span class="pill brass">${isGa ? 'Auto-Updates At 05:30 IST' : 'Ready For Manual Generation'}</span>
+      <h2 style="font-size:1.35rem;margin:0.65rem 0 0.45rem;">Day ${dayMeta.day} ${esc(label)} Is Not Ready Yet</h2>
       <p style="max-width:56ch;margin:0 auto 1.15rem;color:var(--ink-soft);font-size:0.9rem;">
-        Your 45-day roadmap (<strong>${esc(dayMeta.date)} · ${esc(dayMeta.weekday)}</strong>) is ready.
-        GitHub Actions generates <code>data/days/day-${padded}.json</code> automatically at 05:30 IST each morning using your free Gemini API key.
+        ${isGa
+          ? `Fresh daily news for <strong>${esc(dayMeta.date)} (${esc(dayMeta.weekday)})</strong> auto-generates on that morning at <strong>05:30 IST</strong>. Your Quant, Reasoning &amp; Descriptive work are kept separate and never overwritten.`
+          : `Ask <strong>"Generate next day"</strong> in chat whenever you want verified, exam-level Quant, Reasoning &amp; Descriptive English added to <code>data/days/day-${padded}.json</code>.`
+        }
       </p>
       <div style="display:flex;gap:0.5rem;justify-content:center;flex-wrap:wrap;">
         <button type="button" class="btn btn-primary" data-jump-day="${latestAvail}">Open Latest Ready Day (Day ${latestAvail})</button>
@@ -167,13 +169,12 @@ async function renderCurrentView() {
     return;
   }
 
-  if (!currentDayContent) {
-    mainEl.innerHTML = renderMissingDayNotice(currentTab === 'ga' ? 'GA Story' : 'Descriptive Task', meta);
-    bindMissingNotices();
-    return;
-  }
-
   if (currentTab === 'ga') {
+    if (!currentDayContent || !currentDayContent.ga) {
+      mainEl.innerHTML = renderMissingDayNotice('GA Story', meta, true);
+      bindMissingNotices();
+      return;
+    }
     renderGAModule(mainEl, {
       dayMeta: meta,
       dayContent: currentDayContent,
@@ -183,6 +184,11 @@ async function renderCurrentView() {
       showToast,
     });
   } else if (currentTab === 'descriptive') {
+    if (!currentDayContent || !currentDayContent.descriptive_english) {
+      mainEl.innerHTML = renderMissingDayNotice('Descriptive Task', meta, false);
+      bindMissingNotices();
+      return;
+    }
     renderDescriptiveModule(mainEl, {
       dayMeta: meta,
       dayContent: currentDayContent,

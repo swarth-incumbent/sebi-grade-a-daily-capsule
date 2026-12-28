@@ -121,10 +121,48 @@ def prior_topics_summary(plan: dict, day_num: int, section: str) -> str:
         lines.append(f"Day {d['day']} ({m['syllabus_ref']}): {label}")
     return "\n".join(lines[-20:])
 
+def rebuild_index():
+    avail = []
+    ga_days = []
+    practice_days = []
+    for p in sorted(DAYS_DIR.glob("day-*.json")):
+        stem = p.stem.split("-")[1]
+        if not stem.isdigit():
+            continue
+        dnum = int(stem)
+        try:
+            content = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        avail.append(dnum)
+        if content.get("ga"):
+            ga_days.append(dnum)
+        if content.get("quant") and content.get("reasoning") and content.get("descriptive_english"):
+            practice_days.append(dnum)
+
+    index_path = ROOT / "data" / "index.json"
+    ist_today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+    index_path.write_text(
+        json.dumps(
+            {
+                "available_days": sorted(avail),
+                "ga_days": sorted(ga_days),
+                "practice_days": sorted(practice_days),
+                "last_updated": ist_today,
+            },
+            indent=2,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    print(f"Updated {index_path} -> avail={len(avail)}, ga={len(ga_days)}, practice={len(practice_days)}")
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--day", type=int, help="Day number (1..45). Defaults to today's scheduled day.")
-    parser.add_argument("--force", action="store_true", help="Overwrite existing JSON file.")
+    parser.add_argument("--day", type=int, help="Day number (1..45). Defaults to today's IST scheduled day.")
+    parser.add_argument("--mode", choices=["ga-only", "all"], default="ga-only", help="ga-only updates ONLY General Awareness (default for daily cron).")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing section(s) for that day.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -136,25 +174,41 @@ def main():
     if args.day:
         day_num = args.day
     else:
-        today_iso = dt.date.today().isoformat()
-        match = next((d["day"] for d in plan["days"] if d["date"] == today_iso), None)
+        ist_today_iso = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat()
+        match = next((d["day"] for d in plan["days"] if d["date"] == ist_today_iso), None)
         if match:
             day_num = match
         else:
-            # Default to next missing day
-            existing = {int(p.stem.split("-")[1]) for p in DAYS_DIR.glob("day-*.json")}
-            day_num = next((d["day"] for d in plan["days"] if d["day"] not in existing), 45)
+            existing_ga = set()
+            for p in DAYS_DIR.glob("day-*.json"):
+                try:
+                    c = json.loads(p.read_text(encoding="utf-8"))
+                    if c.get("ga"):
+                        existing_ga.add(int(p.stem.split("-")[1]))
+                except Exception:
+                    pass
+            day_num = next((d["day"] for d in plan["days"] if d["day"] not in existing_ga), 45)
 
     out_path = DAYS_DIR / f"day-{day_num:02d}.json"
-    if out_path.exists() and not args.force:
-        print(f"{out_path.name} already exists (use --force to regenerate).")
+    existing_data = {}
+    if out_path.exists():
+        try:
+            existing_data = json.loads(out_path.read_text(encoding="utf-8"))
+        except Exception:
+            existing_data = {}
+
+    if args.mode == "ga-only" and existing_data.get("ga") and not args.force:
+        print(f"{out_path.name} already has GA content (use --force to regenerate).")
+        return
+    if args.mode == "all" and out_path.exists() and all(existing_data.get(k) for k in ("ga", "quant", "reasoning", "descriptive_english")) and not args.force:
+        print(f"{out_path.name} already has all 4 sections (use --force to regenerate).")
         return
 
     day_meta = next(d for d in plan["days"] if d["day"] == day_num)
     rss_items = fetch_rss_items()
     rss_blob = json.dumps(rss_items, ensure_ascii=False, indent=2) if rss_items else "No live RSS items reachable today — focus deeply on verified backlog topic."
 
-    print(f"Generating Day {day_num} ({day_meta['date']}) with {len(rss_items)} RSS items...")
+    print(f"Generating Day {day_num} ({day_meta['date']}) [mode={args.mode}] with {len(rss_items)} RSS items...")
 
     # Batch 1: GA Hinglish Story Capsule + Fact-Lock + 10 MCQs
     ga_m = day_meta["modules"]["ga"]
@@ -255,12 +309,20 @@ Return ONLY valid JSON:
 Generate EXACTLY 15 questions."""
         return call_gemini_json(prompt, api_key)
 
-    quant_data = gen_quiz_batch("quant")
-    reasoning_data = gen_quiz_batch("reasoning")
+    full_day = dict(existing_data)
+    full_day["day"] = day_num
+    full_day["date"] = day_meta["date"]
+    full_day["weekday"] = day_meta["weekday"]
+    full_day["ga"] = ga_data
+    full_day["ga_generated_at"] = dt.datetime.utcnow().isoformat() + "Z"
 
-    # Batch 4: Descriptive English
-    de_m = day_meta["modules"]["descriptive_english"]
-    de_prompt = f"""You are a strict 20-year senior Descriptive English teacher for Indian regulatory officer exams.
+    if args.mode == "all":
+        quant_data = gen_quiz_batch("quant")
+        reasoning_data = gen_quiz_batch("reasoning")
+
+        # Batch 4: Descriptive English
+        de_m = day_meta["modules"]["descriptive_english"]
+        de_prompt = f"""You are a strict 20-year senior Descriptive English teacher for Indian regulatory officer exams.
 Day {day_num} ({day_meta['weekday']}) Task: {de_m['task_type'].upper()} ({de_m['marks']} marks)
 Topic / Title: {de_m['title']}
 Coaching Focus: {de_m['coaching_focus']}
@@ -278,31 +340,19 @@ Return ONLY valid JSON:
   "model_answer": "<high-scoring crisp model answer strictly within the word limit>",
   "model_notes": ["<3 brief plain-English notes highlighting what earns high marks>"]
 }}"""
-    de_data = call_gemini_json(de_prompt, api_key)
-
-    full_day = {
-        "day": day_num,
-        "date": day_meta["date"],
-        "weekday": day_meta["weekday"],
-        "generated_at": dt.datetime.utcnow().isoformat() + "Z",
-        "ga": ga_data,
-        "quant": quant_data,
-        "reasoning": reasoning_data,
-        "descriptive_english": de_data,
-    }
+        de_data = call_gemini_json(de_prompt, api_key)
+        full_day["quant"] = quant_data
+        full_day["reasoning"] = reasoning_data
+        full_day["descriptive_english"] = de_data
+        full_day["generated_at"] = dt.datetime.utcnow().isoformat() + "Z"
+    else:
+        print(f"[ga-only] Preserved existing sections: {[k for k in ('quant', 'reasoning', 'descriptive_english') if full_day.get(k)]}")
 
     DAYS_DIR.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(full_day, indent=2, ensure_ascii=False), encoding="utf-8")
+    out_path.write_text(json.dumps(full_day, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {out_path}")
 
-    # Update lightweight manifest listing all available generated days
-    avail = sorted(int(p.stem.split("-")[1]) for p in DAYS_DIR.glob("day-*.json") if p.stem.split("-")[1].isdigit())
-    index_path = ROOT / "data" / "index.json"
-    index_path.write_text(
-        json.dumps({"available_days": avail, "last_updated": dt.date.today().isoformat()}, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    print(f"Updated {index_path} -> {len(avail)} day(s) available")
+    rebuild_index()
 
     # Run validation guard
     import subprocess

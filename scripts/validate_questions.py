@@ -43,28 +43,35 @@ def validate_file(path: Path) -> list[str]:
     except Exception as exc:
         return [f"{path.name}: invalid JSON ({exc})"]
 
-    for key in ("day", "date", "ga", "quant", "reasoning", "descriptive_english"):
+    for key in ("day", "date"):
         if key not in data:
             errors.append(f"missing top-level key '{key}'")
     if errors:
         return errors
 
-    # GA checks
-    ga = data["ga"]
-    for k in ("story_title", "story_scenes", "fact_lock", "mcqs"):
-        if not ga.get(k):
-            errors.append(f"ga.{k} is missing or empty")
-    mcqs = ga.get("mcqs", [])
-    if len(mcqs) < 5:
-        errors.append(f"ga.mcqs: expected >=5 MCQs, got {len(mcqs)}")
-    for i, q in enumerate(mcqs, 1):
-        check_options(q, f"ga.mcqs[{i}]", errors)
-        check_no_scratchpad(q, f"ga.mcqs[{i}]", errors)
-        if not q.get("explanation"):
-            errors.append(f"ga.mcqs[{i}]: missing explanation")
+    present_sections = [s for s in ("ga", "quant", "reasoning", "descriptive_english") if data.get(s)]
+    if not present_sections:
+        return ["file contains none of: ga, quant, reasoning, descriptive_english"]
 
-    # Quant & Reasoning checks
+    # GA checks (only if present)
+    if data.get("ga"):
+        ga = data["ga"]
+        for k in ("story_title", "story_scenes", "fact_lock", "mcqs"):
+            if not ga.get(k):
+                errors.append(f"ga.{k} is missing or empty")
+        mcqs = ga.get("mcqs", [])
+        if len(mcqs) < 5:
+            errors.append(f"ga.mcqs: expected >=5 MCQs, got {len(mcqs)}")
+        for i, q in enumerate(mcqs, 1):
+            check_options(q, f"ga.mcqs[{i}]", errors)
+            check_no_scratchpad(q, f"ga.mcqs[{i}]", errors)
+            if not q.get("explanation"):
+                errors.append(f"ga.mcqs[{i}]: missing explanation")
+
+    # Quant & Reasoning checks (only if present)
     for sec in ("quant", "reasoning"):
+        if not data.get(sec):
+            continue
         qs = data[sec].get("questions", [])
         if len(qs) != 15:
             errors.append(f"{sec}.questions: expected 15, got {len(qs)}")
@@ -84,15 +91,16 @@ def validate_file(path: Path) -> list[str]:
             if not q.get("detailed_explanation"):
                 errors.append(f"{label}: missing detailed_explanation")
 
-    # Descriptive English checks
-    de = data["descriptive_english"]
-    for k in ("task_type", "prompt", "structure_guide", "model_answer"):
-        if not de.get(k):
-            errors.append(f"descriptive_english.{k} missing or empty")
-    if de.get("task_type") in ("precis", "rc") and not de.get("passage"):
-        errors.append(f"descriptive_english.passage required for {de.get('task_type')}")
-    if de.get("task_type") == "rc" and not de.get("questions"):
-        errors.append("descriptive_english.questions required for rc")
+    # Descriptive English checks (only if present)
+    if data.get("descriptive_english"):
+        de = data["descriptive_english"]
+        for k in ("task_type", "prompt", "structure_guide", "model_answer"):
+            if not de.get(k):
+                errors.append(f"descriptive_english.{k} missing or empty")
+        if de.get("task_type") in ("precis", "rc") and not de.get("passage"):
+            errors.append(f"descriptive_english.passage required for {de.get('task_type')}")
+        if de.get("task_type") == "rc" and not de.get("questions"):
+            errors.append("descriptive_english.questions required for rc")
 
     return errors
 
