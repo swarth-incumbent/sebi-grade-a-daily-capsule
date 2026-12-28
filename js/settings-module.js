@@ -14,7 +14,7 @@ export function renderSettingsModal(bodyEl, { settings, state, onSettingsChange,
   bodyEl.innerHTML = `
     <div class="field">
       <label for="cfg-gemini-key">Free Google Gemini API Key (Live Descriptive Grading)</label>
-      <input type="password" id="cfg-gemini-key" placeholder="AIza..." value="${esc(settings.geminiApiKey)}" autocomplete="off" />
+      <input type="password" id="cfg-gemini-key" placeholder="AQ... or AIza..." value="${esc(settings.geminiApiKey)}" autocomplete="off" />
       <p class="field-hint">
         Get a ₹0 free key from <strong>aistudio.google.com</strong> → "Get API key". Stored strictly in your own browser's <code>localStorage</code>—never uploaded or committed anywhere.
       </p>

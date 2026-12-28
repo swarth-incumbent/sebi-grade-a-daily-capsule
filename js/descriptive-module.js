@@ -21,7 +21,7 @@ export function stopDescriptiveTimer() {
 }
 
 async function callGeminiEvaluator({ apiKey, model, taskMeta, descContent, userText }) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const wordCount = countWords(userText);
 
   const systemPrompt = `You are a strict, seasoned SEBI Grade A Phase II Descriptive English & Management examiner with 20 years of teaching and evaluation experience.
@@ -63,7 +63,10 @@ Include 3 to 6 red_pen_callouts.`;
 
   const res = await fetch(endpoint, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': apiKey,
+    },
     body: JSON.stringify({
       contents: [{ parts: [{ text: systemPrompt }] }],
       generationConfig: {

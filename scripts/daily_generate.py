@@ -60,7 +60,7 @@ def fetch_rss_items(max_per_feed: int = 5) -> list[dict]:
     return items[:18]
 
 def call_gemini_json(prompt: str, api_key: str, retries: int = 3) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={api_key}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json"},
@@ -71,7 +71,10 @@ def call_gemini_json(prompt: str, api_key: str, retries: int = 3) -> dict:
             req = urllib.request.Request(
                 url,
                 data=payload,
-                headers={"Content-Type": "application/json"},
+                headers={
+                    "Content-Type": "application/json",
+                    "x-goog-api-key": api_key,
+                },
                 method="POST",
             )
             with urllib.request.urlopen(req, timeout=90) as resp:
