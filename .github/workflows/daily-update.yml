@@ -34,7 +34,7 @@ jobs:
       - name: Generate daily capsule & quizzes (Free RSS + Gemini Free Tier)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.8-flash
         run: |
           ARGS=""
           if [ -n "${{ inputs.day }}" ]; then

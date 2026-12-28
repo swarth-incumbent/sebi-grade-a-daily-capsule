@@ -38,7 +38,14 @@ RSS_FEEDS = [
     ("ET Markets", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"),
 ]
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+DEFAULT_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL_FALLBACKS = [
+    DEFAULT_MODEL,
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+]
 
 def fetch_rss_items(max_per_feed: int = 5) -> list[dict]:
     items = []
@@ -59,35 +66,50 @@ def fetch_rss_items(max_per_feed: int = 5) -> list[dict]:
             print(f"[warn] RSS {source} skipped: {exc}", file=sys.stderr)
     return items[:18]
 
-def call_gemini_json(prompt: str, api_key: str, retries: int = 3) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+def call_gemini_json(prompt: str, api_key: str, retries: int = 2) -> dict:
+    # Deduplicate while preserving order
+    candidates = list(dict.fromkeys(MODEL_FALLBACKS))
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.35, "responseMimeType": "application/json"},
+        "generationConfig": {"responseMimeType": "application/json"},
     }).encode("utf-8")
 
-    for attempt in range(1, retries + 1):
-        try:
-            req = urllib.request.Request(
-                url,
-                data=payload,
-                headers={
-                    "Content-Type": "application/json",
-                    "x-goog-api-key": api_key,
-                },
-                method="POST",
-            )
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-            text = body["candidates"][0]["content"]["parts"][0]["text"]
-            text = re.sub(r"^```json\s*|\s*```$", "", text.strip(), flags=re.I)
-            return json.loads(text)
-        except Exception as exc:
-            print(f"[warn] Gemini attempt {attempt}/{retries} failed: {exc}", file=sys.stderr)
-            if attempt == retries:
-                raise
-            time.sleep(4 * attempt)
-    raise RuntimeError("Unreachable")
+    last_err = None
+    for model in candidates:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(1, retries + 1):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    data=payload,
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": api_key,
+                    },
+                    method="POST",
+                )
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    body = json.loads(resp.read().decode("utf-8"))
+                text = body["candidates"][0]["content"]["parts"][0]["text"]
+                text = re.sub(r"^```json\s*|\s*```$", "", text.strip(), flags=re.I)
+                print(f"[ok] Generated via {model}")
+                return json.loads(text)
+            except urllib.error.HTTPError as exc:
+                err_body = ""
+                try:
+                    err_body = exc.read().decode("utf-8", errors="ignore")[:220]
+                except Exception:
+                    pass
+                print(f"[warn] {model} attempt {attempt}/{retries} failed: HTTP {exc.code} {err_body}", file=sys.stderr)
+                last_err = exc
+                if exc.code == 404:
+                    break  # Skip straight to next fallback model
+                time.sleep(3 * attempt)
+            except Exception as exc:
+                print(f"[warn] {model} attempt {attempt}/{retries} failed: {exc}", file=sys.stderr)
+                last_err = exc
+                time.sleep(3 * attempt)
+    raise RuntimeError(f"All Gemini fallback models failed: {last_err}")
 
 def prior_topics_summary(plan: dict, day_num: int, section: str) -> str:
     if day_num <= 1:

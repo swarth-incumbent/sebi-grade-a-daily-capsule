@@ -23,9 +23,9 @@ export function renderSettingsModal(bodyEl, { settings, state, onSettingsChange,
     <div class="field">
       <label for="cfg-gemini-model">Gemini Model</label>
       <select id="cfg-gemini-model">
-        <option value="gemini-2.5-flash" ${settings.geminiModel === 'gemini-2.5-flash' ? 'selected' : ''}>gemini-2.5-flash (Recommended · Free Tier)</option>
-        <option value="gemini-2.0-flash" ${settings.geminiModel === 'gemini-2.0-flash' ? 'selected' : ''}>gemini-2.0-flash (Fallback)</option>
-        <option value="gemini-1.5-flash" ${settings.geminiModel === 'gemini-1.5-flash' ? 'selected' : ''}>gemini-1.5-flash (Legacy Fast)</option>
+        <option value="gemini-3.8-flash" ${settings.geminiModel === 'gemini-3.8-flash' ? 'selected' : ''}>gemini-3.8-flash (Recommended · Free Tier)</option>
+        <option value="gemini-3.5-flash-lite" ${settings.geminiModel === 'gemini-3.5-flash-lite' ? 'selected' : ''}>gemini-3.5-flash-lite (Fast · Free Tier)</option>
+        <option value="gemini-4-hydrogen" ${settings.geminiModel === 'gemini-4-hydrogen' ? 'selected' : ''}>gemini-4-hydrogen (Gemini 4 · Free Tier)</option>
       </select>
     </div>
 

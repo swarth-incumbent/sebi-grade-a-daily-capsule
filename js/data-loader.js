@@ -37,12 +37,12 @@ export function loadSettings() {
     const raw = localStorage.getItem(SETTINGS_KEY);
     return {
       geminiApiKey: '',
-      geminiModel: 'gemini-2.5-flash',
+      geminiModel: 'gemini-3.8-flash',
       theme: 'light',
       ...(raw ? JSON.parse(raw) : {}),
     };
   } catch {
-    return { geminiApiKey: '', geminiModel: 'gemini-2.5-flash', theme: 'light' };
+    return { geminiApiKey: '', geminiModel: 'gemini-3.8-flash', theme: 'light' };
   }
 }
 

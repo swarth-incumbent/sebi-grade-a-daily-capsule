@@ -70,7 +70,6 @@ Include 3 to 6 red_pen_callouts.`;
     body: JSON.stringify({
       contents: [{ parts: [{ text: systemPrompt }] }],
       generationConfig: {
-        temperature: 0.3,
         responseMimeType: 'application/json',
       },
     }),
@@ -347,7 +346,7 @@ export function renderDescriptiveModule(container, {
     try {
       const result = await callGeminiEvaluator({
         apiKey: settings.geminiApiKey,
-        model: settings.geminiModel || 'gemini-2.5-flash',
+        model: settings.geminiModel || 'gemini-3.8-flash',
         taskMeta: meta,
         descContent: desc,
         userText: text,
