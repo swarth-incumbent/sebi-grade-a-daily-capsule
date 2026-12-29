@@ -1,6 +1,17 @@
 {
-  "available_days": [1, 2],
-  "ga_days": [1, 2],
-  "practice_days": [1, 2],
-  "last_updated": "2026-12-28"
+  "available_days": [
+    1,
+    2,
+    3
+  ],
+  "ga_days": [
+    1,
+    2
+  ],
+  "practice_days": [
+    1,
+    2,
+    3
+  ],
+  "last_updated": "2026-12-29"
 }

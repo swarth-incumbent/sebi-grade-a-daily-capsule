@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sebi-master-v8';
+const CACHE_NAME = 'sebi-master-v9';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -17,6 +17,7 @@ const STATIC_ASSETS = [
   './data/index.json',
   './data/days/day-01.json',
   './data/days/day-02.json',
+  './data/days/day-03.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
 ];

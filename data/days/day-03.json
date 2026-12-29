@@ -1,0 +1,569 @@
+{
+  "day": 3,
+  "date": "2026-12-30",
+  "weekday": "Wednesday",
+  "practice_generated_at": "2026-12-29T17:00:12.164548Z",
+  "quant": {
+    "topic": "Percentage-to-Fraction Speed Math",
+    "questions": [
+      {
+        "id": "q3_1",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Evaluate using exact fraction equivalents:   (15.38% of 507) + (26.67% of 405) − (17.65% of 289) = ?",
+        "options": [
+          "120",
+          "129",
+          "135",
+          "144",
+          "153"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Recall the 1/13, 1/15, 1/17 table: 15.38% = 2/13 (→ 2×39 = 78); 26.67% = 4/15 (→ 4×27 = 108); 17.65% = 3/17 (→ 3×17 = 51).  78 + 108 − 51 = 135.",
+        "detailed_explanation": "Step 1: Identify exact fraction values: 1/13 ≈ 7.69% so 15.38% = 2/13; 1/15 ≈ 6.67% so 26.67% = 4/15; 1/17 ≈ 5.88% so 17.65% = 3/17.\nStep 2: (2/13) × 507 = 2 × 39 = 78.\nStep 3: (4/15) × 405 = 4 × 27 = 108.\nStep 4: (3/17) × 289 = 3 × 17 = 51.\nStep 5: 78 + 108 − 51 = 186 − 51 = 135."
+      },
+      {
+        "id": "q3_2",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Find ?:   (116.67% of 480) + (83.33% of 420) − (112.5% of 240) = ?",
+        "options": [
+          "600",
+          "625",
+          "640",
+          "660",
+          "685"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Split around 100%: (1 + 1/6)×480 = 560; (1 − 1/6)×420 = 350; (1 + 1/8)×240 = 270.  560 + 350 − 270 = 640.",
+        "detailed_explanation": "Step 1: Break percentages around 100% (which equals 1): 116.67% = 100% + 16.67% = 1 + 1/6 = 7/6.\nStep 2: 83.33% = 100% − 16.67% = 1 − 1/6 = 5/6.\nStep 3: 112.5% = 100% + 12.5% = 1 + 1/8 = 9/8.\nStep 4: Calculate: (7/6)×480 = 560; (5/6)×420 = 350; (9/8)×240 = 270.\nStep 5: 560 + 350 − 270 = 910 − 270 = 640."
+      },
+      {
+        "id": "q3_3",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Calculate mentally using percentage-swap:   (64% of 250) + (36% of 750) − (88% of 125) = ?",
+        "options": [
+          "290",
+          "308",
+          "320",
+          "336",
+          "356"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Flip every pair (a% of b = b% of a): 2.5 × 64 = 160; 7.5 × 36 = 270; 1.25 × 88 = 110.  160 + 270 − 110 = 320.",
+        "detailed_explanation": "Step 1: Swap percentage and number whenever the second number is a clean multiple of 25 or 125.\nStep 2: 64% of 250 = 250% of 64 = (5/2) × 64 = 160.\nStep 3: 36% of 750 = 750% of 36 = (15/2) × 36 = 270.\nStep 4: 88% of 125 = 125% of 88 = (5/4) × 88 = 110.\nStep 5: 160 + 270 − 110 = 320."
+      },
+      {
+        "id": "q3_4",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Find ?:   (63.63% of 242) + (55.55% of 279) = ? + (58.33% of 192)",
+        "options": [
+          "180",
+          "190",
+          "197",
+          "205",
+          "216"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "7/11 × 242 = 154; 5/9 × 279 = 155; 7/12 × 192 = 112.  ? = 154 + 155 − 112 = 197.",
+        "detailed_explanation": "Step 1: Recall exact multiples: 9.09% = 1/11 so 63.63% = 7/11; 11.11% = 1/9 so 55.55% = 5/9; 8.33% = 1/12 so 58.33% = 7/12.\nStep 2: (7/11) × 242 = 7 × 22 = 154.\nStep 3: (5/9) × 279 = 5 × 31 = 155.\nStep 4: (7/12) × 192 = 7 × 16 = 112.\nStep 5: ? = 154 + 155 − 112 = 309 − 112 = 197."
+      },
+      {
+        "id": "q3_5",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Calculate using split-and-add:   (52.5% of 680) + (47.5% of 520) = ?",
+        "options": [
+          "580",
+          "596",
+          "604",
+          "614",
+          "626"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Split around 50%: (340 + 2.5% of 680) + (260 − 2.5% of 520) = 600 + 2.5% of (680 − 520) = 600 + 2.5% of 160 = 604.",
+        "detailed_explanation": "Step 1: Write 52.5% = 50% + 2.5% and 47.5% = 50% − 2.5%.\nStep 2: 50% parts: 0.5×680 + 0.5×520 = 340 + 260 = 600.\nStep 3: Remaining 2.5% (= 1/40) parts: (1/40)×(680 − 520) = 160 ÷ 40 = 4.\nStep 4: Total = 600 + 4 = 604."
+      },
+      {
+        "id": "q3_6",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Evaluate:   (21.42% of 280) + (11.11% of 324) + (15.79% of 380) = ?",
+        "options": [
+          "140",
+          "150",
+          "156",
+          "164",
+          "174"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "7.14%=1/14 → 21.42%=3/14 (×280 = 60); 11.11%=1/9 (×324 = 36); 5.26%=1/19 → 15.79%=3/19 (×380 = 60).  60+36+60 = 156.",
+        "detailed_explanation": "Step 1: Match each percentage to its exact fraction: 21.42% = 3 × 7.14% = 3/14; 11.11% = 1/9; 15.79% = 3 × 5.26% = 3/19.\nStep 2: (3/14) × 280 = 3 × 20 = 60.\nStep 3: (1/9) × 324 = 36.\nStep 4: (3/19) × 380 = 3 × 20 = 60.\nStep 5: 60 + 36 + 60 = 156."
+      },
+      {
+        "id": "q3_7",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "A fund's unit value rises by 14.28%, then increases by 25%, and finally falls by 20%. What is the net percentage change from the original value?",
+        "options": [
+          "10% increase",
+          "14.28% increase",
+          "16.67% increase",
+          "19.28% increase",
+          "No change (0%)"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Multiply ratios: (8/7) × (5/4) × (4/5). The 5/4 and 4/5 cancel completely! Left with 8/7 → +1/7 = +14.28% increase.",
+        "detailed_explanation": "Step 1: Convert changes to multipliers: +14.28% (+1/7) → 8/7; +25% (+1/4) → 5/4; −20% (−1/5) → 4/5.\nStep 2: Multiply together: (8/7) × (5/4) × (4/5) = 8/7.\nStep 3: Note the common trap: +25% followed by −20% cancels EXACTLY back to 1 (NOT +5%!).\nStep 4: Net change = 8/7 − 1 = +1/7 ≈ 14.28% increase."
+      },
+      {
+        "id": "q3_8",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "If Company A's revenue is 28.57% MORE than Company B's revenue, by what percentage is Company B's revenue LESS than Company A's revenue?",
+        "options": [
+          "20.00%",
+          "22.22%",
+          "25.00%",
+          "28.57%",
+          "18.18%"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "One-line fraction rule: +a/b shifts to −a/(a+b).  +28.57% = +2/7 → −2/(2+7) = −2/9 = 22.22% less!",
+        "detailed_explanation": "Step 1: 28.57% = 2/7. So if B = 7 units, A = 7 + 2 = 9 units.\nStep 2: Difference = 9 − 7 = 2 units.\nStep 3: Percentage B is less than A (base is now A = 9) = (2/9) × 100 = 22.22%."
+      },
+      {
+        "id": "q3_9",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Find ?:   √? = (31.25% of 256) − (35% of 180)",
+        "options": [
+          "225",
+          "256",
+          "289",
+          "324",
+          "361"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "6.25%=1/16 → 31.25%=5/16 (×256 = 80).  35%=7/20 (×180 = 63).  √? = 80 − 63 = 17 → ? = 17² = 289.",
+        "detailed_explanation": "Step 1: 31.25% = 5 × 6.25% = 5/16, and 35% = 7/20.\nStep 2: (5/16) × 256 = 5 × 16 = 80.\nStep 3: (7/20) × 180 = 7 × 9 = 63.\nStep 4: √? = 80 − 63 = 17 → squaring both sides gives ? = 289."
+      },
+      {
+        "id": "q3_10",
+        "syllabus_ref": "QA-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Simplify:   (83³ − 37³) ÷ (83² + 83 × 37 + 37²) + √1936 = ?",
+        "options": [
+          "76",
+          "84",
+          "90",
+          "98",
+          "106"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "(a³−b³)/(a²+ab+b²) = a − b = 83 − 37 = 46.  √1936 = 44 (44²=1936).  46 + 44 = 90.",
+        "detailed_explanation": "Step 1: Use identity a³ − b³ = (a − b)(a² + ab + b²). Dividing cancels the quadratic part, leaving 83 − 37 = 46.\nStep 2: √1936 = 44.\nStep 3: 46 + 44 = 90."
+      },
+      {
+        "id": "q3_11",
+        "syllabus_ref": "QA-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Solve for x:   5^(2x − 1) ÷ 25 = 125²",
+        "options": [
+          "3",
+          "4",
+          "4.5",
+          "5",
+          "6"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Base 5 everywhere: (2x − 1) − 2 = 3 × 2 → 2x − 3 = 6 → 2x = 9 → x = 4.5.",
+        "detailed_explanation": "Step 1: Rewrite with base 5: 25 = 5² and 125 = 5³.\nStep 2: Left side becomes 5^(2x−1−2) = 5^(2x−3).\nStep 3: Right side becomes (5³)² = 5⁶.\nStep 4: Equate powers: 2x − 3 = 6 → 2x = 9 → x = 4.5."
+      },
+      {
+        "id": "q3_12",
+        "syllabus_ref": "QA-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Find ?:   [4⅓ − 1¾ + 1⁵⁄₁₂] × 12 − 21 = ?",
+        "options": [
+          "18",
+          "24",
+          "27",
+          "32",
+          "39"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Multiply 12 inside first! (13×4) − (7×3) + 17 − 21 = 52 − 21 + 17 − 21 = 69 − 42 = 27.",
+        "detailed_explanation": "Step 1: Convert mixed fractions to improper form: 13/3 − 7/4 + 17/12.\nStep 2: Common denominator 12: (52 − 21 + 17)/12 = 48/12 = 4.\nStep 3: Multiply by 12 → 4 × 12 = 48.\nStep 4: 48 − 21 = 27."
+      },
+      {
+        "id": "q3_13",
+        "syllabus_ref": "QA-U1.2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "What is the unit digit of:   (248)³⁷ − (139)²¹ ?",
+        "options": [
+          "1",
+          "3",
+          "7",
+          "8",
+          "9"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "8³⁷ → 37÷4 rem 1 → ends in 8.  9^(odd) always ends in 9.  Borrow 10: 18 − 9 = 9!",
+        "detailed_explanation": "Step 1: Unit digit of powers of 8 repeats every 4 steps. 37 = 4×9 + 1 → ends in 8¹ = 8.\nStep 2: Powers of 9 alternate: odd power ends in 9, even power ends in 1. So 9²¹ ends in 9.\nStep 3: Subtract with borrow since 248³⁷ > 139²¹: 18 − 9 = 9."
+      },
+      {
+        "id": "q3_14",
+        "syllabus_ref": "QA-U1.2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "moderate",
+        "question": "Find approximate value:   (29.96% of 849.8) + √1224.8 − (13.02)² ≈ ?",
+        "options": [
+          "106",
+          "115",
+          "121",
+          "128",
+          "139"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "30% of 850 = 255.  √1225 = 35 (ends in 25 → 3×4=12 → 35!).  13² = 169.  255 + 35 − 169 = 121.",
+        "detailed_explanation": "Step 1: 29.96% ≈ 30%, 849.8 ≈ 850 → 0.30 × 850 = 255.\nStep 2: √1224.8 ≈ √1225 = 35.\nStep 3: (13.02)² ≈ 13² = 169.\nStep 4: 255 + 35 − 169 = 290 − 169 = 121."
+      },
+      {
+        "id": "q3_15",
+        "syllabus_ref": "QA-U1.2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Find approximate ?:   ? × 11.98 ≈ (49.94% of 720.3) + (23.97 × 6.02)",
+        "options": [
+          "34",
+          "39",
+          "42",
+          "46",
+          "51"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "50% of 720 = 360; 24 × 6 = 144.  Sum = 504.  ? ≈ 504 ÷ 12 = 42.",
+        "detailed_explanation": "Step 1: Round neatly: 49.94% of 720.3 ≈ 50% of 720 = 360.\nStep 2: 23.97 × 6.02 ≈ 24 × 6 = 144.\nStep 3: Add: 360 + 144 = 504.\nStep 4: Divide by 11.98 ≈ 12 → 504 ÷ 12 = 42."
+      }
+    ]
+  },
+  "reasoning": {
+    "topic": "Syllogisms — Core Venn Rules",
+    "questions": [
+      {
+        "id": "r3_1",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Statements:\nAll Bonds are Notes.\nSome Notes are Bills.\nNo Bill is Cash.\nConclusions:\nI. Some Notes are definitely not Cash.\nII. No Bond is Cash.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "The overlap part (Notes ∩ Bills) can NEVER be Cash → Some Notes are not Cash (I ✓). Bonds & Cash have no direct link → II is uncertain (✕).",
+        "detailed_explanation": "Draw circles: Bonds sits fully inside Notes. Bills overlaps Notes. Cash is completely separated from Bills.\nConclusion I: Because the portion of Notes that lies inside Bills cannot touch Cash, at least some Notes are definitely NOT Cash → True.\nConclusion II: Bonds and Cash have no restriction preventing them from overlapping inside Notes → Uncertain, so definite 'No' fails.\nOnly I follows."
+      },
+      {
+        "id": "r3_2",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\nSome Funds are Trusts.\nAll Trusts are Pools.\nNo Pool is Gold.\nConclusions:\nI. Some Funds are Gold.\nII. No Fund is Gold.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Both conclusions share (Fund, Gold) and are individually uncertain (since Funds outside Pools could touch Gold, or stay away). Positive 'Some' + Negative 'No' = complementary pair → Either I or II!",
+        "detailed_explanation": "From 'Some Funds are Trusts' and 'All Trusts are Pools', we know some Funds are inside Pools — and those cannot be Gold. However, the REST of Funds may or may not touch Gold.\n- I (Some Funds are Gold): uncertain.\n- II (No Fund is Gold): uncertain.\nBecause one is positive (Some) and one is negative (No) with identical elements, at least one MUST hold → Either I or II follows."
+      },
+      {
+        "id": "r3_3",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\nSome Papers are Charts.\nSome Charts are Graphs.\nConclusions:\nI. All Papers are Graphs.\nII. No Paper is a Graph.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Huge exam trap! 'All + No' is NEVER an Either-Or pair — what if 'Some Papers are Graphs' (partial overlap)? Then BOTH I and II are false! → Neither follows.",
+        "detailed_explanation": "There is no direct link between Papers and Graphs. Three situations are possible: (1) all Papers inside Graphs, (2) no overlap, or (3) partial overlap (some Papers are Graphs, some are not).\nIf partial overlap happens, BOTH 'All Papers are Graphs' and 'No Paper is a Graph' become FALSE simultaneously. Therefore, Either-Or fails → Neither I nor II follows."
+      },
+      {
+        "id": "r3_4",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Statements:\nNo Loan is Grant.\nNo Grant is Aid.\nAll Aids are Fees.\nConclusions:\nI. No Loan is Aid.\nII. Some Fees are not Grants.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Two 'No' statements touching Grant give ZERO relation between Loan & Aid (I ✕). Since All Aids sit inside Fees and No Aid is Grant → those Aids (which are Fees) are NOT Grants (II ✓)!",
+        "detailed_explanation": "Conclusion I: 'No Loan is Grant' and 'No Grant is Aid' tell us nothing about Loan vs Aid — Loan and Aid can overlap freely → False.\nConclusion II: All Aids are inside Fees, and no Aid touches Grant. Therefore, the Aid portion inside Fees can NEVER be Grant → Some Fees are not Grants is definitely TRUE.\nOnly II follows."
+      },
+      {
+        "id": "r3_5",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\nAll Shares are Units.\nAll Units are Claims.\nNo Claim is Debt.\nConclusions:\nI. Some Claims are Shares.\nII. Some Units are not Debt.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "Shares ⊂ Units ⊂ Claims, and Claims ∥ Debt. Walking outward gives Some Claims are Shares (I ✓); zero Claims touch Debt, so all Units (and therefore Some Units) are not Debt (II ✓)!",
+        "detailed_explanation": "Nested chain: Shares is fully inside Units, which is fully inside Claims. Claims has zero overlap with Debt.\nConclusion I: Since Shares is inside Claims, definitely some Claims are Shares → True.\nConclusion II: Since no Claim is Debt, no Unit can be Debt — and when 'No Unit is Debt' is true, 'Some Units are not Debt' is also definitely true → True.\nBoth I and II follow."
+      },
+      {
+        "id": "r3_6",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\nAll Coins are Tokens.\nNo Token is Paper.\nSome Papers are Books.\nConclusions:\nI. Some Books are not Coins.\nII. All Coins being Books is not possible.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "The Books inside Papers cannot touch Tokens (or Coins inside Tokens) → Some Books are definitely not Coins (I ✓). Trap on II: the FREE part of Books CAN swallow all Coins inside a valid Venn diagram! So II is FALSE.",
+        "detailed_explanation": "Conclusion I: No Token is Paper ⇒ No Coin is Paper. The portion of Books overlapping Papers can never contain Coins, so at least some Books are definitely NOT Coins → True.\nConclusion II: Draw Books big enough so its non-Paper side completely surrounds Coins (still respecting all statements). Since 'All Coins being Books' IS possible, saying it is 'not possible' is FALSE.\nOnly I follows."
+      },
+      {
+        "id": "r3_7",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Statements:\nSome Audits are Checks.\nAll Checks are Rules.\nAll Rules are Laws.\nNo Law is Fine.\nConclusions:\nI. No Check is Fine.\nII. Some Audits are Laws.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "Checks ⊂ Rules ⊂ Laws ∥ Fine → No Check is Fine (I ✓). Audits touch Checks ⊂ Laws → Audits touch Laws (II ✓). Both follow!",
+        "detailed_explanation": "Conclusion I: Every Check sits inside Rules, which sits inside Laws, and no Law is Fine. Hence no Check can be Fine → True.\nConclusion II: Since some Audits are Checks and every Check is a Law, those Audits are necessarily Laws → True.\nBoth I and II follow."
+      },
+      {
+        "id": "r3_8",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\nSome Taxes are Levies.\nSome Levies are Duties.\nConclusions:\nI. All Taxes are Duties.\nII. Some Taxes are not Duties.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Same elements in the SAME order (Taxes, Duties), both individually uncertain, exact logical negation ('All' vs 'Some not') → Either I or II follows!",
+        "detailed_explanation": "No definite link connects Taxes and Duties, so neither 'All Taxes are Duties' nor 'Some Taxes are not Duties' is certain on its own. However, they are exact logical opposites: either every single Tax is a Duty, or at least one Tax is not a Duty. No third state exists → Either I or II follows."
+      },
+      {
+        "id": "r3_9",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Statements:\nAll Cards are Keys.\nSome Keys are Locks.\nAll Locks are Pins.\nConclusions:\nI. Some Cards are not Locks.\nII. Some Pins are Keys.",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Golden rule: Positive-only statements can NEVER prove a definite negative conclusion → I is instantly FALSE! Locks ⊂ Pins & Keys touches Locks → Some Pins are Keys (II ✓).",
+        "detailed_explanation": "Conclusion I: Every statement is positive (no 'No' or 'Not'), so a definite negative conclusion like 'Some Cards are not Locks' can never be forced (all Cards could sit inside Locks) → False.\nConclusion II: Since some Keys are Locks and all Locks are Pins, those overlapping items are both Keys and Pins → Some Pins are Keys is True.\nOnly II follows."
+      },
+      {
+        "id": "r3_10",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Statements: A ≥ B = C < D;  E > D ≥ F;  G = A\nConclusions:\nI. G > F\nII. G ≤ F",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "G = A ≥ B = C < D ≥ F reverses direction → all 3 relations (>, =, <) possible between G & F. I covers '>' and II covers '≤' → Either I or II!",
+        "detailed_explanation": "Substituting G = A gives G ≥ B = C < D ≥ F. Conflicting signs around D mean G could be >, <, or = to F. Conclusion I covers (>) and Conclusion II covers (< or =). Together all three cases are exhausted → Either I or II follows."
+      },
+      {
+        "id": "r3_11",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Statements: P > Q ≥ R = S;  T < S;  U = P\nConclusions:\nI. U > T\nII. Q ≥ T",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "U = P > Q ≥ R = S > T → U > T (I ✓). Trap on II: actual relation is STRICT Q > T, so 'Q ≥ T' is rejected as NOT definitely true!",
+        "detailed_explanation": "I: U = P > Q ≥ R = S > T yields strict U > T → True.\nII: Q ≥ R = S > T contains a strict '>', proving strictly Q > T (so Q cannot equal T). In exam convention, 'Q ≥ T' does not follow when strict '>' is guaranteed → False.\nOnly I follows."
+      },
+      {
+        "id": "r3_12",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Statements: M ≤ N = O;  P > O;  Q ≤ M;  R ≥ P\nConclusions:\nI. R > Q\nII. P > M",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "One straight chain: Q ≤ M ≤ N = O < P ≤ R!  Both R > Q (✓) and P > M (✓) hold strictly.",
+        "detailed_explanation": "Combine in ascending order: Q ≤ M ≤ N = O < P ≤ R. Both pairs contain the strict '<' between O and P, so R > Q and P > M are both definitely true. Both I and II follow."
+      },
+      {
+        "id": "r3_13",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Codes:\n'A © B' means 'A is neither smaller than nor equal to B'\n'A # B' means 'A is not smaller than B'\n'A $ B' means 'A is neither greater than nor smaller than B'\n'A % B' means 'A is not greater than B'\n'A @ B' means 'A is not equal to B'\n\nStatements: K # L $ M © N;  P % N\nConclusions:\nI. K © P\nII. L $ P",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "Decode: © = >, # = ≥, $ = =, % = ≤, @ = ≠.  Chain: K ≥ L = M > N ≥ P → K > P (I ✓).  L = M > N ≥ P gives strict L > P, NOT L = P (II ✕)!",
+        "detailed_explanation": "Step 1: Translate: K ≥ L = M > N and P ≤ N (i.e. N ≥ P).\nStep 2: Full chain: K ≥ L = M > N ≥ P.\nConclusion I (K > P): strict '>' dominates → True.\nConclusion II (L = P): chain proves strict L > P, so equality is impossible → False.\nOnly I follows."
+      },
+      {
+        "id": "r3_14",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Using the same codes (© = >, # = ≥, $ = =, % = ≤, @ = ≠):\nStatements: W # X $ Y @ Z;  Z © V\nConclusions:\nI. W @ Z\nII. X © V",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Trap alert! W ≥ Y and Y ≠ Z does NOT force W ≠ Z (if Y=5, Z=8, W=8 works!). And X = Y ≠ Z > V breaks at '≠' → Neither follows!",
+        "detailed_explanation": "Statement decodes to W ≥ X = Y ≠ Z > V.\nConclusion I (W ≠ Z): If X = Y = 5, Z = 8, and W = 8 (allowed by W ≥ X), then W = Z — so W ≠ Z is NOT guaranteed → False.\nConclusion II (X > V): Because Y ≠ Z permits Y < Z, comparing X (= Y) with V is indeterminate → False.\nNeither I nor II follows."
+      },
+      {
+        "id": "r3_15",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Using the same codes (© = >, # = ≥, $ = =, % = ≤, @ = ≠):\nStatements: D % E $ F % G;  H # G\nConclusions:\nI. H © D\nII. D $ H",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Decode: D ≤ E = F ≤ G ≤ H → H ≥ D! Splits into H > D (I) OR D = H (II) → Either I or II!",
+        "detailed_explanation": "Decoded chain: D ≤ E = F ≤ G ≤ H, which simplifies to H ≥ D. Neither strict H > D nor D = H holds individually, yet together they cover all valid cases → Either I or II follows."
+      }
+    ]
+  },
+  "descriptive_english": {
+    "task_type": "essay",
+    "prompt": "Is India's Retail Investor Boom Sustainable Without Stronger Risk Awareness?",
+    "structure_guide": "Day-3 Focus — Thesis & Topic Sentences: End your opening paragraph with ONE clear thesis line stating your exact stand (yes/no/only if). Then begin each body paragraph with a direct topic sentence that proves one point—before adding examples. Keep sentences crisp, stay strictly within 220–280 words, and avoid contractions ('don't' → 'do not') or unexplained short forms.",
+    "passage": "",
+    "questions": [],
+    "model_answer": "India’s capital markets have attracted millions of first-time retail investors over recent years, powered by smartphone trading apps, instant account opening, and rising household incomes. While broader participation strengthens domestic capital, this boom is not truly sustainable unless paired with much stronger risk awareness.\n\nFirst, easy market access has run ahead of investor understanding. Many newcomers enter equities chasing rapid short-term profits from social-media tips, speculative derivatives, or poorly researched small-company listings. When leveraged bets go wrong during a market downturn, sudden losses can wipe out years of household savings and permanently erode trust in formal investing.\n\nSecond, market swings are inevitable, and protection rules have natural limits. Regulators can enforce cleaner disclosures, independent monitoring of public-issue funds, and stricter safeguards against misleading promotions. Yet no rulebook can stop an investor from over-concentrating in one volatile stock or panicking at the bottom of a cycle. Only informed participants who grasp risk-to-return trade-offs, diversification, and patience stay invested through volatility.\n\nThird, sustaining this momentum requires shared responsibility. Schools, universities, brokers, and public institutions must embed practical, local-language risk education before new investors place their first trade—not after they suffer losses. Broker platforms should highlight downside risk as clearly as past returns.\n\nIn conclusion, higher account numbers alone do not measure market maturity. India’s retail investing wave will endure only when enthusiasm is anchored by disciplined awareness of what can go wrong.",
+    "model_notes": [
+      "Exact 230 words — sits right inside the 220–280 word exam discipline window.",
+      "Clear stand in the final line of Paragraph 1 ('not truly sustainable unless paired with much stronger risk awareness').",
+      "Every body paragraph starts with a crisp one-line topic sentence ('First, easy market access...', 'Second, market swings...', 'Third, sustaining this momentum...')."
+    ]
+  }
+}
