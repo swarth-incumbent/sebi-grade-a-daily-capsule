@@ -194,7 +194,7 @@
         "ga": {
           "syllabus_ref": "GA-U4",
           "backlog_topic": "CPI (2024=100) & WPI (2022–23) Base Year Revisions + Output PPI",
-          "backlog_note": "Annual Anchor (Feb & Jun 2026): HCES 2023–24 weights, 12 COICOP divisions, 697→957 items",
+          "backlog_note": "Annual Anchor (Feb & Jun 2026): CPI 2024=100 uses HCES 2023–24 weights & 12 COICOP divisions (MoSPI); WPI 2022–23 expanded items 697→957 & launched Output PPI alongside WPI (DPIIT/OEA)",
           "fresh_track": "Pull top 2–4 last-24h SEBI / RBI / PIB / Indian Economy items via free RSS",
           "format": "hinglish_roman_story_capsule",
           "mcq_count": 10,

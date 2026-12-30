@@ -110,7 +110,7 @@ REASONING_PLAN = [
 GA_PLAN = [
     ("GA-U1", "SEBI 216th Board Meeting (Dec 22, 2026) & 64th RBI MPC (Dec 2026)", "Fresh + Core Dec 2026 Anchor: Repo 6.00%, SME IPO ₹1 lakh, AIF 75%, FPI ADF scrapped, SEBI Grade A 2026 Advance Intimation (184 vacancies)"),
     ("GA-U2", "RBI Monetary Policy Instruments & Oct–Dec 2026 Tightening Cycle", "Backlog (Oct–Nov 2026): Why Repo rose +75 bps, SDF/MSF/CRR/SLR corridor, CPI hitting 6.09% (Oct) & 6.17% (Nov)"),
-    ("GA-U4", "CPI (2024=100) & WPI (2022–23) Base Year Revisions + Output PPI", "Annual Anchor (Feb & Jun 2026): HCES 2023–24 weights, 12 COICOP divisions, 697→957 items"),
+    ("GA-U4", "CPI (2024=100) & WPI (2022–23) Base Year Revisions + Output PPI", "Annual Anchor (Feb & Jun 2026): CPI 2024=100 uses HCES 2023–24 weights & 12 COICOP divisions (MoSPI); WPI 2022–23 expanded items 697→957 & launched Output PPI alongside WPI (DPIIT/OEA)"),
     ("GA-U4", "Union Budget 2026–27 & FRBM Debt-to-GDP Glide Path", "Annual Anchor (Feb 2026): Fiscal deficit 4.3% GDP (₹16.96L cr), Debt 55.6% → 50%±1% by Mar 2031"),
     ("GA-U4", "16th Finance Commission (2026–31) — Dr. Arvind Panagariya", "Annual Anchor (Feb 2026): 41% vertical share, new GDP contribution 10% horizontal weight, grants overhaul"),
     ("GA-U1", "SEBI MF Regulations 2026 & Master Circular + Secondary Market Reforms", "Annual Anchor (Mar–Apr 2026): T+1 vs optional T+0, ASBA secondary market, PaRRVA framework"),

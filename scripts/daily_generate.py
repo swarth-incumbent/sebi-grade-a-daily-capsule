@@ -121,6 +121,70 @@ def prior_topics_summary(plan: dict, day_num: int, section: str) -> str:
         lines.append(f"Day {d['day']} ({m['syllabus_ref']}): {label}")
     return "\n".join(lines[-20:])
 
+def prior_fact_locks_summary(day_num: int) -> str:
+    """Collects verified fact_lock anchors from earlier days so revision MCQs never contradict them."""
+    if day_num <= 1:
+        return "None."
+    anchors = []
+    for d in range(max(1, day_num - 6), day_num):
+        p = DAYS_DIR / f"day-{d:02d}.json"
+        if not p.exists():
+            continue
+        try:
+            c = json.loads(p.read_text(encoding="utf-8"))
+            for f in (c.get("ga", {}).get("fact_lock") or [])[:6]:
+                anchors.append(f"- [Day {d}] {f.get('text', '')}")
+        except Exception:
+            continue
+    return "\n".join(anchors) if anchors else "None."
+
+FIXED_ORDER_PAT = re.compile(
+    r"(only\s*(i|1|conclusion\s*i)|all\s+of\s+the\s+above|none\s+of\s+the\s+above|both\s+i\s+and\s+ii|neither\s+i\s+nor\s+ii)",
+    re.I,
+)
+
+def balance_option_distribution(questions: list[dict], seed: int = 1) -> list[dict]:
+    """
+    Guarantees uniform answer spread across A–E (e.g. 2 each for 10Q, 3 each for 15Q)
+    with no more than 2 identical answer letters in a row, while keeping fixed-order
+    templates (e.g. 'Only I / Only II / Either / Neither / Both') untouched.
+    """
+    import random
+    if not questions:
+        return questions
+    num_opts = len(questions[0].get("options", [])) or 5
+    n = len(questions)
+    rng = random.Random(seed * 997 + n)
+
+    # Build a target slot sequence with uniform counts and no 3-in-a-row
+    base_slots = [k for k in range(num_opts) for _ in range(n // num_opts)]
+    extra = list(range(num_opts))
+    rng.shuffle(extra)
+    base_slots.extend(extra[: n - len(base_slots)])
+
+    for _ in range(200):
+        rng.shuffle(base_slots)
+        if not any(
+            i >= 2 and base_slots[i] == base_slots[i - 1] == base_slots[i - 2]
+            for i in range(len(base_slots))
+        ):
+            break
+
+    for q, target_idx in zip(questions, base_slots):
+        opts = q.get("options")
+        cidx = q.get("correct_index")
+        if not isinstance(opts, list) or len(opts) != num_opts or not isinstance(cidx, int):
+            continue
+        if any(FIXED_ORDER_PAT.search(str(o)) for o in opts):
+            continue
+        correct_val = opts[cidx]
+        distractors = [o for j, o in enumerate(opts) if j != cidx]
+        rng.shuffle(distractors)
+        new_opts = distractors[:target_idx] + [correct_val] + distractors[target_idx:]
+        q["options"] = new_opts
+        q["correct_index"] = target_idx
+    return questions
+
 def rebuild_index():
     avail = []
     ga_days = []
@@ -219,6 +283,8 @@ Fresh Last-24h Official RSS Items (pick only economy, banking, market, policy & 
 {rss_blob}
 Previous Days Covered (include {ga_m['cumulative_revision_mcqs']} cumulative revision MCQs from these):
 {prior_topics_summary(plan, day_num, 'ga')}
+Verified Earlier Fact-Lock Anchors (MUST NEVER contradict these in revision MCQs!):
+{prior_fact_locks_summary(day_num)}
 
 STRICT LANGUAGE & CLARITY RULES (CRITICAL):
 - Write the story in NATURAL, SIMPLE, VIVID **Hinglish in Roman script** (mix of everyday Hindi + easy English) so a beginner remembers every fact effortlessly.
@@ -227,9 +293,10 @@ STRICT LANGUAGE & CLARITY RULES (CRITICAL):
 - In `fresh_wire`, do NOT keep repeating "SEBI", "Phase I GA", "Phase II Paper 2", or official press-release codes as filler. Simply give a short crisp `note` starting with either **"Trap:"** or **"Frequently Asked:"** telling the student what subtle detail examiners twist.
 - Never invent fake circular numbers, fake dates, or unverified policy claims. Stick strictly to the RSS summaries and verified backlog context.
 
-STRICT DIFFICULTY RULE (EXAM-LEVEL OR HARDER):
+STRICT DIFFICULTY & ANSWER-BALANCE RULES (EXAM-LEVEL OR HARDER):
 - Public officer exams test deep multi-statement traps, NOT trivial one-liners.
 - At least 5 of the 10 MCQs MUST be **multi-statement** ("Consider the following statements: I..., II..., III... Which of the above is/are correct?"), **INCORRECT-statement**, or **close numerical/threshold swap traps**.
+- Spread `correct_index` uniformly across 0, 1, 2, 3, 4 (exact 2 each of A, B, C, D, E; never 3 identical answers in a row).
 - Every MCQ explanation must be plain English with zero unexplained abbreviations.
 
 Return ONLY valid JSON:
@@ -263,6 +330,8 @@ Return ONLY valid JSON:
 }}
 Generate EXACTLY 10 MCQs ({ga_m['new_mcqs']} origin='new', {ga_m['cumulative_revision_mcqs']} origin='revision')."""
     ga_data = call_gemini_json(ga_prompt, api_key)
+    if ga_data.get("mcqs"):
+        ga_data["mcqs"] = balance_option_distribution(ga_data["mcqs"], seed=day_num * 10 + 1)
 
     # Batch 2 & 3: Quant & Reasoning (15 Qs each, exam-level or harder, dual solutions, solve-first)
     def gen_quiz_batch(section: str) -> dict:
@@ -274,8 +343,10 @@ Subtopics: {', '.join(m['subtopics'])} | Target Floor: EXAM-LEVEL OR HARDER (no 
 Split: EXACTLY {m['new_questions']} origin='new' questions from today's topic + {m['cumulative_revision_questions']} origin='revision' questions from previous days:
 {prior_topics_summary(plan, day_num, section)}
 
-DIFFICULTY FLOOR (CRITICAL):
+DIFFICULTY, MATH FORMATTING & BALANCE RULES (CRITICAL):
 - NEVER write trivial one-step school arithmetic (NO "5.98 x 14.02", NO "8 + 8 x 8 / 8 - 8", NO "184 + 316 - 225", NO simple single-line direct inequalities with zero traps).
+- QUANT TEXTBOOK MATH (MANDATORY): Format EVERY mathematical expression, fraction, root, power, subscript, and equation with KaTeX LaTeX delimiters \\(...\\) (inline) or \\[...\\] (display) — e.g. \\(\\frac{{4}}{{7}} \\times \\frac{{9}}{{11}} \\times 1155 - \\sqrt[3]{{3375}}\\); NEVER use raw ASCII like `3^(2x-1)` or `sqrt(x)`!
+- UNIFORM ANSWER DISTRIBUTION: Spread `correct_index` uniformly across 0, 1, 2, 3, 4 (exact 3 each of A, B, C, D, E; never 3 identical answers in a row!).
 - QUANT: Every question must take 2–4 real steps (mixed fractions, nested roots/surds, decimal approximations with close options, percentage-to-fraction combos, multi-condition word problems, exponent/equation traps, or two-variable comparisons). Mix ~60% moderate-hard + ~40% hard.
 - REASONING: Include multi-statement bridges (3–4 segments), coded symbols (including "neither greater nor smaller", "not equal to"), complementary either-or traps, "Only a few" / negation traps, and close distractors.
 - Avoid unexplained jargon or short forms in explanations — write plain, crisp English steps.
@@ -319,6 +390,10 @@ Generate EXACTLY 15 questions."""
     if args.mode == "all":
         quant_data = gen_quiz_batch("quant")
         reasoning_data = gen_quiz_batch("reasoning")
+        if quant_data.get("questions"):
+            quant_data["questions"] = balance_option_distribution(quant_data["questions"], seed=day_num * 10 + 2)
+        if reasoning_data.get("questions"):
+            reasoning_data["questions"] = balance_option_distribution(reasoning_data["questions"], seed=day_num * 10 + 3)
 
         # Batch 4: Descriptive English
         de_m = day_meta["modules"]["descriptive_english"]

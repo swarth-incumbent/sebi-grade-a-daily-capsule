@@ -102,11 +102,11 @@
         "difficulty": "hard",
         "question": "Consider the following statements regarding the flexible inflation-targeting framework and late-2026 retail inflation:\nI. The medium-term target is 4% with a tolerance band of 2% to 6%.\nII. Retail inflation stood at 6.17% in October 2026 and eased slightly to 6.09% in November 2026.\nIII. Under the central bank law, the committee has 6 members — 3 internal and 3 external — with the Governor holding a casting vote in case of a tie.\nWhich statements are correct?",
         "options": [
-          "Only I and II",
-          "Only I and III",
           "Only II and III",
+          "Only I and III",
           "Only I",
-          "I, II and III"
+          "I, II and III",
+          "Only I and II"
         ],
         "correct_index": 1,
         "explanation": "Trap in Statement II: October and November figures are SWAPPED! October was 6.09% and November climbed higher to 6.17%. Statements I and III are both correct."
@@ -119,13 +119,13 @@
         "difficulty": "hard",
         "question": "Which feature correctly distinguishes the Standing Deposit Facility (floor of the daily rate corridor) from a traditional Reverse Repo operation?",
         "options": [
+          "It must always remain higher than the Bank Rate",
           "It lends emergency money to banks at 0.25% above the main rate",
           "It absorbs extra bank cash WITHOUT requiring government-bond collateral",
           "It applies only to private foreign investors",
-          "It locks cash permanently for 5 years",
-          "It must always remain higher than the Bank Rate"
+          "It locks cash permanently for 5 years"
         ],
-        "correct_index": 1,
+        "correct_index": 2,
         "explanation": "The key exam distinction: Standing Deposit Facility takes extra cash from banks at 5.75% (0.25% below the 6.00% main lending rate) WITHOUT handing over collateral bonds."
       },
       {
@@ -136,13 +136,13 @@
         "difficulty": "moderate",
         "question": "On December 28, 2026, India's banking-system cash shortage (liquidity deficit) touched which level, and how much is that in lakh crore rupees?",
         "options": [
-          "₹0.35 trillion (₹35,300 crore)",
-          "₹1.53 trillion (₹1.53 lakh crore)",
           "₹3.53 trillion (₹3.53 lakh crore)",
           "₹5.35 trillion (₹5.35 lakh crore)",
+          "₹0.35 trillion (₹35,300 crore)",
+          "₹1.53 trillion (₹1.53 lakh crore)",
           "₹3.53 billion (₹353 crore)"
         ],
-        "correct_index": 2,
+        "correct_index": 0,
         "explanation": "1 trillion = 1 lakh crore. On 28 December 2026, the cash deficit touched ₹3.53 trillion (₹3.53 lakh crore), pushing up short-term market borrowing costs."
       },
       {
@@ -153,13 +153,13 @@
         "difficulty": "hard",
         "question": "Consider the two government-bond notices dated December 28, 2026:\nI. Re-issue auction of Central Government dated securities was notified for ₹36,000 crore.\nII. State Governments' security switch/conversion amounted to ₹14,050 crore.\nWhich is/are correct?",
         "options": [
-          "Only I",
           "Only II",
           "Both I and II",
-          "Neither I nor II",
-          "Both amounts were ₹36,000 crore each"
+          "Both amounts were ₹36,000 crore each",
+          "Only I",
+          "Neither I nor II"
         ],
-        "correct_index": 2,
+        "correct_index": 1,
         "explanation": "Watch out for amount-swap traps: ₹36,000 crore was the Central Government dated-securities auction, and ₹14,050 crore was the State Governments' bond switch/conversion."
       },
       {
@@ -170,13 +170,13 @@
         "difficulty": "moderate",
         "question": "Which set accurately names the three regulatory directions issued by the central bank's payment and settlement department on December 24, 2026?",
         "options": [
-          "Customer Protection, Operational Governance, and Miscellaneous Directions, 2026",
-          "Crypto Exchanges, Peer Lending, and Digital Gold Directions, 2026",
-          "Cross-Border Remittance, Forex Cards, and Cash Limit Directions, 2026",
+          "Only Customer Protection (the other two were cancelled)",
           "Cheque Clearing, ATM Pricing, and Credit Card Caps Directions, 2026",
-          "Only Customer Protection (the other two were cancelled)"
+          "Customer Protection, Operational Governance, and Miscellaneous Directions, 2026",
+          "Cross-Border Remittance, Forex Cards, and Cash Limit Directions, 2026",
+          "Crypto Exchanges, Peer Lending, and Digital Gold Directions, 2026"
         ],
-        "correct_index": 0,
+        "correct_index": 2,
         "explanation": "All three — Digital Payments Customer Protection, Payment Systems Operational Governance, and Payment Systems Miscellaneous Directions, 2026 — were issued on 24 December 2026."
       },
       {
@@ -187,13 +187,13 @@
         "difficulty": "moderate",
         "question": "Which two types of credit-system entities received amendment directions from the central bank on December 22, 2026?",
         "options": [
-          "Insurance Brokers and Stock Exchanges",
           "Bad-Loan Recovery Firms (Asset Reconstruction Companies) and Credit-Score Agencies (Credit Information Companies)",
-          "Mutual Funds and Pension Trustees",
+          "Venture Capital Funds and Commodity Depositories",
           "Microfinance Self-Help Groups and Cooperative Banks only",
-          "Venture Capital Funds and Commodity Depositories"
+          "Insurance Brokers and Stock Exchanges",
+          "Mutual Funds and Pension Trustees"
         ],
-        "correct_index": 1,
+        "correct_index": 0,
         "explanation": "On 22 December 2026, the central bank released the Asset Reconstruction Companies (Second Amendment) Directions and Credit Information Companies (Amendment) Directions, 2026."
       },
       {
@@ -204,13 +204,13 @@
         "difficulty": "hard",
         "question": "Which of the following statements about the December 22, 2026 market-board meeting (216th meeting) is INCORRECT?",
         "options": [
-          "Minimum application size for small-company public share issues was reduced to ₹1 lakh",
-          "An independent Monitoring Agency becomes mandatory for all public issues regardless of size",
           "Minimum investor consent rule for private pooled funds (Alternative Investment Funds) was unified at 75% by value",
-          "Same-day (T+0) settlement was made compulsory for every stock in India starting December 22, 2026",
-          "Physical gold and silver held by commodity exchange-traded funds must stay with registered vault managers"
+          "An independent Monitoring Agency becomes mandatory for all public issues regardless of size",
+          "Physical gold and silver held by commodity exchange-traded funds must stay with registered vault managers",
+          "Minimum application size for small-company public share issues was reduced to ₹1 lakh",
+          "Same-day (T+0) settlement was made compulsory for every stock in India starting December 22, 2026"
         ],
-        "correct_index": 3,
+        "correct_index": 4,
         "explanation": "Big exam trap: Same-day (T+0) settlement is an OPTIONAL pilot introduced back in March 2024 — NOT a mandatory rule passed in December 2026! Next-day (T+1) remains the standard cycle."
       },
       {
@@ -221,13 +221,13 @@
         "difficulty": "hard",
         "question": "If the central bank hikes the main bank borrowing rate by 0.50% in December 2026 after a 0.25% hike in October 2026, reaching 6.00%, what was the main rate just BEFORE the October 2026 tightening began?",
         "options": [
-          "5.00%",
-          "5.25%",
-          "5.50%",
           "5.75%",
-          "6.75%"
+          "5.50%",
+          "5.00%",
+          "6.75%",
+          "5.25%"
         ],
-        "correct_index": 1,
+        "correct_index": 4,
         "explanation": "Working backwards tests comprehension instead of rote memory: 6.00% − 0.75% cumulative hike (0.50% Dec + 0.25% Oct) = 5.25% before October 2026."
       },
       {
@@ -239,12 +239,12 @@
         "question": "In the December 2026 equity settlement framework in India, which statement is accurate regarding T+1 versus T+0 cycles?",
         "options": [
           "T+2 is mandatory and T+1 is optional",
-          "T+1 (next working day) is mandatory across equities, while T+0 (same day) remains optional",
+          "Both T+0 and T+1 were abolished in December 2026",
           "T+0 replaced T+1 completely in 2025",
-          "T+3 is used for all retail investors",
-          "Both T+0 and T+1 were abolished in December 2026"
+          "T+1 (next working day) is mandatory across equities, while T+0 (same day) remains optional",
+          "T+3 is used for all retail investors"
         ],
-        "correct_index": 1,
+        "correct_index": 3,
         "explanation": "Frequently tested distinction: Next-day (T+1) settlement has been mandatory since January 2023, while same-day (T+0) settlement operates only as an optional beta pilot (launched March 2024)."
       },
       {
@@ -255,9 +255,9 @@
         "difficulty": "hard",
         "question": "Consider the following pairs of regulatory chairpersons verified in December 2026:\nI. Insurance regulator — Ajay Seth\nII. Pension regulator — S. Ramann\nIII. Insolvency and bankruptcy board — Rahul Madan\nHow many pairs are correctly matched?",
         "options": [
-          "None",
           "Only one pair",
           "Only two pairs",
+          "None",
           "All three pairs",
           "Cannot be determined"
         ],
@@ -274,17 +274,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Find the approximate value:   (47.92 × 15.04) ÷ 11.98 + 18.89 × 4.02 ≈ ?",
+        "question": "Find the approximate value: \\[ \\frac{47.92 \\times 15.04}{11.98} + 18.89 \\times 4.02 \\approx \\text{?} \\]",
         "options": [
-          "126",
-          "132",
           "136",
           "140",
-          "145"
+          "145",
+          "151",
+          "158"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Round cleanly: (48 ÷ 12) × 15 + 19 × 4 = 4 × 15 + 76 = 60 + 76 = 136.",
-        "detailed_explanation": "Step 1: Replace close decimals: 47.92 ≈ 48, 15.04 ≈ 15, 11.98 ≈ 12, 18.89 ≈ 19, 4.02 ≈ 4.\nStep 2: First term: (48 × 15) ÷ 12 = 4 × 15 = 60.\nStep 3: Second term: 19 × 4 = 76.\nStep 4: 60 + 76 = 136."
+        "correct_index": 0,
+        "shortcut_method": "Round cleanly: \\(\\frac{48}{12} \\times 15 + 19 \\times 4 = 60 + 76 = 136\\).",
+        "detailed_explanation": "Step 1: Replace close decimals: \\(47.92 \\approx 48\\), \\(15.04 \\approx 15\\), \\(11.98 \\approx 12\\), \\(18.89 \\approx 19\\), \\(4.02 \\approx 4\\).\nStep 2: \\(\\frac{48 \\times 15}{12} = 4 \\times 15 = 60\\).\nStep 3: \\(19 \\times 4 = 76 \\Rightarrow 60 + 76 = 136\\)."
       },
       {
         "id": "q2_2",
@@ -292,17 +292,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "What is the unit digit of:   (437)⁶⁵ × (896)⁴¹ × (513)⁵⁷ ?",
+        "question": "What is the unit digit of: \\[ (437)^{65} \\times (896)^{41} \\times (513)^{57} \\]",
         "options": [
           "2",
           "4",
           "6",
           "8",
-          "0"
+          "10"
         ],
         "correct_index": 2,
-        "shortcut_method": "Cyclicity 4: 65÷4 rem 1 → 7¹=7.  Any power of 6 ends in 6.  57÷4 rem 1 → 3¹=3.  Multiply unit digits: 7 × 6 × 3 = 126 → 6.",
-        "detailed_explanation": "Step 1: Unit digit of 437⁶⁵ = unit digit of 7⁶⁵. Since 65 = 4×16 + 1, unit digit is 7¹ = 7.\nStep 2: Any positive power of 6 ends in 6.\nStep 3: Unit digit of 513⁵⁷ = unit digit of 3⁵⁷. Since 57 = 4×14 + 1, unit digit is 3¹ = 3.\nStep 4: 7 × 6 = 42 (keep 2) → 2 × 3 = 6."
+        "shortcut_method": "Cyclicity \\(4\\): \\(65 \\div 4\\) rem \\(1 \\rightarrow 7^1 = 7\\); \\(6^n \\rightarrow 6\\); \\(57 \\div 4\\) rem \\(1 \\rightarrow 3^1 = 3\\). Unit digit of \\(7 \\times 6 \\times 3 = 126\\) is \\(6\\).",
+        "detailed_explanation": "Step 1: Unit digit of \\(437^{65}\\) equals unit digit of \\(7^{65}\\). Since \\(65 = 4\\times 16 + 1\\), unit digit is \\(7^1 = 7\\).\nStep 2: Any positive power of \\(6\\) ends in \\(6\\).\nStep 3: Unit digit of \\(513^{57}\\) equals unit digit of \\(3^{57}\\). Since \\(57 = 4\\times 14 + 1\\), unit digit is \\(3^1 = 3\\).\nStep 4: \\(7 \\times 6 = 42\\) (keep \\(2\\)) \\(\\rightarrow 2 \\times 3 = 6\\)."
       },
       {
         "id": "q2_3",
@@ -310,17 +310,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Find approximate value:   (39.89% of 649.8) + √783.9 − (19.95% of 320.2) ≈ ?",
+        "question": "Find the approximate value: \\[ (39.89\\%\\text{ of }649.8) + \\sqrt{783.9} - (19.95\\%\\text{ of }320.2) \\approx \\text{?} \\]",
         "options": [
+          "196",
+          "204",
           "212",
-          "219",
-          "224",
-          "229",
-          "238"
+          "218",
+          "224"
         ],
-        "correct_index": 2,
-        "shortcut_method": "40% of 650 = 260.  √784 = 28.  20% of 320 = 64.  260 + 28 − 64 = 224.",
-        "detailed_explanation": "Step 1: 39.89% ≈ 40%, 649.8 ≈ 650 → 0.40 × 650 = 260.\nStep 2: √783.9 ≈ √784 = 28 (since 28² = 784).\nStep 3: 19.95% ≈ 20%, 320.2 ≈ 320 → 0.20 × 320 = 64.\nStep 4: 260 + 28 − 64 = 224."
+        "correct_index": 4,
+        "shortcut_method": "\\(40\\%\\) of \\(650 = 260\\); \\(\\sqrt{784} = 28\\); \\(20\\%\\) of \\(320 = 64\\). Then \\(260 + 28 - 64 = 224\\).",
+        "detailed_explanation": "Step 1: \\(39.89\\% \\approx 40\\%\\), \\(649.8 \\approx 650 \\Rightarrow 0.40 \\times 650 = 260\\).\nStep 2: \\(\\sqrt{783.9} \\approx \\sqrt{784} = 28\\).\nStep 3: \\(19.95\\% \\approx 20\\%\\), \\(320.2 \\approx 320 \\Rightarrow 0.20 \\times 320 = 64\\).\nStep 4: \\(260 + 28 - 64 = 224\\)."
       },
       {
         "id": "q2_4",
@@ -328,17 +328,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Find approximate value:   √2601.4 + ∛2197.2 + (14.98)² ≈ ?",
+        "question": "Find the approximate value: \\[ \\sqrt{2601.4} + \\sqrt[3]{2197.2} + (14.98)^2 \\approx \\text{?} \\]",
         "options": [
-          "272",
           "282",
           "289",
-          "296",
-          "305"
+          "297",
+          "306",
+          "316"
         ],
-        "correct_index": 2,
-        "shortcut_method": "50²=2500 & ends in 1 → √2601 = 51.  13³=2197 → 13.  15² = 225.  51 + 13 + 225 = 289.",
-        "detailed_explanation": "Step 1: √2601.4 ≈ √2601 = 51.\nStep 2: ∛2197.2 ≈ ∛2197 = 13.\nStep 3: (14.98)² ≈ 15² = 225.\nStep 4: 51 + 13 + 225 = 289."
+        "correct_index": 1,
+        "shortcut_method": "\\(50^2 = 2500\\) and ends in \\(1 \\Rightarrow \\sqrt{2601} = 51\\). Also \\(\\sqrt[3]{2197} = 13\\) and \\(15^2 = 225\\). Total \\(= 51 + 13 + 225 = 289\\).",
+        "detailed_explanation": "Step 1: \\(\\sqrt{2601.4} \\approx \\sqrt{2601} = 51\\).\nStep 2: \\(\\sqrt[3]{2197.2} \\approx \\sqrt[3]{2197} = 13\\).\nStep 3: \\((14.98)^2 \\approx 15^2 = 225\\).\nStep 4: \\(51 + 13 + 225 = 289\\)."
       },
       {
         "id": "q2_5",
@@ -346,17 +346,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Find approximate ?:   √? ≈ (34.98% of 480.2) − (11.96)²",
+        "question": "Find approximate \\(?\\): \\[ \\sqrt{\\text{?}} \\approx (34.98\\%\\text{ of }480.2) - (11.96)^2 \\]",
         "options": [
+          "435",
           "484",
           "529",
           "576",
-          "625",
-          "676"
+          "627"
         ],
-        "correct_index": 2,
-        "shortcut_method": "35% of 480 = (7/20)×480 = 168.  12² = 144.  √? ≈ 168 − 144 = 24 → ? ≈ 24² = 576.",
-        "detailed_explanation": "Step 1: 34.98% of 480.2 ≈ 35% of 480 = 168.\nStep 2: (11.96)² ≈ 12² = 144.\nStep 3: √? ≈ 168 − 144 = 24.\nStep 4: Square both sides: ? ≈ 24² = 576."
+        "correct_index": 3,
+        "shortcut_method": "\\(35\\%\\) of \\(480 = \\frac{7}{20}\\times 480 = 168\\); \\(12^2 = 144\\). Thus \\(\\sqrt{?} \\approx 168 - 144 = 24 \\Rightarrow ? \\approx 24^2 = 576\\).",
+        "detailed_explanation": "Step 1: \\(34.98\\%\\text{ of }480.2 \\approx 35\\%\\text{ of }480 = 168\\).\nStep 2: \\((11.96)^2 \\approx 12^2 = 144\\).\nStep 3: \\(\\sqrt{?} \\approx 168 - 144 = 24\\).\nStep 4: Square both sides: \\(? \\approx 24^2 = 576\\)."
       },
       {
         "id": "q2_6",
@@ -364,17 +364,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Find approximate value:   (3.99/7.02) × 839.8 + (24.02 × 14.96) ÷ 8.99 ≈ ?",
+        "question": "Find the approximate value: \\[ \\frac{3.99}{7.02} \\times 839.8 + \\frac{24.02 \\times 14.96}{8.99} \\approx \\text{?} \\]",
         "options": [
           "492",
           "508",
           "520",
           "534",
-          "550"
+          "552"
         ],
         "correct_index": 2,
-        "shortcut_method": "(4/7)×840 = 4×120 = 480.  (24×15)/9 = 360/9 = 40.  480 + 40 = 520.",
-        "detailed_explanation": "Step 1: Approximate to clean ratios: (4/7) × 840 = 4 × 120 = 480.\nStep 2: (24 × 15) ÷ 9 = 360 ÷ 9 = 40.\nStep 3: 480 + 40 = 520."
+        "shortcut_method": "\\(\\frac{4}{7} \\times 840 = 480\\); \\(\\frac{24 \\times 15}{9} = 40\\). Sum \\(= 480 + 40 = 520\\).",
+        "detailed_explanation": "Step 1: Round cleanly: \\(\\frac{4}{7} \\times 840 = 4 \\times 120 = 480\\).\nStep 2: \\(\\frac{24 \\times 15}{9} = \\frac{360}{9} = 40\\).\nStep 3: \\(480 + 40 = 520\\)."
       },
       {
         "id": "q2_7",
@@ -382,7 +382,7 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "What is the unit digit of:   7⁹⁵ − 3⁵⁸ ?",
+        "question": "What is the unit digit of: \\[ 7^{95} - 3^{58} \\]",
         "options": [
           "2",
           "4",
@@ -391,8 +391,8 @@
           "8"
         ],
         "correct_index": 1,
-        "shortcut_method": "7⁹⁵ → 95÷4 rem 3 → 7³ ends in 3.  3⁵⁸ → 58÷4 rem 2 → 3²=9.  Trap: borrow 10! 13 − 9 = 4 (NOT −6).",
-        "detailed_explanation": "Step 1: For 7⁹⁵, cycle length is 4. 95 = 4×23 + 3 → unit digit of 7³ = 3.\nStep 2: For 3⁵⁸, cycle length is 4. 58 = 4×14 + 2 → unit digit of 3² = 9.\nStep 3: Since 7⁹⁵ > 3⁵⁸, subtract with borrow: 13 − 9 = 4."
+        "shortcut_method": "\\(7^{95}\\): \\(95\\div 4\\) rem \\(3 \\rightarrow 7^3\\) ends in \\(3\\). \\(3^{58}\\): \\(58\\div 4\\) rem \\(2 \\rightarrow 3^2 = 9\\). Trap: borrow \\(10\\)! \\(13 - 9 = 4\\) (NOT \\(-6\\)).",
+        "detailed_explanation": "Step 1: For \\(7^{95}\\), cycle length is \\(4\\). \\(95 = 4\\times 23 + 3 \\Rightarrow\\) unit digit of \\(7^3\\) is \\(3\\).\nStep 2: For \\(3^{58}\\), \\(58 = 4\\times 14 + 2 \\Rightarrow\\) unit digit of \\(3^2\\) is \\(9\\).\nStep 3: Since \\(7^{95} > 3^{58}\\), borrow \\(10\\): \\(13 - 9 = 4\\)."
       },
       {
         "id": "q2_8",
@@ -400,17 +400,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Find approximate value:   1799.6 ÷ 15.02 ÷ 3.98 × 7.01 ≈ ?",
+        "question": "Find the approximate value: \\[ 1799.6 \\div 15.02 \\div 3.98 \\times 7.01 \\approx \\text{?} \\]",
         "options": [
+          "165",
+          "180",
           "192",
           "202",
-          "210",
-          "220",
-          "232"
+          "210"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Left-to-right: 1800 ÷ 15 = 120 → 120 ÷ 4 = 30 → 30 × 7 = 210.",
-        "detailed_explanation": "Step 1: Round numbers: 1800 ÷ 15 ÷ 4 × 7.\nStep 2: Perform divisions and multiplication strictly left to right: 1800 ÷ 15 = 120.\nStep 3: 120 ÷ 4 = 30.\nStep 4: 30 × 7 = 210."
+        "correct_index": 4,
+        "shortcut_method": "Left-to-right: \\(1800 \\div 15 = 120 \\rightarrow 120 \\div 4 = 30 \\rightarrow 30 \\times 7 = 210\\).",
+        "detailed_explanation": "Step 1: Round numbers: \\(1800 \\div 15 \\div 4 \\times 7\\).\nStep 2: Work strictly left to right: \\(1800 \\div 15 = 120\\).\nStep 3: \\(120 \\div 4 = 30 \\Rightarrow 30 \\times 7 = 210\\)."
       },
       {
         "id": "q2_9",
@@ -418,17 +418,17 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Find approximate value:   (74.9% of 799.8) + (24.8% of 399.6) − (12.02)² ≈ ?",
+        "question": "Find the approximate value: \\[ (74.9\\%\\text{ of }799.8) + (24.8\\%\\text{ of }399.6) - (12.02)^2 \\approx \\text{?} \\]",
         "options": [
-          "532",
-          "546",
           "556",
-          "568",
-          "582"
+          "566",
+          "578",
+          "592",
+          "608"
         ],
-        "correct_index": 2,
-        "shortcut_method": "3/4 of 800 = 600.  1/4 of 400 = 100.  12² = 144.  700 − 144 = 556.",
-        "detailed_explanation": "Step 1: 74.9% ≈ 3/4, so (3/4) × 800 = 600.\nStep 2: 24.8% ≈ 1/4, so (1/4) × 400 = 100.\nStep 3: (12.02)² ≈ 144.\nStep 4: 600 + 100 − 144 = 556."
+        "correct_index": 0,
+        "shortcut_method": "\\(\\frac{3}{4}\\) of \\(800 = 600\\); \\(\\frac{1}{4}\\) of \\(400 = 100\\); \\(12^2 = 144\\). Thus \\(700 - 144 = 556\\).",
+        "detailed_explanation": "Step 1: \\(74.9\\% \\approx \\frac{3}{4} \\Rightarrow \\frac{3}{4} \\times 800 = 600\\).\nStep 2: \\(24.8\\% \\approx \\frac{1}{4} \\Rightarrow \\frac{1}{4} \\times 400 = 100\\).\nStep 3: \\((12.02)^2 \\approx 144 \\Rightarrow 600 + 100 - 144 = 556\\)."
       },
       {
         "id": "q2_10",
@@ -436,17 +436,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:   [165 − {(2/3) of 72 + 18}] × 2 + 14 = ?",
+        "question": "Simplify: \\[ \\left[165 - \\left\\{\\frac{2}{3}\\text{ of }72 + 18\\right\\}\\right] \\times 2 + 14 = \\text{?} \\]",
         "options": [
-          "194",
+          "188",
+          "198",
           "206",
           "212",
-          "220",
-          "234"
+          "224"
         ],
-        "correct_index": 2,
-        "shortcut_method": "(2/3)×72 = 48 → 48+18 = 66 → 165−66 = 99 → 99×2 + 14 = 198 + 14 = 212.",
-        "detailed_explanation": "Step 1: Evaluate 'of' inside curly brackets: (2/3) × 72 = 48.\nStep 2: 48 + 18 = 66.\nStep 3: 165 − 66 = 99.\nStep 4: 99 × 2 + 14 = 198 + 14 = 212."
+        "correct_index": 3,
+        "shortcut_method": "\\(\\frac{2}{3}\\times 72 = 48 \\rightarrow 48 + 18 = 66 \\rightarrow 165 - 66 = 99 \\rightarrow 99 \\times 2 + 14 = 212\\).",
+        "detailed_explanation": "Step 1: Evaluate inside curly brackets: \\(\\frac{2}{3} \\times 72 = 48\\).\nStep 2: \\(48 + 18 = 66 \\Rightarrow 165 - 66 = 99\\).\nStep 3: \\(99 \\times 2 + 14 = 198 + 14 = 212\\)."
       },
       {
         "id": "q2_11",
@@ -454,17 +454,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Evaluate:   (85² − 65²) ÷ 20 + 62.5% of 192 = ?",
+        "question": "Evaluate: \\[ \\frac{85^2 - 65^2}{20} + (62.5\\%\\text{ of }192) = \\text{?} \\]",
         "options": [
-          "250",
-          "260",
           "270",
           "280",
-          "295"
+          "290",
+          "305",
+          "320"
         ],
-        "correct_index": 2,
-        "shortcut_method": "(85+65)(85−65)/20 = 150×20/20 = 150!  5/8 × 192 = 120.  150 + 120 = 270.",
-        "detailed_explanation": "Step 1: Use (a² − b²) = (a + b)(a − b): (85 + 65)(85 − 65) = 150 × 20.\nStep 2: Dividing by 20 cancels neatly to 150.\nStep 3: 62.5% = 5/8 → (5/8) × 192 = 120.\nStep 4: 150 + 120 = 270."
+        "correct_index": 0,
+        "shortcut_method": "\\(\\frac{(85+65)(85-65)}{20} = \\frac{150 \\times 20}{20} = 150\\). Also \\(\\frac{5}{8}\\times 192 = 120\\). Total \\(= 270\\).",
+        "detailed_explanation": "Step 1: Apply \\(a^2 - b^2 = (a+b)(a-b)\\): \\(\\frac{150 \\times 20}{20} = 150\\).\nStep 2: \\(62.5\\% = \\frac{5}{8} \\Rightarrow \\frac{5}{8} \\times 192 = 120\\).\nStep 3: \\(150 + 120 = 270\\)."
       },
       {
         "id": "q2_12",
@@ -472,17 +472,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find x:   2^(3x − 1) × 4ˣ = 8⁶ × 2",
+        "question": "Find \\(x\\): \\[ 2^{3x - 1} \\times 4^{x} = 8^6 \\times 2 \\]",
         "options": [
+          "1.5",
           "2.5",
+          "3",
           "3.5",
-          "4",
-          "5",
-          "6"
+          "4"
         ],
-        "correct_index": 2,
-        "shortcut_method": "All base 2: (3x − 1) + 2x = 18 + 1 → 5x − 1 = 19 → 5x = 20 → x = 4.",
-        "detailed_explanation": "Step 1: Rewrite with base 2: 4ˣ = 2^(2x), 8⁶ = (2³)⁶ = 2¹⁸.\nStep 2: Left side: 2^(3x − 1 + 2x) = 2^(5x − 1).\nStep 3: Right side: 2¹⁸ × 2¹ = 2¹⁹.\nStep 4: Equate exponents: 5x − 1 = 19 → 5x = 20 → x = 4."
+        "correct_index": 4,
+        "shortcut_method": "All base \\(2\\): \\((3x - 1) + 2x = 18 + 1 \\Rightarrow 5x - 1 = 19 \\Rightarrow x = 4\\).",
+        "detailed_explanation": "Step 1: Rewrite with base \\(2\\): \\(4^x = 2^{2x}\\) and \\(8^6 = (2^3)^6 = 2^{18}\\).\nStep 2: Left side: \\(2^{3x - 1 + 2x} = 2^{5x - 1}\\). Right side: \\(2^{18} \\times 2^1 = 2^{19}\\).\nStep 3: Equate exponents: \\(5x - 1 = 19 \\Rightarrow 5x = 20 \\Rightarrow x = 4\\)."
       },
       {
         "id": "q2_13",
@@ -490,7 +490,7 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:   288 ÷ [6 + 3 × (9 − 5)] × 7 − 29 = ?",
+        "question": "Simplify: \\[ 288 \\div \\left[6 + 3 \\times (9 - 5)\\right] \\times 7 - 29 = \\text{?} \\]",
         "options": [
           "72",
           "79",
@@ -499,8 +499,8 @@
           "96"
         ],
         "correct_index": 2,
-        "shortcut_method": "Bracket: (9−5)=4 → 3×4=12 → 6+12=18.  288 ÷ 18 = 16.  16 × 7 − 29 = 112 − 29 = 83.",
-        "detailed_explanation": "Step 1: Inner bracket: (9 − 5) = 4.\nStep 2: Multiply inside square bracket: 3 × 4 = 12 → 6 + 12 = 18.\nStep 3: Left-to-right divide & multiply: 288 ÷ 18 = 16 → 16 × 7 = 112.\nStep 4: 112 − 29 = 83."
+        "shortcut_method": "Bracket: \\(9 - 5 = 4 \\rightarrow 3\\times 4 = 12 \\rightarrow 6 + 12 = 18\\). Then \\(288 \\div 18 = 16 \\rightarrow 16 \\times 7 - 29 = 83\\).",
+        "detailed_explanation": "Step 1: Inner bracket: \\(9 - 5 = 4\\).\nStep 2: Square bracket: \\(6 + 3 \\times 4 = 6 + 12 = 18\\).\nStep 3: Left-to-right: \\(288 \\div 18 = 16 \\Rightarrow 16 \\times 7 = 112\\).\nStep 4: \\(112 - 29 = 83\\)."
       },
       {
         "id": "q2_14",
@@ -508,17 +508,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find ?:   [3¾ + 1⅚ − 1¹⁄₁₂] × 8 + √1156 = ?",
+        "question": "Find \\(?\\): \\[ \\left(3\\frac{3}{4} + 1\\frac{5}{6} - 1\\frac{1}{12}\\right) \\times 8 + \\sqrt{1156} = \\text{?} \\]",
         "options": [
-          "58",
+          "52",
+          "59",
           "65",
           "70",
-          "76",
-          "84"
+          "78"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Whole: 3+1−1 = 3.  Fractions (base 12): (9+10−1)/12 = 18/12 = 1.5.  Total 4.5 × 8 = 36.  36 + 34 = 70.",
-        "detailed_explanation": "Step 1: Convert to twelfths: 45/12 + 22/12 − 13/12 = 54/12 = 9/2 = 4.5.\nStep 2: 4.5 × 8 = 36.\nStep 3: √1156 = 34 (34² = 1156).\nStep 4: 36 + 34 = 70."
+        "correct_index": 3,
+        "shortcut_method": "Whole parts: \\(3 + 1 - 1 = 3\\). Fractions over \\(12\\): \\(\\frac{9+10-1}{12} = 1.5\\). Total \\(4.5 \\times 8 = 36\\), plus \\(\\sqrt{1156}=34\\) gives \\(70\\).",
+        "detailed_explanation": "Step 1: Convert to twelfths: \\(\\frac{45 + 22 - 13}{12} = \\frac{54}{12} = \\frac{9}{2} = 4.5\\).\nStep 2: \\(4.5 \\times 8 = 36\\).\nStep 3: \\(\\sqrt{1156} = 34 \\Rightarrow 36 + 34 = 70\\)."
       },
       {
         "id": "q2_15",
@@ -526,17 +526,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Evaluate:   (0.64 ÷ 0.016) + (11.11% of 279) − (25% of 148) = ?",
+        "question": "Evaluate: \\[ \\frac{0.64}{0.016} + (11.11\\%\\text{ of }279) - (25\\%\\text{ of }148) = \\text{?} \\]",
         "options": [
-          "26",
           "31",
           "34",
           "38",
-          "45"
+          "43",
+          "49"
         ],
-        "correct_index": 2,
-        "shortcut_method": "640 ÷ 16 = 40.  11.11% = 1/9 → 279/9 = 31.  1/4 of 148 = 37.  40 + 31 − 37 = 34.",
-        "detailed_explanation": "Step 1: Shift decimals ×1000: 0.64 ÷ 0.016 = 640 ÷ 16 = 40.\nStep 2: 11.11% ≈ 1/9 → 279 ÷ 9 = 31.\nStep 3: 25% of 148 = 148 ÷ 4 = 37.\nStep 4: 40 + 31 − 37 = 34."
+        "correct_index": 1,
+        "shortcut_method": "\\(\\frac{640}{16} = 40\\); \\(\\frac{1}{9}\\times 279 = 31\\); \\(\\frac{1}{4}\\times 148 = 37\\). Result: \\(40 + 31 - 37 = 34\\).",
+        "detailed_explanation": "Step 1: Shift decimals \\(\\times 1000\\): \\(\\frac{0.64}{0.016} = \\frac{640}{16} = 40\\).\nStep 2: \\(11.11\\% \\approx \\frac{1}{9} \\Rightarrow \\frac{279}{9} = 31\\).\nStep 3: \\(25\\%\\text{ of }148 = \\frac{148}{4} = 37 \\Rightarrow 40 + 31 - 37 = 34\\)."
       }
     ]
   },
@@ -566,7 +566,7 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Directions: Symbols +, -, *, /, and = are defined as:\n'A + B' means 'A is not smaller than B'\n'A - B' means 'A is not greater than B'\n'A * B' means 'A is neither smaller than nor equal to B'\n'A / B' means 'A is neither greater than nor equal to B'\n'A = B' means 'A is neither greater than nor smaller than B'\n\nStatements: A * B, B + C, C = D, D / E\nConclusions:\nI. A * D\nII. B + E",
+        "question": "Directions: Symbols +, -, *, /, and = are defined as:\n'A + B' means 'A is not smaller than B'\n'A - B' means 'A is not greater than B'\n'A * B' means 'A is neither smaller than nor equal to B'\n'A / B' means 'A is neither greater than nor equal to B'\n'A = B' means 'A is neither greater than nor smaller than B'\n\nStatements: A * B, B + C, C = D, D / E\nConclusions:\nI. B + E\nII. A * D",
         "options": [
           "Only Conclusion I follows",
           "Only Conclusion II follows",
@@ -574,9 +574,9 @@
           "Neither Conclusion I nor II follows",
           "Both Conclusions I and II follow"
         ],
-        "correct_index": 0,
-        "shortcut_method": "Decode: A > B, B >= C, C = D, D < E. Chain A to D: A > B >= C = D => A > D (A * D). Chain B to E: B >= C = D < E => opposing signs, invalid. Only I follows.",
-        "detailed_explanation": "Step 1: Decode the operator definitions:\n- '+' means 'not smaller than' => '>='\n- '-' means 'not greater than' => '<='\n- '*' means 'neither smaller than nor equal to' => '>'\n- '/' means 'neither greater than nor equal to' => '<'\n- '=' means 'neither greater than nor smaller than' => '='\n\nStep 2: Convert the statements into standard inequality notation:\n- A * B => A > B\n- B + C => B >= C\n- C = D => C = D\n- D / E => D < E\nCombined chain: A > B >= C = D < E\n\nStep 3: Evaluate Conclusion I (A * D => A > D):\nPath from A to D: A > B >= C = D.\nSince '>' is the highest priority strict inequality sign along the continuous flow, A > D is definitely true. Hence, Conclusion I follows.\n\nStep 4: Evaluate Conclusion II (B + E => B >= E):\nPath from B to E: B >= C = D < E.\nHere, '>=' and '<' are opposing directions, meaning no conclusion can be drawn between B and E. Hence, Conclusion II does not follow.\n\nTherefore, only Conclusion I follows."
+        "correct_index": 1,
+        "shortcut_method": "Decode: A > B, B >= C, C = D, D < E. Chain A to D: A > B >= C = D => A > D (A * D). Chain B to E: B >= C = D < E => opposing signs, invalid. Only II follows.",
+        "detailed_explanation": "Step 1: Decode the operator definitions:\n- '+' means 'not smaller than' => '>='\n- '-' means 'not greater than' => '<='\n- '*' means 'neither smaller than nor equal to' => '>'\n- '/' means 'neither greater than nor equal to' => '<'\n- '=' means 'neither greater than nor smaller than' => '='\n\nStep 2: Convert the statements into standard inequality notation:\n- A * B => A > B\n- B + C => B >= C\n- C = D => C = D\n- D / E => D < E\nCombined chain: A > B >= C = D < E\n\nStep 3: Evaluate Conclusion II (A * D => A > D):\nPath from A to D: A > B >= C = D.\nSince '>' is the highest priority strict inequality sign along the continuous flow, A > D is definitely true. Hence, Conclusion II follows.\n\nStep 4: Evaluate Conclusion III (B + E => B >= E):\nPath from B to E: B >= C = D < E.\nHere, '>=' and '<' are opposing directions, meaning no conclusion can be drawn between B and E. Hence, Conclusion III does not follow.\n\nTherefore, only Conclusion II follows."
       },
       {
         "id": "r2_3",
@@ -658,13 +658,13 @@
         "difficulty": "moderate",
         "question": "Directions: Given the symbol definitions:\n'@' represents '>', '#' represents '>=', '$' represents '=', '%' represents '<=', '*' represents '<'.\n\nWhich of the following symbols should replace the question mark (?) in the statement 'P @ Q ? R # S $ T' to make the conclusion 'P @ T' definitely true?",
         "options": [
-          "Either @, #, or $",
+          "Only #",
           "Only %",
-          "Only *",
           "Either % or *",
-          "Only #"
+          "Either @, #, or $",
+          "Only *"
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "shortcut_method": "Path: P > Q (?) R >= S = T => P > Q (?) R >= T. To guarantee P > T, the symbol between Q and R must not reverse direction and can be '>', '>=', or '='. Thus @, #, or $ all work.",
         "detailed_explanation": "Step 1: Decode the given partial statement and target conclusion:\n- Target: P @ T => P > T\n- Partial Statement: P > Q ? R >= S = T\n\nStep 2: Simplify the right side of the statement:\nSince S = T, R >= S = T simplifies to R >= T.\nSo the full chain becomes: P > Q ? R >= T.\n\nStep 3: Test each symbol for '?':\n- If ? is '@' (>): P > Q > R >= T => P > T (Holds!)\n- If ? is '#' (>=): P > Q >= R >= T => P > T (Holds!)\n- If ? is '$' (=): P > Q = R >= T => P > T (Holds!)\n- If ? is '%' (<=) or '*' (<): The direction flips between Q and R, breaking the continuity.\n\nTherefore, replacing '?' with either @, #, or $ makes P @ T definitely true."
       },
@@ -674,7 +674,7 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Directions: Symbols are defined as follows:\n'A ! B' means 'A is not equal to B'\n'A @ B' means 'A is greater than B'\n'A $ B' means 'A is equal to B'\n\nStatements: X @ Y ! Z $ W\nConclusions:\nI. Z ! Y\nII. X @ W",
+        "question": "Directions: Symbols are defined as follows:\n'A ! B' means 'A is not equal to B'\n'A @ B' means 'A is greater than B'\n'A $ B' means 'A is equal to B'\n\nStatements: X @ Y ! Z $ W\nConclusions:\nI. X @ W\nII. Z ! Y",
         "options": [
           "Only Conclusion I follows",
           "Only Conclusion II follows",
@@ -682,9 +682,9 @@
           "Neither Conclusion I nor II follows",
           "Both Conclusions I and II follow"
         ],
-        "correct_index": 0,
-        "shortcut_method": "X > Y != Z = W. Y != Z implies Z != Y (Z ! Y) is trivially True. For X vs W: X > Y and Y != W gives no direct constraint on X vs W. Only I follows.",
-        "detailed_explanation": "Step 1: Decode the statements:\n- X @ Y => X > Y\n- Y ! Z => Y != Z\n- Z $ W => Z = W\nOverall chain: X > Y != Z = W\n\nStep 2: Evaluate Conclusion I (Z ! Y => Z != Y):\nThe statement explicitly gives Y != Z. Inequality (not equal to) is a symmetric relation; if Y is not equal to Z, then Z is definitely not equal to Y (Z != Y). Therefore, Conclusion I is definitely TRUE.\n\nStep 3: Evaluate Conclusion II (X @ W => X > W):\nWe have X > Y and Y != Z = W (so Y != W).\nKnowing that X is greater than Y, and Y is not equal to W does not allow us to determine whether X > W, X < W, or X = W.\nExample counter-cases:\n- If Y = 5, X = 10, W = 10: X = W (violates X > W)\n- If Y = 5, X = 10, W = 12: X < W (violates X > W)\n- If Y = 5, X = 10, W = 3: X > W\nSince it is not universally true, Conclusion II does not follow.\n\nHence, only Conclusion I follows."
+        "correct_index": 1,
+        "shortcut_method": "X > Y != Z = W. Y != Z implies Z != Y (Z ! Y) is trivially True. For X vs W: X > Y and Y != W gives no direct constraint on X vs W. Only II follows.",
+        "detailed_explanation": "Step 1: Decode the statements:\n- X @ Y => X > Y\n- Y ! Z => Y != Z\n- Z $ W => Z = W\nOverall chain: X > Y != Z = W\n\nStep 2: Evaluate Conclusion II (Z ! Y => Z != Y):\nThe statement explicitly gives Y != Z. Inequality (not equal to) is a symmetric relation; if Y is not equal to Z, then Z is definitely not equal to Y (Z != Y). Therefore, Conclusion II is definitely TRUE.\n\nStep 3: Evaluate Conclusion III (X @ W => X > W):\nWe have X > Y and Y != Z = W (so Y != W).\nKnowing that X is greater than Y, and Y is not equal to W does not allow us to determine whether X > W, X < W, or X = W.\nExample counter-cases:\n- If Y = 5, X = 10, W = 10: X = W (violates X > W)\n- If Y = 5, X = 10, W = 12: X < W (violates X > W)\n- If Y = 5, X = 10, W = 3: X > W\nSince it is not universally true, Conclusion III does not follow.\n\nHence, only Conclusion II follows."
       },
       {
         "id": "r2_9",
@@ -692,7 +692,7 @@
         "origin": "new",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Directions: Symbols @, #, $, %, and * are defined as:\n'A @ B' means 'A > B'\n'A # B' means 'A >= B'\n'A $ B' means 'A = B'\n'A % B' means 'A <= B'\n'A * B' means 'A < B'\n\nStatements: U % V, V * W, W $ X, X # Y\nConclusions:\nI. U * X\nII. V * Y",
+        "question": "Directions: Symbols @, #, $, %, and * are defined as:\n'A @ B' means 'A > B'\n'A # B' means 'A >= B'\n'A $ B' means 'A = B'\n'A % B' means 'A <= B'\n'A * B' means 'A < B'\n\nStatements: U % V, V * W, W $ X, X # Y\nConclusions:\nI. V * Y\nII. U * X",
         "options": [
           "Only Conclusion I follows",
           "Only Conclusion II follows",
@@ -700,9 +700,9 @@
           "Neither Conclusion I nor II follows",
           "Both Conclusions I and II follow"
         ],
-        "correct_index": 0,
-        "shortcut_method": "Decode: U <= V < W = X >= Y. U to X: U <= V < W = X => U < X (U * X) is True. V to Y: V < W = X >= Y => opposing signs (< and >=), invalid. Only I follows.",
-        "detailed_explanation": "Step 1: Decode each statement fragment:\n- U % V => U <= V\n- V * W => V < W\n- W $ X => W = X\n- X # Y => X >= Y\n\nStep 2: Merge into a single chain:\nU <= V < W = X >= Y\n\nStep 3: Test Conclusion I (U * X => U < X):\nPath from U to X: U <= V < W = X.\nThe '<' operator is present between V and W. Therefore, U < X is definitely true. Conclusion I follows.\n\nStep 4: Test Conclusion II (V * Y => V < Y):\nPath from V to Y: V < W = X >= Y.\nWe have '<' followed by '>='. These are opposing signs, so no definite relationship can be established between V and Y. Conclusion II does not follow.\n\nHence, only Conclusion I follows."
+        "correct_index": 1,
+        "shortcut_method": "Decode: U <= V < W = X >= Y. U to X: U <= V < W = X => U < X (U * X) is True. V to Y: V < W = X >= Y => opposing signs (< and >=), invalid. Only II follows.",
+        "detailed_explanation": "Step 1: Decode each statement fragment:\n- U % V => U <= V\n- V * W => V < W\n- W $ X => W = X\n- X # Y => X >= Y\n\nStep 2: Merge into a single chain:\nU <= V < W = X >= Y\n\nStep 3: Test Conclusion II (U * X => U < X):\nPath from U to X: U <= V < W = X.\nThe '<' operator is present between V and W. Therefore, U < X is definitely true. Conclusion II follows.\n\nStep 4: Test Conclusion III (V * Y => V < Y):\nPath from V to Y: V < W = X >= Y.\nWe have '<' followed by '>='. These are opposing signs, so no definite relationship can be established between V and Y. Conclusion III does not follow.\n\nHence, only Conclusion II follows."
       },
       {
         "id": "r2_10",
@@ -766,13 +766,13 @@
         "difficulty": "moderate",
         "question": "Which symbol should replace the question mark (?) in the expression 'K ? L >= M = N > O' to make 'K > N' definitely true?",
         "options": [
-          ">",
-          "<",
-          "<=",
           "=",
-          "Either > or >="
+          "<",
+          "Either > or >=",
+          ">",
+          "<="
         ],
-        "correct_index": 0,
+        "correct_index": 3,
         "shortcut_method": "Path to N: K ? L >= M = N => K ? L >= N. To make K > N strictly true, the question mark MUST be '>' because '>=' would only yield K >= N.",
         "detailed_explanation": "Step 1: Trace the path from K to N in the given expression:\nK ? L >= M = N\nSimplify M = N: K ? L >= N.\n\nStep 2: We need K > N to be DEFINITELY TRUE.\n- If ? is replaced by '>': K > L >= N => K > N (Definitely True).\n- If ? is replaced by '>=': K >= L >= N => K >= N (This allows K = N, so K > N is not definitely true).\n- If ? is replaced by '=': K = L >= N => K >= N (Not strictly K > N).\n- If ? is replaced by '<' or '<=': Reverses direction.\n\nHence, ONLY the '>' symbol guarantees K > N."
       },
@@ -782,17 +782,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statements: X > Y >= Z; W < V <= Z; U = V\nConclusions:\nI. X > V\nII. Y >= U",
+        "question": "Statements: X ≥ Y > Z = W;  V < Z;  U ≥ W\nConclusions:\nI. X > V\nII. Y ≥ U",
         "options": [
-          "Only Conclusion I follows",
-          "Only Conclusion II follows",
-          "Either Conclusion I or II follows",
-          "Neither Conclusion I nor II follows",
-          "Both Conclusions I and II follow"
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
         ],
-        "correct_index": 4,
-        "shortcut_method": "Combine: X > Y >= Z >= V > W and U = V. X to V: X > Y >= Z >= V => X > V (True). Y to U: Y >= Z >= V = U => Y >= U (True). Both follow.",
-        "detailed_explanation": "Step 1: Reorient and merge the statements:\n- Statement 1: X > Y >= Z\n- Statement 2: W < V <= Z => Z >= V > W\n- Statement 3: U = V\n\nCombined chain: X > Y >= Z >= V (= U) > W\n\nStep 2: Test Conclusion I (X > V):\nFrom X to V: X > Y >= Z >= V.\nSince '>' is present between X and Y, X > V is definitely true. Conclusion I follows.\n\nStep 3: Test Conclusion II (Y >= U):\nFrom Y to U: Y >= Z >= V = U.\nCombining '>=' and '=' gives Y >= U. Conclusion II follows.\n\nTherefore, Both Conclusions I and II follow."
+        "correct_index": 0,
+        "shortcut_method": "X ≥ Y > Z > V → X > V (I ✓).  Y > Z = W ≤ U reverses direction at W → II is FALSE. Only I follows!",
+        "detailed_explanation": "Conclusion I: X ≥ Y > Z > V establishes strict X > V (true). Conclusion II: Y > Z = W and W ≤ U have opposite signs, so Y vs U is indeterminate (false). Only I follows."
       },
       {
         "id": "r2_15",
@@ -800,17 +800,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statements: A != B = C > D\nConclusions:\nI. A != C\nII. B > D",
+        "question": "Statements: A ≥ B = C ≥ D;  E < D;  F = A\nConclusions:\nI. F > D\nII. A = D",
         "options": [
-          "Only Conclusion I follows",
-          "Only Conclusion II follows",
-          "Either Conclusion I or II follows",
-          "Neither Conclusion I nor II follows",
-          "Both Conclusions I and II follow"
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither follows",
+          "Both follow"
         ],
-        "correct_index": 4,
-        "shortcut_method": "A != B = C > D. I: B = C, so A != B implies A != C (True). II: B = C > D implies B > D (True). Both follow.",
-        "detailed_explanation": "Step 1: Analyze the statement: A != B = C > D.\nThis means:\n1) A is not equal to B.\n2) B is equal to C.\n3) C is strictly greater than D.\n\nStep 2: Test Conclusion I (A != C):\nSince B = C, replacing B with C in 'A != B' gives 'A != C'. This is definitely true. Conclusion I follows.\n\nStep 3: Test Conclusion II (B > D):\nSince B = C and C > D, substituting C gives B > D. This is definitely true. Conclusion II follows.\n\nTherefore, Both Conclusions I and II follow."
+        "correct_index": 2,
+        "shortcut_method": "Since F = A, chain gives A ≥ D — splits cleanly into A > D (I) OR A = D (II) → Either I or II!",
+        "detailed_explanation": "Substituting F = A makes Conclusion I identical to A > D. From A ≥ B = C ≥ D we get A ≥ D, so either A > D or A = D must hold. Either I or II follows."
       }
     ]
   },

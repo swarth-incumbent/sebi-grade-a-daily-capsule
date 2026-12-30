@@ -1,4 +1,4 @@
-// Quiz & Phase 1 Paper 1 Exam Simulator Hub (mirrors Paper 2 UX architecture)
+// Quiz & Phase 1 Paper 1 Exam Simulator Hub (v3 — Textbook KaTeX, Pace Insights, Keyboard Shortcuts & Formula Vault)
 // Modes: Subject Drill (Practice Instant Explain | Exam Timed) + Phase 1 Paper 1 Mock Simulator (25 GA + 25 Q + 25 R)
 
 import {
@@ -9,6 +9,8 @@ import {
   recordQuizAttempt,
   getOverallQuizStats,
 } from './data-loader.js';
+import { escHtml as esc, renderMathText } from './math-render.js';
+import { openFormulaDrawer } from './formula-drawer.js';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const SUBJ_META = {
@@ -16,14 +18,6 @@ const SUBJ_META = {
   quant: { label: 'Quantitative Aptitude', short: 'Quant' },
   reasoning: { label: 'Reasoning Ability', short: 'Reasoning' },
 };
-
-function esc(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
-}
 
 function shuffle(arr) {
   const copy = [...arr];
@@ -41,11 +35,39 @@ function fmtClock(sec) {
   return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
 }
 
+function renderRadialRing(pct, label, sub) {
+  const clamped = Math.max(0, Math.min(100, pct));
+  const r = 42;
+  const circ = 2 * Math.PI * r;
+  const offset = circ * (1 - clamped / 100);
+  const color = clamped >= 30 ? 'var(--accent)' : 'var(--redpen)';
+  return `
+    <div class="radial-wrap">
+      <svg class="radial-svg" viewBox="0 0 100 100" aria-hidden="true">
+        <circle class="radial-track" cx="50" cy="50" r="${r}" />
+        <circle class="radial-arc" cx="50" cy="50" r="${r}" stroke="${color}"
+          stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}" />
+      </svg>
+      <div class="radial-center">
+        <span class="radial-pct">${clamped}%</span>
+        <span class="radial-lbl">${esc(label)}</span>
+      </div>
+    </div>
+    ${sub ? `<div class="summary-meta" style="margin-top:0.35rem;">${esc(sub)}</div>` : ''}
+  `;
+}
+
 let activeTimer = null;
+let activeKeyHandler = null;
+
 export function stopQuizTimer() {
   if (activeTimer) {
     clearInterval(activeTimer);
     activeTimer = null;
+  }
+  if (activeKeyHandler) {
+    window.removeEventListener('keydown', activeKeyHandler);
+    activeKeyHandler = null;
   }
 }
 
@@ -60,20 +82,18 @@ export async function renderQuizHub(container, {
   stopQuizTimer();
 
   const maxAvailDay = Math.max(...availableDays, 1);
-  let hubMode = initialConfig.hubMode || 'drill'; // 'drill' | 'mock'
+  let hubMode = initialConfig.hubMode || 'drill';
   let subject = initialConfig.subject || 'quant';
   let cutoffDay = Math.min(initialConfig.cutoffDay || state.currentDay || maxAvailDay, maxAvailDay);
   if (!availableDays.some((d) => d <= cutoffDay)) cutoffDay = maxAvailDay;
 
-  let diffFilter = 'all';     // 'all' | 'easy' | 'moderate' | 'hard'
-  let qCount = 15;            // 10 | 15 | 20 | 'all'
-  let quizMode = 'practice';  // 'practice' | 'exam'
+  let diffFilter = 'all';
+  let qCount = 15;
+  let quizMode = 'practice';
   let smartMix = true;
 
   let pools = await loadCumulativePool(availableDays, cutoffDay);
-
-  // Active runner state
-  let session = null; // null = setup screen; object = active or submitted session
+  let session = null;
 
   async function refreshPoolsForCutoff() {
     pools = await loadCumulativePool(availableDays, cutoffDay);
@@ -91,9 +111,9 @@ export async function renderQuizHub(container, {
 
     const priorityScore = (q) => {
       const st = state.questionStats[q.qKey];
-      if (!st) return 0;                // Unattempted first
-      if (st.lastCorrect === false) return 1; // Missed next
-      return 2;                         // Previously correct last
+      if (!st) return 0;
+      if (st.lastCorrect === false) return 1;
+      return 2;
     };
 
     const sortPool = (list) => {
@@ -120,6 +140,22 @@ export async function renderQuizHub(container, {
     return shuffle(picked);
   }
 
+  function stampCurrentQTime() {
+    if (!session || session.submitted) return;
+    const now = Date.now();
+    const delta = Math.max(0, (now - session.qEnteredAt) / 1000);
+    session.qTimes[session.currentIdx] = (session.qTimes[session.currentIdx] || 0) + delta;
+    session.qEnteredAt = now;
+  }
+
+  function goToQuestion(nextIdx) {
+    if (!session) return;
+    stampCurrentQTime();
+    session.currentIdx = Math.max(0, Math.min(session.questions.length - 1, nextIdx));
+    session.qEnteredAt = Date.now();
+    renderRunner();
+  }
+
   function startSession({ label, mode, questions, timeSec = 0, isMock = false, cutoffUsed = cutoffDay }) {
     if (!questions.length) {
       if (showToast) showToast('No matching questions available in Days 1–' + cutoffUsed + '.');
@@ -128,14 +164,16 @@ export async function renderQuizHub(container, {
     stopQuizTimer();
     session = {
       label,
-      mode,       // 'practice' | 'exam' | 'mock'
+      mode,
       isMock,
       cutoffDay: cutoffUsed,
       questions,
       currentIdx: 0,
-      responses: {},  // { [idx]: optionIndex }
-      reviewed: {},   // { [idx]: true }
-      solTabs: {},    // { [idx]: 'shortcut' | 'detailed' }
+      responses: {},
+      reviewed: {},
+      solTabs: {},
+      qTimes: {},          // { [idx]: accumulated seconds }
+      qEnteredAt: Date.now(),
       submitted: false,
       timeLimitSec: timeSec,
       secondsLeft: timeSec,
@@ -143,12 +181,20 @@ export async function renderQuizHub(container, {
       finishedElapsedSec: 0,
     };
 
-    if ((mode === 'exam' || mode === 'mock') && timeSec > 0) {
-      activeTimer = setInterval(() => {
-        if (!session || session.submitted) {
-          stopQuizTimer();
-          return;
-        }
+    // Unified 1-second ticker: updates countdown (Exam/Mock) AND live per-question pace pill!
+    activeTimer = setInterval(() => {
+      if (!session || session.submitted) {
+        stopQuizTimer();
+        return;
+      }
+      const qSec = Math.floor((session.qTimes[session.currentIdx] || 0) + (Date.now() - session.qEnteredAt) / 1000);
+      const paceEl = container.querySelector('#q-pace-pill');
+      if (paceEl) {
+        paceEl.textContent = `⏱ ${qSec}s`;
+        paceEl.classList.toggle('redpen', qSec > 45);
+      }
+
+      if ((mode === 'exam' || mode === 'mock') && timeSec > 0) {
         session.secondsLeft -= 1;
         const el = container.querySelector('#runner-timer');
         if (el) {
@@ -160,8 +206,58 @@ export async function renderQuizHub(container, {
           if (showToast) showToast('Time is up — submitting automatically!');
           submitSession();
         }
-      }, 1000);
-    }
+      }
+    }, 1000);
+
+    // Desktop keyboard shortcuts for rapid exam-grade practice
+    activeKeyHandler = (e) => {
+      if (!session || session.submitted) return;
+      if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+      if (document.getElementById('formula-drawer')?.open) return;
+
+      const key = e.key.toLowerCase();
+      const idx = session.currentIdx;
+      const q = session.questions[idx];
+      const isPractice = session.mode === 'practice';
+      const locked = isPractice && session.responses[idx] !== undefined;
+
+      const optMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
+      if (key in optMap && !locked && optMap[key] < q.options.length) {
+        e.preventDefault();
+        const opt = optMap[key];
+        session.responses[idx] = opt;
+        if (isPractice) {
+          recordQuestionResult(state, q, opt === q.correct_index);
+          if (onProgressChange) onProgressChange();
+        }
+        renderRunner();
+      } else if (e.key === 'ArrowRight') {
+        if (idx < session.questions.length - 1) { e.preventDefault(); goToQuestion(idx + 1); }
+      } else if (e.key === 'ArrowLeft') {
+        if (idx > 0) { e.preventDefault(); goToQuestion(idx - 1); }
+      } else if (key === 'f') {
+        e.preventDefault();
+        const on = toggleFlagQuestion(state, q.qKey);
+        if (showToast) showToast(on ? 'Question flagged.' : 'Flag removed.');
+        renderRunner();
+      } else if (key === 'b') {
+        e.preventDefault();
+        const on = toggleBookmarkQuestion(state, q.qKey);
+        if (showToast) showToast(on ? 'Question bookmarked.' : 'Bookmark removed.');
+        if (onProgressChange) onProgressChange();
+        renderRunner();
+      } else if (key === 's' && locked && q.hasDualSolution) {
+        e.preventDefault();
+        session.solTabs[idx] = (session.solTabs[idx] || 'shortcut') === 'shortcut' ? 'detailed' : 'shortcut';
+        renderRunner();
+      } else if (key === 'm' && !isPractice) {
+        e.preventDefault();
+        session.reviewed[idx] = !session.reviewed[idx];
+        if (session.reviewed[idx] && idx < session.questions.length - 1) goToQuestion(idx + 1);
+        else renderRunner();
+      }
+    };
+    window.addEventListener('keydown', activeKeyHandler);
 
     renderRunner();
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -169,6 +265,7 @@ export async function renderQuizHub(container, {
 
   function submitSession() {
     if (!session || session.submitted) return;
+    stampCurrentQTime();
     stopQuizTimer();
     session.submitted = true;
     session.finishedElapsedSec = Math.max(1, Math.round((Date.now() - session.startedAt) / 1000));
@@ -205,8 +302,15 @@ export async function renderQuizHub(container, {
     const pct = total > 0 ? Math.round((Math.max(0, netScore) / total) * 100) : 0;
     const attempted = correct + wrong;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+    const avgSec = attempted > 0 ? Math.round(session.finishedElapsedSec / attempted) : Math.round(session.finishedElapsedSec / Math.max(1, total));
 
-    session.summary = { total, correct, wrong, skipped, netScore, pct, accuracy, perSubj };
+    let slowestIdx = 0;
+    let slowestSec = 0;
+    Object.entries(session.qTimes).forEach(([k, v]) => {
+      if (v > slowestSec) { slowestSec = Math.round(v); slowestIdx = Number(k); }
+    });
+
+    session.summary = { total, correct, wrong, skipped, netScore, pct, accuracy, avgSec, slowestIdx, slowestSec, perSubj };
 
     recordQuizAttempt(state, {
       mode: session.mode,
@@ -239,12 +343,11 @@ export async function renderQuizHub(container, {
     const bmInPool = basePool.filter((q) => state.bookmarkedQs.includes(q.qKey));
     const totalAllSubjects = pools.ga.length + pools.quant.length + pools.reasoning.length;
 
-    // Phase 1 Paper 1 Mock Simulator scaling (25 GA + 25 Q + 25 R = 75 Qs / 45 min)
     const mockGA = Math.min(25, pools.ga.length);
     const mockQ = Math.min(25, pools.quant.length);
     const mockR = Math.min(25, pools.reasoning.length);
     const mockTotal = mockGA + mockQ + mockR;
-    const mockMins = Math.max(5, Math.round(mockTotal * 0.6)); // 36 sec/Q = 45 min for 75 Qs
+    const mockMins = Math.max(5, Math.round(mockTotal * 0.6));
 
     const overall = getOverallQuizStats(state);
 
@@ -253,9 +356,12 @@ export async function renderQuizHub(container, {
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
           <div>
             <h1 style="font-size:1.65rem;margin-bottom:0.2rem;">Quiz &amp; Exam Simulator</h1>
-            <p style="font-size:0.86rem;color:var(--muted);margin:0;">Strict cumulative 5-option MCQs (+1 / −0.25) · Never leaks future days.</p>
+            <p style="font-size:0.86rem;color:var(--muted);margin:0;">Strict cumulative 5-option MCQs (+1 / −0.25) · Uniform A–E balance · Textbook KaTeX math.</p>
           </div>
-          <span class="pill accent">${totalAllSubjects} MCQs offline</span>
+          <div style="display:flex;gap:0.45rem;align-items:center;flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm" id="btn-hub-formulas" title="Open Speed Math & Logic Formula Vault">∑ Formula Vault</button>
+            <span class="pill accent">${totalAllSubjects} MCQs offline</span>
+          </div>
         </div>
 
         <div class="seg-group" style="margin-top:1rem;">
@@ -270,7 +376,7 @@ export async function renderQuizHub(container, {
             <label class="form-label" for="qz-subject">Subject</label>
             <select id="qz-subject" class="form-select">
               <option value="ga" ${subject === 'ga' ? 'selected' : ''}>General Awareness (${pools.ga.length} MCQs)</option>
-              <option value="quant" ${subject === 'quant' ? 'selected' : ''}>Quantitative Aptitude (${pools.quant.length} MCQs · Dual Solutions)</option>
+              <option value="quant" ${subject === 'quant' ? 'selected' : ''}>Quantitative Aptitude (${pools.quant.length} MCQs · Textbook KaTeX)</option>
               <option value="reasoning" ${subject === 'reasoning' ? 'selected' : ''}>Reasoning Ability (${pools.reasoning.length} MCQs · Dual Solutions)</option>
             </select>
           </div>
@@ -285,7 +391,7 @@ export async function renderQuizHub(container, {
           <div class="form-field">
             <span class="form-label">Difficulty Filter</span>
             <div class="seg-group">
-              ${['all', 'easy', 'moderate', 'hard'].map((df) => `
+              ${['all', 'moderate', 'hard'].map((df) => `
                 <button type="button" class="seg-btn ${diffFilter === df ? 'active' : ''}" data-diff="${df}">${df === 'all' ? 'All' : df[0].toUpperCase() + df.slice(1)}</button>
               `).join('')}
             </div>
@@ -400,7 +506,10 @@ export async function renderQuizHub(container, {
       </section>
     `;
 
-    // Mode tabs
+    container.querySelector('#btn-hub-formulas').addEventListener('click', () => {
+      openFormulaDrawer(subject === 'reasoning' ? 'logic' : 'fractions');
+    });
+
     container.querySelectorAll('[data-hub]').forEach((b) => {
       b.addEventListener('click', () => { hubMode = b.dataset.hub; renderSetup(); });
     });
@@ -444,28 +553,13 @@ export async function renderQuizHub(container, {
         });
       });
       container.querySelector('#btn-retry-missed').addEventListener('click', () => {
-        startSession({
-          label: `${SUBJ_META[subject].short} Missed Queue`,
-          mode: 'practice',
-          questions: shuffle(missedInPool),
-          timeSec: 0,
-        });
+        startSession({ label: `${SUBJ_META[subject].short} Missed Queue`, mode: 'practice', questions: shuffle(missedInPool), timeSec: 0 });
       });
       container.querySelector('#btn-start-flagged').addEventListener('click', () => {
-        startSession({
-          label: `${SUBJ_META[subject].short} Flagged`,
-          mode: 'practice',
-          questions: shuffle(flaggedInPool),
-          timeSec: 0,
-        });
+        startSession({ label: `${SUBJ_META[subject].short} Flagged`, mode: 'practice', questions: shuffle(flaggedInPool), timeSec: 0 });
       });
       container.querySelector('#btn-start-bm').addEventListener('click', () => {
-        startSession({
-          label: `${SUBJ_META[subject].short} Bookmarked`,
-          mode: 'practice',
-          questions: shuffle(bmInPool),
-          timeSec: 0,
-        });
+        startSession({ label: `${SUBJ_META[subject].short} Bookmarked`, mode: 'practice', questions: shuffle(bmInPool), timeSec: 0 });
       });
     } else {
       container.querySelector('#mock-cutoff').addEventListener('change', async (e) => {
@@ -502,6 +596,7 @@ export async function renderQuizHub(container, {
     const isBM = state.bookmarkedQs.includes(q.qKey);
     const solMode = session.solTabs[idx] || 'shortcut';
     const revealNow = isPractice && chosen !== undefined;
+    const qSec = Math.floor((session.qTimes[idx] || 0) + (Date.now() - session.qEnteredAt) / 1000);
 
     container.innerHTML = `
       <div class="runner-bar">
@@ -511,7 +606,8 @@ export async function renderQuizHub(container, {
             ${isPractice ? 'Practice Mode (Instant Explain)' : session.mode === 'mock' ? 'Phase 1 Mock (+1 / −0.25)' : 'Exam Mode (Timed, +1 / −0.25)'} · Q ${idx + 1} of ${total} · ${answeredCount} answered
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btn-runner-formulas" title="Speed Math & Logic Vault">∑ Formulas</button>
           ${!isPractice ? `<span class="timer-pill ${session.secondsLeft <= 60 ? 'urgent' : ''}" id="runner-timer">${fmtClock(session.secondsLeft)}</span>` : ''}
           <button type="button" class="btn btn-primary btn-sm" id="btn-submit-quiz">
             ${isPractice ? 'Finish & Summary' : 'Submit & View Answers'}
@@ -527,15 +623,15 @@ export async function renderQuizHub(container, {
               <span class="pill">${SUBJ_META[q.subject]?.short || q.subject}</span>
               <span class="pill">Day ${q.day}</span>
               <span class="pill brass">${esc(q.difficulty)}</span>
-              ${q.syllabus_ref ? `<span class="pill">${esc(q.syllabus_ref)}</span>` : ''}
+              <span class="pill ${qSec > 45 ? 'redpen' : ''}" id="q-pace-pill" title="Time spent on this question (target ≤ 36s)">⏱ ${qSec}s</span>
             </div>
             <div class="q-icon-actions">
-              <button type="button" class="icon-btn ${isFlagged ? 'active-flag' : ''}" id="btn-q-flag" title="Flag question" aria-label="Flag question">⚑</button>
-              <button type="button" class="icon-btn ${isBM ? 'active-bm' : ''}" id="btn-q-bm" title="Bookmark question" aria-label="Bookmark question">${isBM ? '★' : '☆'}</button>
+              <button type="button" class="icon-btn ${isFlagged ? 'active-flag' : ''}" id="btn-q-flag" title="Flag question (F)" aria-label="Flag question">⚑</button>
+              <button type="button" class="icon-btn ${isBM ? 'active-bm' : ''}" id="btn-q-bm" title="Bookmark question (B)" aria-label="Bookmark question">${isBM ? '★' : '☆'}</button>
             </div>
           </div>
 
-          <div class="q-stem">${esc(q.question)}</div>
+          <div class="q-stem">${renderMathText(q.question)}</div>
 
           <div class="options-stack">
             ${q.options.map((opt, optIdx) => {
@@ -549,7 +645,7 @@ export async function renderQuizHub(container, {
               return `
                 <button type="button" class="${cls.join(' ')}" data-opt="${optIdx}" ${revealNow ? 'disabled' : ''}>
                   <span class="opt-badge">${LETTERS[optIdx] || optIdx + 1}</span>
-                  <span>${esc(opt)}</span>
+                  <span class="opt-text">${renderMathText(opt)}</span>
                 </button>
               `;
             }).join('')}
@@ -565,9 +661,9 @@ export async function renderQuizHub(container, {
                   <button type="button" class="sol-tab ${solMode === 'shortcut' ? 'active' : ''}" data-sol="shortcut">⚡ Shortcut Method</button>
                   <button type="button" class="sol-tab ${solMode === 'detailed' ? 'active' : ''}" data-sol="detailed">Detailed Explanation</button>
                 </div>
-                <div class="sol-content ${solMode}">${esc(solMode === 'shortcut' ? (q.shortcut_method || q.explanation) : (q.detailed_explanation || q.explanation))}</div>
+                <div class="sol-content ${solMode}">${renderMathText(solMode === 'shortcut' ? (q.shortcut_method || q.explanation) : (q.detailed_explanation || q.explanation))}</div>
               ` : `
-                <div class="sol-content detailed">${esc(q.explanation || q.detailed_explanation || '')}</div>
+                <div class="sol-content detailed">${renderMathText(q.explanation || q.detailed_explanation || '')}</div>
               `}
             </div>
           ` : ''}
@@ -579,6 +675,14 @@ export async function renderQuizHub(container, {
               ${chosen !== undefined && !isPractice ? `<button type="button" class="btn btn-sm btn-ghost" id="btn-clear-q">Clear</button>` : ''}
               <button type="button" class="btn btn-sm btn-primary" id="btn-next-q">${idx < total - 1 ? 'Next Question ›' : 'Review Palette'}</button>
             </div>
+          </div>
+
+          <div class="kbd-bar">
+            <span><kbd>A</kbd>–<kbd>E</kbd> / <kbd>1</kbd>–<kbd>5</kbd> Pick</span>
+            <span><kbd>←</kbd> <kbd>→</kbd> Navigate</span>
+            <span><kbd>F</kbd> Flag</span>
+            <span><kbd>B</kbd> Bookmark</span>
+            ${isPractice ? '<span><kbd>S</kbd> Shortcut/Detailed</span>' : '<span><kbd>M</kbd> Review</span>'}
           </div>
         </article>
 
@@ -610,6 +714,10 @@ export async function renderQuizHub(container, {
         </aside>
       </div>
     `;
+
+    container.querySelector('#btn-runner-formulas').addEventListener('click', () => {
+      openFormulaDrawer(q.subject === 'reasoning' ? 'logic' : 'fractions');
+    });
 
     container.querySelectorAll('[data-opt]:not(:disabled)').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -644,10 +752,10 @@ export async function renderQuizHub(container, {
     });
 
     container.querySelector('#btn-prev-q').addEventListener('click', () => {
-      if (idx > 0) { session.currentIdx -= 1; renderRunner(); }
+      if (idx > 0) goToQuestion(idx - 1);
     });
     container.querySelector('#btn-next-q').addEventListener('click', () => {
-      if (idx < total - 1) { session.currentIdx += 1; renderRunner(); }
+      if (idx < total - 1) goToQuestion(idx + 1);
       else container.querySelector('.palette-card')?.scrollIntoView({ behavior: 'smooth' });
     });
 
@@ -655,8 +763,8 @@ export async function renderQuizHub(container, {
     if (revBtn) {
       revBtn.addEventListener('click', () => {
         session.reviewed[idx] = !session.reviewed[idx];
-        if (session.reviewed[idx] && idx < total - 1) session.currentIdx += 1;
-        renderRunner();
+        if (session.reviewed[idx] && idx < total - 1) goToQuestion(idx + 1);
+        else renderRunner();
       });
     }
 
@@ -669,10 +777,7 @@ export async function renderQuizHub(container, {
     }
 
     container.querySelectorAll('[data-jump]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        session.currentIdx = Number(btn.dataset.jump);
-        renderRunner();
-      });
+      btn.addEventListener('click', () => goToQuestion(Number(btn.dataset.jump)));
     });
 
     container.querySelector('#btn-submit-quiz').addEventListener('click', submitSession);
@@ -686,13 +791,26 @@ export async function renderQuizHub(container, {
   function renderSummary() {
     const sm = session.summary;
     const passed = sm.pct >= 30;
+    const paceOk = sm.avgSec <= 36;
 
     container.innerHTML = `
       <section class="section-card summary-hero">
         <span class="pill ${passed ? 'accent' : 'redpen'}">${passed ? '✓ Above 30% Qualifying Cut-off' : 'Below 30% Cut-off'}</span>
         <div class="eyebrow" style="margin-top:0.75rem;">${esc(session.label)}</div>
-        <div class="summary-score">${sm.netScore} / ${sm.total}</div>
-        <div class="summary-meta">${sm.pct}% net score · ${sm.accuracy}% accuracy · Time ${fmtClock(session.finishedElapsedSec)} · Marking +1 / −0.25 / 0</div>
+
+        <div class="summary-top-row">
+          ${renderRadialRing(sm.pct, 'Net %', '')}
+          <div style="text-align:left;">
+            <div class="summary-score" style="margin:0 0 0.25rem;">${sm.netScore} / ${sm.total}</div>
+            <div class="summary-meta" style="margin:0;">
+              ${sm.accuracy}% accuracy · Total ${fmtClock(session.finishedElapsedSec)} · Marking +1 / −0.25
+            </div>
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.55rem;">
+              <span class="pill ${paceOk ? 'accent' : 'brass'}">Pace: ${sm.avgSec}s / Q (Target ≤ 36s)</span>
+              ${sm.slowestSec > 0 ? `<span class="pill">Slowest: Q${sm.slowestIdx + 1} (${sm.slowestSec}s)</span>` : ''}
+            </div>
+          </div>
+        </div>
 
         <div class="stat-tiles">
           <div class="stat-tile"><div class="stat-tile-num" style="color:var(--accent);">+${sm.correct}</div><div class="stat-tile-label">Correct</div></div>
@@ -729,6 +847,7 @@ export async function renderQuizHub(container, {
           const isBM = state.bookmarkedQs.includes(q.qKey);
           const isFl = state.flaggedQs.includes(q.qKey);
           const solMode = session.solTabs[idx] || 'shortcut';
+          const tSpent = Math.round(session.qTimes[idx] || 0);
           return `
             <article class="q-card-focus">
               <div class="q-card-top">
@@ -736,19 +855,20 @@ export async function renderQuizHub(container, {
                   <span class="pill ${chosen === undefined ? '' : chosen === q.correct_index ? 'accent' : 'redpen'}">Q${idx + 1} · ${chosen === undefined ? 'Skipped' : chosen === q.correct_index ? '+1.00' : '−0.25'}</span>
                   <span class="pill">${SUBJ_META[q.subject]?.short}</span>
                   <span class="pill">Day ${q.day}</span>
+                  ${tSpent > 0 ? `<span class="pill ${tSpent > 45 ? 'brass' : ''}">⏱ ${tSpent}s</span>` : ''}
                 </div>
                 <div class="q-icon-actions">
                   <button type="button" class="icon-btn ${isFl ? 'active-flag' : ''}" data-rev-flag="${idx}">⚑</button>
                   <button type="button" class="icon-btn ${isBM ? 'active-bm' : ''}" data-rev-bm="${idx}">${isBM ? '★' : '☆'}</button>
                 </div>
               </div>
-              <div class="q-stem" style="font-size:0.96rem;">${esc(q.question)}</div>
+              <div class="q-stem" style="font-size:0.96rem;">${renderMathText(q.question)}</div>
               <div class="options-stack">
                 ${q.options.map((opt, optIdx) => {
                   const cls = ['opt-card'];
                   if (optIdx === q.correct_index) cls.push('is-correct');
                   else if (optIdx === chosen && chosen !== q.correct_index) cls.push('is-wrong');
-                  return `<div class="${cls.join(' ')}"><span class="opt-badge">${LETTERS[optIdx]}</span><span>${esc(opt)}</span></div>`;
+                  return `<div class="${cls.join(' ')}"><span class="opt-badge">${LETTERS[optIdx]}</span><span class="opt-text">${renderMathText(opt)}</span></div>`;
                 }).join('')}
               </div>
               <div class="sol-box">
@@ -757,9 +877,9 @@ export async function renderQuizHub(container, {
                     <button type="button" class="sol-tab ${solMode === 'shortcut' ? 'active' : ''}" data-rev-sol="${idx}:shortcut">⚡ Shortcut Method</button>
                     <button type="button" class="sol-tab ${solMode === 'detailed' ? 'active' : ''}" data-rev-sol="${idx}:detailed">Detailed Explanation</button>
                   </div>
-                  <div class="sol-content ${solMode}">${esc(solMode === 'shortcut' ? (q.shortcut_method || q.explanation) : (q.detailed_explanation || q.explanation))}</div>
+                  <div class="sol-content ${solMode}">${renderMathText(solMode === 'shortcut' ? (q.shortcut_method || q.explanation) : (q.detailed_explanation || q.explanation))}</div>
                 ` : `
-                  <div class="sol-content detailed">${esc(q.explanation || q.detailed_explanation || '')}</div>
+                  <div class="sol-content detailed">${renderMathText(q.explanation || q.detailed_explanation || '')}</div>
                 `}
               </div>
             </article>

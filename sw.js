@@ -1,11 +1,15 @@
-const CACHE_NAME = 'sebi-master-v9';
+const CACHE_NAME = 'sebi-master-v11';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './css/styles.css',
+  './vendor/katex/katex.min.css',
+  './vendor/katex/katex.min.js',
   './js/app.js',
   './js/data-loader.js',
+  './js/math-render.js',
+  './js/formula-drawer.js',
   './js/home-module.js',
   './js/ga-module.js',
   './js/quiz-hub.js',
@@ -50,31 +54,33 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  if (url.pathname.includes('/data/') || url.pathname.endsWith('plan_45d_p1_desc.json')) {
+  // Immutable vendor & icons: cache-first for instant offline KaTeX
+  if (url.pathname.includes('/vendor/') || url.pathname.includes('/assets/')) {
     event.respondWith(
-      fetch(req)
-        .then((res) => {
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
           if (res.ok) {
             const copy = res.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
           }
           return res;
-        })
-        .catch(() => caches.match(req))
+        });
+      })
     );
     return;
   }
 
+  // App shell & daily data: network-first with seamless offline fallback
   event.respondWith(
-    caches.match(req).then((cached) => {
-      if (cached) return cached;
-      return fetch(req).then((res) => {
+    fetch(req)
+      .then((res) => {
         if (res.ok) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
         }
         return res;
-      });
-    })
+      })
+      .catch(() => caches.match(req))
   );
 });

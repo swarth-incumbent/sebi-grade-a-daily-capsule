@@ -121,13 +121,13 @@
         "difficulty": "hard",
         "question": "Consider the following statements regarding the December 2–4, 2026 Monetary Policy Committee review:\nI. The main lending rate (Repo Rate) was raised by 0.75% in this single meeting to reach 6.00%.\nII. The lower deposit floor without collateral (Standing Deposit Facility) moved to 5.75%, while the emergency borrowing ceiling (Marginal Standing Facility) moved to 6.25%.\nIII. The policy stance was retained as 'calibrated tightening'.\nWhich of the statements given above is/are correct?",
         "options": [
-          "Only I",
+          "I, II and III",
           "Only I and II",
-          "Only II and III",
           "Only III",
-          "I, II and III"
+          "Only II and III",
+          "Only I"
         ],
-        "correct_index": 2,
+        "correct_index": 3,
         "explanation": "Statement I is a classic trap: the single December hike was +0.50% (50 basis points), whereas +0.75% is the cumulative hike since October 2026. Statements II and III are both correct."
       },
       {
@@ -138,13 +138,13 @@
         "difficulty": "moderate",
         "question": "Which combination accurately shows the two bank reserve requirements left UNCHANGED in December 2026, along with the central bank's 2026–27 growth and inflation forecasts?",
         "options": [
-          "Cash reserve 4.00%, safe-bond reserve 18.00%, growth 7.0%, inflation 5.3%",
-          "Cash reserve 3.00%, safe-bond reserve 18.00%, growth 7.5%, inflation 5.3%",
           "Cash reserve 3.00%, safe-bond reserve 18.50%, growth 7.5%, inflation 4.9%",
           "Cash reserve 3.50%, safe-bond reserve 18.00%, growth 7.2%, inflation 5.5%",
+          "Cash reserve 4.00%, safe-bond reserve 18.00%, growth 7.0%, inflation 5.3%",
+          "Cash reserve 3.00%, safe-bond reserve 18.00%, growth 7.5%, inflation 5.3%",
           "Cash reserve 3.00%, safe-bond reserve 18.00%, growth 6.8%, inflation 6.1%"
         ],
-        "correct_index": 1,
+        "correct_index": 3,
         "explanation": "In December 2026, the cash reserve kept with the central bank (Cash Reserve Ratio) stayed at 3.00%, the safe-asset ratio (Statutory Liquidity Ratio) stayed at 18.00%, growth forecast stood at 7.5%, and full-year average retail inflation forecast stood at 5.3%."
       },
       {
@@ -155,11 +155,11 @@
         "difficulty": "moderate",
         "question": "When the Monetary Policy Committee announces a stance of 'calibrated tightening', what does it signal about future rate moves?",
         "options": [
-          "Next action will definitely be a rate cut",
+          "Emergency borrowing ceiling will be locked below the main lending rate",
           "Either a rate hike or a pause, ruling out a rate cut in the near term",
-          "Interest rates can move freely up or down in the very next meeting",
           "Only cash reserve requirements will be lowered to boost loans",
-          "Emergency borrowing ceiling will be locked below the main lending rate"
+          "Interest rates can move freely up or down in the very next meeting",
+          "Next action will definitely be a rate cut"
         ],
         "correct_index": 1,
         "explanation": "'Calibrated tightening' signals that borrowing costs are being kept tight to control rising prices — future moves can be a pause or another hike, NOT a rate cut."
@@ -172,13 +172,13 @@
         "difficulty": "hard",
         "question": "Consider the following statements about the Small and Medium Enterprises public share issue overhaul approved on December 22, 2026:\nI. Minimum application size for investors was cut from ₹2 lakh to ₹1 lakh (4 lots of ₹25,000 each).\nII. Minimum number of allottees was increased from 200 to 500.\nIII. Eligibility between the small-company board and the main board continues to depend only on post-issue paid-up share capital.\nWhich statement(s) is/are INCORRECT?",
         "options": [
-          "Only I",
-          "Only II",
           "Only III",
           "Only I and II",
-          "All three are incorrect"
+          "Only II",
+          "All three are incorrect",
+          "Only I"
         ],
-        "correct_index": 2,
+        "correct_index": 0,
         "explanation": "Watch the 'INCORRECT' trap! Statements I and II are TRUE. Statement III is FALSE because post-issue total market value (market capitalisation) replaced paid-up share capital."
       },
       {
@@ -191,11 +191,11 @@
         "options": [
           "An independent Monitoring Agency becomes mandatory for all public issues regardless of issue size",
           "Private pooled funds (Alternative Investment Funds) move to a uniform 75% investor consent rule by value",
-          "Additional owner-tracking disclosure rules for certain large foreign investors were approved for removal",
           "All approved changes came into legal force immediately on December 22, 2026 without waiting for Gazette notification",
+          "Additional owner-tracking disclosure rules for certain large foreign investors were approved for removal",
           "Gold and Silver Exchange Traded Funds must keep physical metal only with registered vault managers"
         ],
-        "correct_index": 3,
+        "correct_index": 2,
         "explanation": "Classic exam trap: board approvals are NOT law on the day of the meeting — they come into force only after official Gazette notification (plus transition timelines where applicable)."
       },
       {
@@ -206,13 +206,13 @@
         "difficulty": "moderate",
         "question": "Under the revised small-company public issue profitability gate approved on December 22, 2026, what minimum average operating profit is required, and what happened to mandatory 100% underwriting?",
         "options": [
-          "₹1 crore; 100% underwriting retained",
-          "₹2 crore; 100% underwriting doubled to 200%",
           "₹3 crore; mandatory 100% underwriting removed",
+          "₹3 crore; minimum application raised to ₹5 lakh",
           "₹5 crore; mandatory 100% underwriting retained",
-          "₹3 crore; minimum application raised to ₹5 lakh"
+          "₹2 crore; 100% underwriting doubled to 200%",
+          "₹1 crore; 100% underwriting retained"
         ],
-        "correct_index": 2,
+        "correct_index": 0,
         "explanation": "The Board raised the average operating profit requirement to ₹3 crore and dropped the requirement for mandatory 100% underwriting (and the lead manager's extra 15% underwriting obligation) to lower fundraising costs."
       },
       {
@@ -223,13 +223,13 @@
         "difficulty": "hard",
         "question": "Consider the following statements about India's retail inflation (Consumer Price Index) readings in late 2026:\nI. October 2026 retail inflation was 6.09%, with food inflation at 8.94%.\nII. November 2026 retail inflation eased back below 6.00% to 5.89%.\nIII. These prints marked the first breach of the 6% upper tolerance limit in two years.\nWhich of the statements is/are correct?",
         "options": [
-          "Only I",
-          "Only I and III",
-          "Only II and III",
           "Only III",
-          "I, II and III"
+          "I, II and III",
+          "Only I",
+          "Only II and III",
+          "Only I and III"
         ],
-        "correct_index": 1,
+        "correct_index": 4,
         "explanation": "Trap in Statement II: November 2026 inflation did NOT fall below 6% — it climbed slightly higher to 6.17%! Statements I and III are correct."
       },
       {
@@ -241,12 +241,12 @@
         "question": "Match the financial regulators present at the December 21, 2026 stability sub-committee meeting with their chairpersons — which pair is INCORRECT?",
         "options": [
           "Securities market regulator — Tuhin Kanta Pandey",
-          "Insurance regulator — Ajay Seth",
-          "Pension regulator — S. Ramann",
           "International finance hub regulator (GIFT City) — K. Rajaraman",
-          "Insolvency and bankruptcy board — Ravi Mital"
+          "Insolvency and bankruptcy board — Ravi Mital",
+          "Pension regulator — S. Ramann",
+          "Insurance regulator — Ajay Seth"
         ],
-        "correct_index": 4,
+        "correct_index": 2,
         "explanation": "Per the official December 21, 2026 press release, the Chairperson of the Insolvency and Bankruptcy Board of India is Rahul Madan (NOT Ravi Mital)."
       },
       {
@@ -257,10 +257,10 @@
         "difficulty": "moderate",
         "question": "For which market-education institution did the securities regulator approve seeking 'Deemed-to-be-University' status from the University Grants Commission on December 22, 2026?",
         "options": [
-          "Indian Institute of Banking and Finance",
-          "National Institute of Securities Markets",
           "National Institute of Bank Management",
+          "National Institute of Securities Markets",
           "National Institute of Financial Management",
+          "Indian Institute of Banking and Finance",
           "Indian Institute of Capital Studies"
         ],
         "correct_index": 1,
@@ -274,13 +274,13 @@
         "difficulty": "moderate",
         "question": "Which statement correctly distinguishes the establishment date of India's securities market regulator from the date it received full legal (statutory) powers?",
         "options": [
-          "Created in 1988 with statutory powers; no law passed in 1992",
           "Created in 1990 as a government board; statutory powers in 1994",
-          "Created in 1988 as a non-statutory body; granted statutory powers on 30 January 1992",
+          "Created in 1985 under the Banking Act; became independent in 1992",
           "Created in 1992; moved its headquarters to New Delhi in 1995",
-          "Created in 1985 under the Banking Act; became independent in 1992"
+          "Created in 1988 with statutory powers; no law passed in 1992",
+          "Created in 1988 as a non-statutory body; granted statutory powers on 30 January 1992"
         ],
-        "correct_index": 2,
+        "correct_index": 4,
         "explanation": "Trap frequently tested: It was formed in 1988 WITHOUT statutory backing, and received independent statutory powers on 30 January 1992 through its own Act of Parliament. Headquarters remain in Mumbai."
       }
     ]
@@ -294,17 +294,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:  (37.5% of 640) + (16.67% of 540) − (22.22% of 270) = ?",
+        "question": "Simplify: \\[ (37.5\\%\\text{ of }640) + (16.67\\%\\text{ of }540) - (22.22\\%\\text{ of }270) = \\text{?} \\]",
         "options": [
-          "255",
-          "265",
+          "260",
           "270",
           "280",
-          "295"
+          "290",
+          "305"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Swap repeating percentages for exact fractions: 3/8 × 640 = 240, 1/6 × 540 = 90, 2/9 × 270 = 60.  240 + 90 − 60 = 270.",
-        "detailed_explanation": "Step 1: Convert percentages to fractions: 37.5% = 3/8, 16.67% = 1/6, 22.22% = 2/9.\nStep 2: (3/8) × 640 = 240.\nStep 3: (1/6) × 540 = 90.\nStep 4: (2/9) × 270 = 60.\nStep 5: 240 + 90 − 60 = 270."
+        "correct_index": 1,
+        "shortcut_method": "Swap repeating percentages for exact fractions: \\(\\frac{3}{8}\\times 640 = 240\\), \\(\\frac{1}{6}\\times 540 = 90\\), \\(\\frac{2}{9}\\times 270 = 60\\). Then \\(240 + 90 - 60 = 270\\).",
+        "detailed_explanation": "Step 1: Convert percentages to fractions: \\(37.5\\% = \\frac{3}{8}\\), \\(16.67\\% \\approx \\frac{1}{6}\\), \\(22.22\\% \\approx \\frac{2}{9}\\).\nStep 2: \\(\\frac{3}{8} \\times 640 = 240\\).\nStep 3: \\(\\frac{1}{6} \\times 540 = 90\\).\nStep 4: \\(\\frac{2}{9} \\times 270 = 60\\).\nStep 5: \\(240 + 90 - 60 = 270\\)."
       },
       {
         "id": "q1_2",
@@ -312,17 +312,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find ?:   (4/7) of (9/11) of 1155 − ∛3375 = ? × 15",
+        "question": "Find \\(?\\): \\[ \\frac{4}{7}\\text{ of }\\frac{9}{11}\\text{ of }1155 - \\sqrt[3]{3375} = \\text{?} \\times 15 \\]",
         "options": [
-          "31",
+          "23",
+          "26",
+          "30",
           "33",
-          "35",
-          "38",
-          "42"
+          "35"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Cancel 7 × 11 = 77 into 1155 → 15.  Factor 15 out: 15 × (36 − 1) = 15 × 35 → ? = 35.",
-        "detailed_explanation": "Step 1: (4/7) × (9/11) × 1155 = 36 × (1155 ÷ 77) = 36 × 15 = 540.\nStep 2: ∛3375 = 15 (since 15³ = 3375).\nStep 3: 540 − 15 = 525.\nStep 4: ? = 525 ÷ 15 = 35."
+        "correct_index": 4,
+        "shortcut_method": "Cancel \\(7 \\times 11 = 77\\) into \\(1155 \\rightarrow 15\\). Factor \\(15\\) out: \\(15(36 - 1) = 15 \\times 35 \\Rightarrow ? = 35\\).",
+        "detailed_explanation": "Step 1: \\(\\frac{4}{7} \\times \\frac{9}{11} \\times 1155 = 36 \\times \\frac{1155}{77} = 36 \\times 15 = 540\\).\nStep 2: \\(\\sqrt[3]{3375} = 15\\) since \\(15^3 = 3375\\).\nStep 3: \\(540 - 15 = 525\\).\nStep 4: \\(? = \\frac{525}{15} = 35\\)."
       },
       {
         "id": "q1_3",
@@ -330,17 +330,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Evaluate:   (18² − 12²) ÷ 12 + 625 ÷ 25 × 4 − 19 = ?",
+        "question": "Evaluate: \\[ \\frac{18^2 - 12^2}{12} + 625 \\div 25 \\times 4 - 19 = \\text{?} \\]",
         "options": [
-          "84",
-          "92",
           "96",
-          "104",
-          "112"
+          "100",
+          "106",
+          "114",
+          "124"
         ],
-        "correct_index": 2,
-        "shortcut_method": "(18+12)(18−12)/12 = 30×6/12 = 15.  Left-to-right: (625/25)×4 = 25×4 = 100.  15 + 100 − 19 = 96.",
-        "detailed_explanation": "Step 1: 18² − 12² = 324 − 144 = 180 → 180 ÷ 12 = 15.\nStep 2: Divide before multiply (left to right): 625 ÷ 25 = 25 → 25 × 4 = 100.\nStep 3: 15 + 100 − 19 = 96."
+        "correct_index": 0,
+        "shortcut_method": "Use \\(a^2 - b^2 = (a+b)(a-b)\\): \\(\\frac{30 \\times 6}{12} = 15\\). Left-to-right: \\((625 \\div 25)\\times 4 = 100\\). Finally \\(15 + 100 - 19 = 96\\).",
+        "detailed_explanation": "Step 1: \\(\\frac{18^2 - 12^2}{12} = \\frac{324 - 144}{12} = \\frac{180}{12} = 15\\).\nStep 2: Divide before multiply (left to right): \\(625 \\div 25 = 25 \\Rightarrow 25 \\times 4 = 100\\).\nStep 3: \\(15 + 100 - 19 = 96\\)."
       },
       {
         "id": "q1_4",
@@ -348,17 +348,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find ?:   [2¾ + 3⅙ − 1⁵⁄₁₂ + ½] × 16 + √1849 = ?",
+        "question": "Find \\(?\\): \\[ \\left(2\\frac{3}{4} + 3\\frac{1}{6} - 1\\frac{5}{12} + \\frac{1}{2}\\right) \\times 16 + \\sqrt{1849} = \\text{?} \\]",
         "options": [
           "114",
-          "120",
+          "119",
           "123",
           "129",
           "134"
         ],
         "correct_index": 2,
-        "shortcut_method": "Whole parts: 2+3−1 = 4.  Fractions (base 12): (9+2−5+6)/12 = 12/12 = 1.  Total = 5.  5×16 + 43 = 80 + 43 = 123.",
-        "detailed_explanation": "Step 1: Convert mixed fractions using common denominator 12: 33/12 + 38/12 − 17/12 + 6/12 = 60/12 = 5.\nStep 2: Multiply by 16 → 5 × 16 = 80.\nStep 3: √1849 = 43 (43² = 1849).\nStep 4: 80 + 43 = 123."
+        "shortcut_method": "Whole parts: \\(2 + 3 - 1 = 4\\). Fractions over \\(12\\): \\(\\frac{9 + 2 - 5 + 6}{12} = 1\\). Total \\(= 5\\). Then \\(5 \\times 16 + 43 = 123\\).",
+        "detailed_explanation": "Step 1: Convert mixed fractions to twelfths: \\(\\frac{33 + 38 - 17 + 6}{12} = \\frac{60}{12} = 5\\).\nStep 2: \\(5 \\times 16 = 80\\).\nStep 3: \\(\\sqrt{1849} = 43\\) because \\(43^2 = 1849\\).\nStep 4: \\(80 + 43 = 123\\)."
       },
       {
         "id": "q1_5",
@@ -366,17 +366,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Solve for x:   3^(2x − 3) × 9^(x + 1) = 27⁵",
+        "question": "Solve for \\(x\\): \\[ 3^{2x - 3} \\times 9^{x + 1} = 27^5 \\]",
         "options": [
+          "2",
           "3",
           "3.5",
           "4",
-          "4.5",
-          "5.5"
+          "4.5"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Write all in base 3: (2x − 3) + 2(x + 1) = 3 × 5 → 4x − 1 = 15 → x = 4.",
-        "detailed_explanation": "Step 1: 9 = 3² and 27 = 3³.\nStep 2: Left side becomes 3^(2x−3) × 3^(2x+2) = 3^(4x−1).\nStep 3: Right side becomes (3³)⁵ = 3¹⁵.\nStep 4: Equate exponents: 4x − 1 = 15 → 4x = 16 → x = 4."
+        "correct_index": 3,
+        "shortcut_method": "Convert every base to \\(3\\): \\((2x - 3) + 2(x + 1) = 3 \\times 5 \\Rightarrow 4x - 1 = 15 \\Rightarrow x = 4\\).",
+        "detailed_explanation": "Step 1: Express \\(9 = 3^2\\) and \\(27 = 3^3\\).\nStep 2: Left side becomes \\(3^{2x-3} \\times 3^{2(x+1)} = 3^{4x-1}\\).\nStep 3: Right side becomes \\((3^3)^5 = 3^{15}\\).\nStep 4: Equate exponents: \\(4x - 1 = 15 \\Rightarrow 4x = 16 \\Rightarrow x = 4\\)."
       },
       {
         "id": "q1_6",
@@ -384,17 +384,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:   (97² − 23²) ÷ (97 + 23) + 62.5% of 320 = ?",
+        "question": "Simplify: \\[ \\frac{97^2 - 23^2}{97 + 23} + (62.5\\%\\text{ of }320) = \\text{?} \\]",
         "options": [
-          "258",
-          "268",
           "274",
-          "286",
-          "298"
+          "280",
+          "288",
+          "298",
+          "310"
         ],
-        "correct_index": 2,
-        "shortcut_method": "(a²−b²)/(a+b) = a−b = 97−23 = 74.  62.5% = 5/8 → (5/8)×320 = 200.  74 + 200 = 274.",
-        "detailed_explanation": "Step 1: Factor (97² − 23²) = (97 − 23)(97 + 23). Cancelling (97 + 23) leaves 97 − 23 = 74.\nStep 2: 62.5% = 5/8, so (5/8) × 320 = 200.\nStep 3: 74 + 200 = 274."
+        "correct_index": 0,
+        "shortcut_method": "Identity \\(\\frac{a^2 - b^2}{a + b} = a - b = 97 - 23 = 74\\). Also \\(62.5\\% = \\frac{5}{8} \\Rightarrow \\frac{5}{8}\\times 320 = 200\\). Total \\(= 274\\).",
+        "detailed_explanation": "Step 1: Factor \\(97^2 - 23^2 = (97 - 23)(97 + 23)\\). Cancelling \\((97 + 23)\\) gives \\(74\\).\nStep 2: \\(62.5\\% = \\frac{5}{8}\\), so \\(\\frac{5}{8} \\times 320 = 200\\).\nStep 3: \\(74 + 200 = 274\\)."
       },
       {
         "id": "q1_7",
@@ -402,17 +402,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Evaluate:   [240 − {144 ÷ (18 − 6) + 3 × 14}] × 2 = ?",
+        "question": "Evaluate: \\[ \\left[240 - \\left\\{144 \\div (18 - 6) + 3 \\times 14\\right\\}\\right] \\times 2 = \\text{?} \\]",
         "options": [
-          "348",
-          "360",
-          "372",
-          "384",
-          "400"
+          "328",
+          "342",
+          "354",
+          "364",
+          "372"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Inside-out: 18−6=12 → 144/12=12; 3×14=42 → 12+42=54 → 240−54=186 → 186×2 = 372.",
-        "detailed_explanation": "Step 1: Inner bracket (18 − 6) = 12.\nStep 2: 144 ÷ 12 = 12 and 3 × 14 = 42.\nStep 3: Curly bracket: 12 + 42 = 54.\nStep 4: Square bracket: 240 − 54 = 186.\nStep 5: 186 × 2 = 372."
+        "correct_index": 4,
+        "shortcut_method": "Work inside-out: \\(18 - 6 = 12 \\rightarrow 144 \\div 12 = 12\\); \\(3 \\times 14 = 42 \\rightarrow 12 + 42 = 54 \\rightarrow 240 - 54 = 186 \\rightarrow 186 \\times 2 = 372\\).",
+        "detailed_explanation": "Step 1: Inner bracket: \\(18 - 6 = 12\\).\nStep 2: \\(144 \\div 12 = 12\\) and \\(3 \\times 14 = 42\\).\nStep 3: Curly bracket: \\(12 + 42 = 54\\).\nStep 4: Square bracket: \\(240 - 54 = 186\\).\nStep 5: \\(186 \\times 2 = 372\\)."
       },
       {
         "id": "q1_8",
@@ -420,17 +420,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Simplify:   (0.45 × 0.08 + 0.064) ÷ 0.025 = ?",
+        "question": "Simplify: \\[ \\frac{0.45 \\times 0.08 + 0.064}{0.025} = \\text{?} \\]",
         "options": [
-          "0.4",
           "2",
           "4",
+          "6",
           "10",
-          "40"
+          "42"
         ],
-        "correct_index": 2,
-        "shortcut_method": "0.45×0.08 = 0.036.  0.036 + 0.064 = 0.100.  Dividing by 0.025 is the same as multiplying by 40 → 0.1 × 40 = 4.",
-        "detailed_explanation": "Step 1: 0.45 × 0.08 = 0.036.\nStep 2: 0.036 + 0.064 = 0.100.\nStep 3: Shift decimals 3 places right: 100 ÷ 25 = 4."
+        "correct_index": 1,
+        "shortcut_method": "\\(0.45 \\times 0.08 = 0.036\\). Then \\(0.036 + 0.064 = 0.100\\). Dividing by \\(0.025\\) equals multiplying by \\(40\\): \\(0.1 \\times 40 = 4\\).",
+        "detailed_explanation": "Step 1: \\(0.45 \\times 0.08 = 0.036\\).\nStep 2: \\(0.036 + 0.064 = 0.100\\).\nStep 3: Multiply numerator and denominator by \\(1000\\): \\(\\frac{100}{25} = 4\\)."
       },
       {
         "id": "q1_9",
@@ -438,17 +438,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find ?:   (2⁶ × 5⁵) ÷ 10⁴ + (13² − 11²) = ?",
+        "question": "Find \\(?\\): \\[ \\frac{2^6 \\times 5^5}{10^4} + (13^2 - 11^2) = \\text{?} \\]",
         "options": [
-          "54",
+          "48",
+          "56",
           "62",
           "68",
-          "74",
-          "80"
+          "76"
         ],
-        "correct_index": 2,
-        "shortcut_method": "2⁶×5⁵ = 2×(2×5)⁵ = 2×10⁵.  Divide by 10⁴ → 20.  (13+11)(13−11) = 24×2 = 48.  20 + 48 = 68.",
-        "detailed_explanation": "Step 1: 2⁶ × 5⁵ = 64 × 3125 = 200,000 → 200,000 ÷ 10,000 = 20.\nStep 2: 13² − 11² = 169 − 121 = 48.\nStep 3: 20 + 48 = 68."
+        "correct_index": 3,
+        "shortcut_method": "Pair \\(2\\)s and \\(5\\)s: \\(2^6 \\times 5^5 = 2 \\times 10^5\\), so dividing by \\(10^4\\) gives \\(20\\). Also \\((13+11)(13-11) = 48\\). Sum \\(= 68\\).",
+        "detailed_explanation": "Step 1: \\(\\frac{2^6 \\times 5^5}{10^4} = \\frac{2 \\times (2 \\times 5)^5}{10^4} = \\frac{2 \\times 10^5}{10^4} = 20\\).\nStep 2: \\(13^2 - 11^2 = 169 - 121 = 48\\).\nStep 3: \\(20 + 48 = 68\\)."
       },
       {
         "id": "q1_10",
@@ -456,17 +456,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:   (24 × 26 + 1) ÷ √625 + ∛1331 = ?",
+        "question": "Simplify: \\[ \\frac{24 \\times 26 + 1}{\\sqrt{625}} + \\sqrt[3]{1331} = \\text{?} \\]",
         "options": [
-          "30",
-          "34",
+          "29",
+          "33",
           "36",
           "40",
           "45"
         ],
         "correct_index": 2,
-        "shortcut_method": "(25−1)(25+1)+1 = 25² = 625.  625 ÷ 25 = 25.  25 + 11 = 36.",
-        "detailed_explanation": "Step 1: 24 × 26 = 624 → 624 + 1 = 625.\nStep 2: √625 = 25 → 625 ÷ 25 = 25.\nStep 3: ∛1331 = 11 → 25 + 11 = 36."
+        "shortcut_method": "Recall \\((n-1)(n+1)+1 = n^2\\): \\(24 \\times 26 + 1 = 25^2 = 625\\). Dividing by \\(\\sqrt{625}=25\\) leaves \\(25\\). Then \\(25 + 11 = 36\\).",
+        "detailed_explanation": "Step 1: \\(24 \\times 26 + 1 = 624 + 1 = 625\\).\nStep 2: \\(\\sqrt{625} = 25 \\Rightarrow \\frac{625}{25} = 25\\).\nStep 3: \\(\\sqrt[3]{1331} = 11 \\Rightarrow 25 + 11 = 36\\)."
       },
       {
         "id": "q1_11",
@@ -474,17 +474,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Find positive ?:   ?² = (45% of 80% of 750) + 171",
+        "question": "Find positive \\(?\\): \\[ \\text{?}^2 = \\left(45\\%\\text{ of }80\\%\\text{ of }750\\right) + 171 \\]",
         "options": [
+          "12",
+          "14",
           "17",
           "19",
-          "21",
-          "23",
-          "26"
+          "21"
         ],
-        "correct_index": 2,
-        "shortcut_method": "80% of 750 = 600.  45% of 600 = 270.  270 + 171 = 441 → √441 = 21.",
-        "detailed_explanation": "Step 1: 80% of 750 = (4/5) × 750 = 600.\nStep 2: 45% of 600 = 0.45 × 600 = 270.\nStep 3: ?² = 270 + 171 = 441.\nStep 4: Positive square root of 441 is 21."
+        "correct_index": 4,
+        "shortcut_method": "\\(80\\%\\) of \\(750 = 600\\); \\(45\\%\\) of \\(600 = 270\\). Then \\(?^2 = 270 + 171 = 441 \\Rightarrow ? = \\sqrt{441} = 21\\).",
+        "detailed_explanation": "Step 1: \\(80\\%\\text{ of }750 = \\frac{4}{5} \\times 750 = 600\\).\nStep 2: \\(45\\%\\text{ of }600 = \\frac{9}{20} \\times 600 = 270\\).\nStep 3: \\(?^2 = 270 + 171 = 441 \\Rightarrow ? = 21\\)."
       },
       {
         "id": "q1_12",
@@ -492,17 +492,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Evaluate:   (14.28% of 343) + (27.27% of 484) − (41.67% of 192) = ?",
+        "question": "Evaluate: \\[ (14.28\\%\\text{ of }343) + (27.27\\%\\text{ of }484) - (41.67\\%\\text{ of }192) = \\text{?} \\]",
         "options": [
-          "90",
-          "98",
           "101",
-          "108",
-          "116"
+          "107",
+          "114",
+          "122",
+          "131"
         ],
-        "correct_index": 2,
-        "shortcut_method": "14.28%=1/7 → 49; 27.27%=3/11 → 3×44=132; 41.67%=5/12 → 5×16=80.  49 + 132 − 80 = 101.",
-        "detailed_explanation": "Step 1: Match standard fractions: 14.28% = 1/7, 27.27% = 3/11, 41.67% = 5/12.\nStep 2: 343 ÷ 7 = 49.\nStep 3: (3/11) × 484 = 3 × 44 = 132.\nStep 4: (5/12) × 192 = 5 × 16 = 80.\nStep 5: 49 + 132 − 80 = 101."
+        "correct_index": 0,
+        "shortcut_method": "\\(\\frac{1}{7}\\times 343 = 49\\); \\(\\frac{3}{11}\\times 484 = 132\\); \\(\\frac{5}{12}\\times 192 = 80\\). Finally \\(49 + 132 - 80 = 101\\).",
+        "detailed_explanation": "Step 1: Match standard fractions: \\(14.28\\% = \\frac{1}{7}\\), \\(27.27\\% = \\frac{3}{11}\\), \\(41.67\\% = \\frac{5}{12}\\).\nStep 2: \\(\\frac{343}{7} = 49\\); \\(\\frac{3}{11}\\times 484 = 132\\); \\(\\frac{5}{12}\\times 192 = 80\\).\nStep 3: \\(49 + 132 - 80 = 101\\)."
       },
       {
         "id": "q1_13",
@@ -510,17 +510,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Simplify:   (67³ + 33³) ÷ (67² − 67 × 33 + 33²) − √2304 ÷ 8 = ?",
+        "question": "Simplify: \\[ \\frac{67^3 + 33^3}{67^2 - 67 \\times 33 + 33^2} - \\frac{\\sqrt{2304}}{8} = \\text{?} \\]",
         "options": [
           "84",
           "90",
           "94",
           "100",
-          "106"
+          "108"
         ],
         "correct_index": 2,
-        "shortcut_method": "(a³+b³)/(a²−ab+b²) = a + b = 67 + 33 = 100.  √2304 = 48 → 48 ÷ 8 = 6.  100 − 6 = 94.",
-        "detailed_explanation": "Step 1: Apply identity a³ + b³ = (a + b)(a² − ab + b²). Dividing cancels the quadratic part, leaving 67 + 33 = 100.\nStep 2: √2304 = 48 (48² = 2304).\nStep 3: 48 ÷ 8 = 6.\nStep 4: 100 − 6 = 94."
+        "shortcut_method": "Cube identity \\(\\frac{a^3 + b^3}{a^2 - ab + b^2} = a + b = 67 + 33 = 100\\). Also \\(\\sqrt{2304} = 48 \\Rightarrow \\frac{48}{8} = 6\\). Result \\(= 94\\).",
+        "detailed_explanation": "Step 1: Apply \\(a^3 + b^3 = (a+b)(a^2 - ab + b^2)\\); dividing cancels the denominator, leaving \\(67 + 33 = 100\\).\nStep 2: \\(\\sqrt{2304} = 48 \\Rightarrow \\frac{48}{8} = 6\\).\nStep 3: \\(100 - 6 = 94\\)."
       },
       {
         "id": "q1_14",
@@ -528,17 +528,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Find the value of:   √[58 + √{28 + √64}] × 1 = ?",
+        "question": "Find the exact value: \\[ \\sqrt{58 + \\sqrt{28 + \\sqrt{64}}} = \\text{?} \\]",
         "options": [
           "6",
-          "7",
           "8",
           "10",
-          "12"
+          "12",
+          "15"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Peel from right to left: √64 = 8 → 28+8 = 36 → √36 = 6 → 58+6 = 64 → √64 = 8.",
-        "detailed_explanation": "Step 1: Innermost root: √64 = 8.\nStep 2: Middle root: √(28 + 8) = √36 = 6.\nStep 3: Outer root: √(58 + 6) = √64 = 8."
+        "correct_index": 1,
+        "shortcut_method": "Peel right to left: \\(\\sqrt{64} = 8 \\rightarrow \\sqrt{28+8} = \\sqrt{36} = 6 \\rightarrow \\sqrt{58+6} = \\sqrt{64} = 8\\).",
+        "detailed_explanation": "Step 1: Innermost root: \\(\\sqrt{64} = 8\\).\nStep 2: Middle root: \\(\\sqrt{28 + 8} = \\sqrt{36} = 6\\).\nStep 3: Outer root: \\(\\sqrt{58 + 6} = \\sqrt{64} = 8\\)."
       },
       {
         "id": "q1_15",
@@ -546,17 +546,17 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Simplify:   480 ÷ 16 × 5 − 40% of 175 + 13 = ?",
+        "question": "Simplify: \\[ 480 \\div 16 \\times 5 - (40\\%\\text{ of }175) + 13 = \\text{?} \\]",
         "options": [
-          "76",
-          "87",
+          "73",
+          "81",
+          "88",
           "93",
-          "100",
-          "108"
+          "102"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Never do 16×5 first! (480 ÷ 16) × 5 = 30 × 5 = 150.  40% of 175 = 70.  150 − 70 + 13 = 93.",
-        "detailed_explanation": "Step 1: Evaluate ÷ and × strictly left to right: 480 ÷ 16 = 30 → 30 × 5 = 150.\nStep 2: 40% of 175 = (2/5) × 175 = 70.\nStep 3: 150 − 70 + 13 = 93."
+        "correct_index": 3,
+        "shortcut_method": "Never multiply \\(16 \\times 5\\) first! \\((480 \\div 16) \\times 5 = 30 \\times 5 = 150\\). Also \\(40\\%\\) of \\(175 = 70\\). Then \\(150 - 70 + 13 = 93\\).",
+        "detailed_explanation": "Step 1: Evaluate \\(\\div\\) and \\(\\times\\) left to right: \\(480 \\div 16 = 30 \\Rightarrow 30 \\times 5 = 150\\).\nStep 2: \\(40\\%\\text{ of }175 = \\frac{2}{5} \\times 175 = 70\\).\nStep 3: \\(150 - 70 + 13 = 93\\)."
       }
     ]
   },
@@ -579,7 +579,7 @@
         ],
         "correct_index": 4,
         "shortcut_method": "Chain both to E: G > B > C = D > E (✓) and A ≥ B > C = D > E (✓). Both pass!",
-        "detailed_explanation": "Bridge at common symbols B and D: G > B > D > E gives G > E (true). A ≥ B > D > E gives A > E (strict '>' wins). Both I and II follow."
+        "detailed_explanation": "Bridge at B and D: G > B > D > E gives G > E (true), and A ≥ B > D > E gives A > E (strict '>' wins). Both I and II follow."
       },
       {
         "id": "r1_2",
@@ -587,7 +587,7 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Statements: P ≤ Q < R = S;  T ≥ S > U;  V = Q\nConclusions:\nI. T > V\nII. R > U",
+        "question": "Statements: P ≤ Q < R = S;  T ≥ S > U;  V = Q\nConclusions:\nI. Q > U\nII. T > V",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -595,9 +595,9 @@
           "Neither follows",
           "Both follow"
         ],
-        "correct_index": 4,
-        "shortcut_method": "T ≥ S = R > Q = V → T > V (✓).  R = S > U → R > U (✓).",
-        "detailed_explanation": "I: T ≥ S = R > Q = V yields strict T > V. II: R = S > U directly yields R > U. Both I and II follow."
+        "correct_index": 1,
+        "shortcut_method": "Q → U hits '<' then '>' clash → I is FALSE.  T ≥ S = R > Q = V → T > V (II ✓). Only II!",
+        "detailed_explanation": "Conclusion I: Q < R = S > U has conflicting signs around S, so Q vs U is indeterminate (false). Conclusion II: T ≥ S = R > Q = V gives strict T > V (true). Only II follows."
       },
       {
         "id": "r1_3",
@@ -615,7 +615,7 @@
         ],
         "correct_index": 2,
         "shortcut_method": "Exact chain is M ≥ P, splitting into M > P OR M = P. Both individually uncertain → Either I or II!",
-        "detailed_explanation": "Combining M ≥ N = O ≥ P gives M ≥ P. Neither strict M > P nor M = P is guaranteed alone, yet together they exhaust all valid cases → Either I or II follows."
+        "detailed_explanation": "Combining M ≥ N = O ≥ P yields M ≥ P. Neither strict M > P nor M = P is guaranteed alone, yet one MUST hold → Either I or II follows."
       },
       {
         "id": "r1_4",
@@ -632,7 +632,7 @@
           "Both follow"
         ],
         "correct_index": 0,
-        "shortcut_method": "K > L ≥ M > N → K > N (✓).  O ≥ M ≤ L = P clashes at M → FALSE.",
+        "shortcut_method": "K > L ≥ M > N → K > N (I ✓).  O ≥ M ≤ L = P clashes at M → II is FALSE.",
         "detailed_explanation": "I: K > L ≥ M > N establishes strict K > N. II: Around M we have O ≥ M and M ≤ P (opposite directions), so O vs P is indeterminate. Only I follows."
       },
       {
@@ -640,8 +640,8 @@
         "syllabus_ref": "RE-U1.1",
         "origin": "new",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "Statements: X < Y ≤ Z;  Z < W = V;  U ≥ W\nConclusions:\nI. U > X\nII. V > Y",
+        "difficulty": "hard",
+        "question": "Statements: X < Y ≤ Z;  W > Z;  V < Y\nConclusions:\nI. W < V\nII. Z > W",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -649,9 +649,9 @@
           "Neither follows",
           "Both follow"
         ],
-        "correct_index": 4,
-        "shortcut_method": "Full chain: X < Y ≤ Z < W = V and W ≤ U → U > X (✓) and V > Y (✓).",
-        "detailed_explanation": "I: X < Y ≤ Z < W ≤ U gives U > X. II: Y ≤ Z < W = V gives V > Y. Both I and II follow."
+        "correct_index": 3,
+        "shortcut_method": "Chain gives V < Y ≤ Z < W, so W > V (I is FALSE!) and Z < W (II is FALSE!). Neither follows.",
+        "detailed_explanation": "Merging everything gives V < Y ≤ Z < W. Thus W > V (making I false) and Z < W (making II false). Neither I nor II follows."
       },
       {
         "id": "r1_6",
@@ -668,8 +668,8 @@
           "Both follow"
         ],
         "correct_index": 2,
-        "shortcut_method": "Since I = D, both conclusions compare D & H! Opposite signs → all 3 cases possible; I gives '>' and II gives '≤' → Either I or II!",
-        "detailed_explanation": "Substituting I = D turns Conclusion I into D > H. Between D and H the chain reverses direction (D > F < H), so >, <, and = are all possible. Together I (>) and II (≤) cover all three → Either I or II follows."
+        "shortcut_method": "Since I = D, both compare D & H! Opposite signs → all 3 cases possible; I gives '>' and II gives '≤' → Either I or II!",
+        "detailed_explanation": "Substituting I = D turns I into D > H. Between D and H the chain reverses (D > F < H), allowing >, <, or =. Together I (>) and II (≤) cover all three → Either I or II follows."
       },
       {
         "id": "r1_7",
@@ -677,7 +677,7 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statements: R = S ≥ T > U ≤ V;  W < T\nConclusions:\nI. R > W\nII. S ≥ V",
+        "question": "Statements: R = S ≥ T > U ≤ V;  W < T\nConclusions:\nI. S ≥ V\nII. R > W",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -685,9 +685,9 @@
           "Neither follows",
           "Both follow"
         ],
-        "correct_index": 0,
-        "shortcut_method": "R = S ≥ T > W → R > W (✓).  S → V hits '>' then '≤' clash → FALSE.",
-        "detailed_explanation": "I: R = S ≥ T > W gives strict R > W. II: Between S and V, the signs reverse (> U ≤), leaving no definite link. Only I follows."
+        "correct_index": 1,
+        "shortcut_method": "S → V hits '>' then '≤' clash → I is FALSE.  R = S ≥ T > W → R > W (II ✓). Only II!",
+        "detailed_explanation": "I: S ≥ T > U ≤ V contains opposite inequality symbols, so S vs V is uncertain (false). II: R = S ≥ T > W gives strict R > W (true). Only II follows."
       },
       {
         "id": "r1_8",
@@ -704,8 +704,8 @@
           "Both follow"
         ],
         "correct_index": 0,
-        "shortcut_method": "E ≥ D > C = B ≥ A → E > A (✓).  G ≥ B = C < D > F clashes → FALSE.",
-        "detailed_explanation": "I: Merged chain E ≥ D > C = B ≥ A yields strict E > A. II: G and F lie across opposite signs (C < D > F). Only I follows."
+        "shortcut_method": "E ≥ D > C = B ≥ A → E > A (I ✓).  G ≥ B = C < D > F clashes at D → II is FALSE.",
+        "detailed_explanation": "I: Merged chain E ≥ D > C = B ≥ A yields strict E > A. II: G and F sit across opposite signs (C < D > F). Only I follows."
       },
       {
         "id": "r1_9",
@@ -741,7 +741,7 @@
         ],
         "correct_index": 3,
         "shortcut_method": "Classic trap! Between P and T (= U), all 3 signs (>, <, =) are possible — '=' is MISSING! So NOT Either-or → Neither follows!",
-        "detailed_explanation": "Since U = T, both conclusions test P vs T. Opposite signs between P and T allow P > T, P < T, OR P = T. Because '=' is omitted, complementary pairing fails → Neither follows."
+        "detailed_explanation": "Since U = T, both conclusions compare P and T. Conflicting signs allow P > T, P < T, or P = T. Because '=' is missing, complementary pairing fails → Neither follows."
       },
       {
         "id": "r1_11",
@@ -759,7 +759,7 @@
         ],
         "correct_index": 4,
         "shortcut_method": "Y > W ≥ X ≥ Z → Y > Z (✓) and W ≥ Z (✓).",
-        "detailed_explanation": "I: Y > W ≥ X ≥ Z contains a strict '>' so Y > Z holds. II: W ≥ X ≥ Z reduces to W ≥ Z. Both I and II follow."
+        "detailed_explanation": "I: Y > W ≥ X ≥ Z contains a strict '>' so Y > Z holds. II: W ≥ X ≥ Z simplifies to W ≥ Z. Both I and II follow."
       },
       {
         "id": "r1_12",
@@ -767,7 +767,7 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Statements: G ≤ H < I;  J ≥ I;  K < G;  L = J\nConclusions:\nI. L > K\nII. H > K",
+        "question": "Statements: G ≤ H < I;  J ≥ I;  K < G;  L = J\nConclusions:\nI. H > J\nII. L > K",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -775,9 +775,9 @@
           "Neither follows",
           "Both follow"
         ],
-        "correct_index": 4,
-        "shortcut_method": "Single line: K < G ≤ H < I ≤ J = L!  So L > K (✓) and H > K (✓).",
-        "detailed_explanation": "Merging everything produces K < G ≤ H < I ≤ J = L. Both L > K and H > K are strictly true. Both I and II follow."
+        "correct_index": 1,
+        "shortcut_method": "Single line: K < G ≤ H < I ≤ J = L!  So H < J (I is FALSE) and L > K (II ✓). Only II!",
+        "detailed_explanation": "Merging everything gives K < G ≤ H < I ≤ J = L. Conclusion I (H > J) contradicts H < J (false), while Conclusion II (L > K) is definitely true. Only II follows."
       },
       {
         "id": "r1_13",
@@ -785,7 +785,7 @@
         "origin": "new",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Which symbol MUST replace '?' in  A ≥ B ? C = D > E  so that  'A > D' is definitely TRUE and 'B > E' is also definitely TRUE?",
+        "question": "Which symbol MUST replace '?' in  A ≥ B ? C = D > E  so that  'A > D' and 'B > E' are BOTH definitely TRUE?",
         "options": [
           "=",
           "≤",
@@ -795,7 +795,7 @@
         ],
         "correct_index": 3,
         "shortcut_method": "Only '>' forces strict A > D while keeping B > C = D > E valid!",
-        "detailed_explanation": "Between A and D the existing signs are '≥' and '='. Replacing '?' with '=' or '≥' yields only A ≥ D (not strict A > D). Replacing with '<' or '≤' breaks direction. Only '>' satisfies both conditions."
+        "detailed_explanation": "Between A and D the existing signs are '≥' and '='. Replacing '?' with '=' or '≥' yields only A ≥ D (not strict A > D). Replacing with '<' or '≤' breaks direction. Only '>' satisfies both."
       },
       {
         "id": "r1_14",
@@ -812,8 +812,8 @@
           "Both follow"
         ],
         "correct_index": 0,
-        "shortcut_method": "C ≥ D > G → C > G (✓).  Trap on II: actual relation is strict D > F, so 'D ≥ F' is NOT definitely true in exam convention!",
-        "detailed_explanation": "I: Substituting G = E gives C ≥ D > G, hence C > G holds. II: D > E = F proves strict D > F, which rules out equality — therefore 'D ≥ F' is rejected as false. Only I follows."
+        "shortcut_method": "C ≥ D > G → C > G (I ✓).  Trap on II: actual relation is strict D > F, so 'D ≥ F' is NOT definitely true in exam convention!",
+        "detailed_explanation": "I: Substituting G = E gives C ≥ D > G → C > G (true). II: D > E = F proves strict D > F, ruling out equality — so 'D ≥ F' is rejected (false). Only I follows."
       },
       {
         "id": "r1_15",
@@ -831,7 +831,7 @@
         ],
         "correct_index": 2,
         "shortcut_method": "Since X = S, chain gives W ≥ S — splits cleanly into W = S OR W > S → Either I or II!",
-        "detailed_explanation": "Substituting X = S makes Conclusion I identical to W = S. Merging statements gives S ≤ T = U ≤ V ≤ W (i.e. W ≥ S), so either W = S or W > S must hold. Either I or II follows."
+        "detailed_explanation": "Substituting X = S makes Conclusion I identical to W = S. Merging gives S ≤ T = U ≤ V ≤ W (i.e. W ≥ S), so either W = S or W > S must hold. Either I or II follows."
       }
     ]
   },

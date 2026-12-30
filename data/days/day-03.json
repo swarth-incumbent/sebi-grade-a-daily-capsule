@@ -12,17 +12,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "Evaluate using exact fraction equivalents:   (15.38% of 507) + (26.67% of 405) − (17.65% of 289) = ?",
+        "question": "Evaluate using exact fraction equivalents: \\[ (15.38\\%\\text{ of }507) + (26.67\\%\\text{ of }405) - (17.65\\%\\text{ of }289) = \\text{?} \\]",
         "options": [
+          "105",
+          "114",
           "120",
           "129",
-          "135",
-          "144",
-          "153"
+          "135"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Recall the 1/13, 1/15, 1/17 table: 15.38% = 2/13 (→ 2×39 = 78); 26.67% = 4/15 (→ 4×27 = 108); 17.65% = 3/17 (→ 3×17 = 51).  78 + 108 − 51 = 135.",
-        "detailed_explanation": "Step 1: Identify exact fraction values: 1/13 ≈ 7.69% so 15.38% = 2/13; 1/15 ≈ 6.67% so 26.67% = 4/15; 1/17 ≈ 5.88% so 17.65% = 3/17.\nStep 2: (2/13) × 507 = 2 × 39 = 78.\nStep 3: (4/15) × 405 = 4 × 27 = 108.\nStep 4: (3/17) × 289 = 3 × 17 = 51.\nStep 5: 78 + 108 − 51 = 186 − 51 = 135."
+        "correct_index": 4,
+        "shortcut_method": "Recall \\(\\frac{1}{13}, \\frac{1}{15}, \\frac{1}{17}\\): \\(\\frac{2}{13}\\times 507 = 78\\); \\(\\frac{4}{15}\\times 405 = 108\\); \\(\\frac{3}{17}\\times 289 = 51\\). Then \\(78 + 108 - 51 = 135\\).",
+        "detailed_explanation": "Step 1: Match exact fractions: \\(15.38\\% = \\frac{2}{13}\\), \\(26.67\\% = \\frac{4}{15}\\), \\(17.65\\% = \\frac{3}{17}\\).\nStep 2: \\(\\frac{2}{13}\\times 507 = 78\\); \\(\\frac{4}{15}\\times 405 = 108\\); \\(\\frac{3}{17}\\times 289 = 51\\).\nStep 3: \\(78 + 108 - 51 = 135\\)."
       },
       {
         "id": "q3_2",
@@ -30,17 +30,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Find ?:   (116.67% of 480) + (83.33% of 420) − (112.5% of 240) = ?",
+        "question": "Find \\(?\\): \\[ (116.67\\%\\text{ of }480) + (83.33\\%\\text{ of }420) - (112.5\\%\\text{ of }240) = \\text{?} \\]",
         "options": [
-          "600",
-          "625",
           "640",
-          "660",
-          "685"
+          "655",
+          "675",
+          "700",
+          "730"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Split around 100%: (1 + 1/6)×480 = 560; (1 − 1/6)×420 = 350; (1 + 1/8)×240 = 270.  560 + 350 − 270 = 640.",
-        "detailed_explanation": "Step 1: Break percentages around 100% (which equals 1): 116.67% = 100% + 16.67% = 1 + 1/6 = 7/6.\nStep 2: 83.33% = 100% − 16.67% = 1 − 1/6 = 5/6.\nStep 3: 112.5% = 100% + 12.5% = 1 + 1/8 = 9/8.\nStep 4: Calculate: (7/6)×480 = 560; (5/6)×420 = 350; (9/8)×240 = 270.\nStep 5: 560 + 350 − 270 = 910 − 270 = 640."
+        "correct_index": 0,
+        "shortcut_method": "Split around \\(100\\%\\): \\((1+\\frac{1}{6})\\times 480 = 560\\); \\((1-\\frac{1}{6})\\times 420 = 350\\); \\((1+\\frac{1}{8})\\times 240 = 270\\). Result \\(= 640\\).",
+        "detailed_explanation": "Step 1: Convert: \\(116.67\\% = \\frac{7}{6}\\), \\(83.33\\% = \\frac{5}{6}\\), \\(112.5\\% = \\frac{9}{8}\\).\nStep 2: \\(\\frac{7}{6}\\times 480 = 560\\); \\(\\frac{5}{6}\\times 420 = 350\\); \\(\\frac{9}{8}\\times 240 = 270\\).\nStep 3: \\(560 + 350 - 270 = 640\\)."
       },
       {
         "id": "q3_3",
@@ -48,17 +48,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "Calculate mentally using percentage-swap:   (64% of 250) + (36% of 750) − (88% of 125) = ?",
+        "question": "Calculate mentally using percentage-swap: \\[ (64\\%\\text{ of }250) + (36\\%\\text{ of }750) - (88\\%\\text{ of }125) = \\text{?} \\]",
         "options": [
-          "290",
+          "274",
+          "292",
           "308",
           "320",
-          "336",
-          "356"
+          "340"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Flip every pair (a% of b = b% of a): 2.5 × 64 = 160; 7.5 × 36 = 270; 1.25 × 88 = 110.  160 + 270 − 110 = 320.",
-        "detailed_explanation": "Step 1: Swap percentage and number whenever the second number is a clean multiple of 25 or 125.\nStep 2: 64% of 250 = 250% of 64 = (5/2) × 64 = 160.\nStep 3: 36% of 750 = 750% of 36 = (15/2) × 36 = 270.\nStep 4: 88% of 125 = 125% of 88 = (5/4) × 88 = 110.\nStep 5: 160 + 270 − 110 = 320."
+        "correct_index": 3,
+        "shortcut_method": "Flip each pair (\\(a\\%\\text{ of }b = b\\%\\text{ of }a\\)): \\(2.5\\times 64 = 160\\); \\(7.5\\times 36 = 270\\); \\(1.25\\times 88 = 110\\). Result \\(= 320\\).",
+        "detailed_explanation": "Step 1: Swap percentage and base: \\(64\\%\\text{ of }250 = \\frac{5}{2}\\times 64 = 160\\).\nStep 2: \\(36\\%\\text{ of }750 = \\frac{15}{2}\\times 36 = 270\\); \\(88\\%\\text{ of }125 = \\frac{5}{4}\\times 88 = 110\\).\nStep 3: \\(160 + 270 - 110 = 320\\)."
       },
       {
         "id": "q3_4",
@@ -66,17 +66,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Find ?:   (63.63% of 242) + (55.55% of 279) = ? + (58.33% of 192)",
+        "question": "Find \\(?\\): \\[ (63.63\\%\\text{ of }242) + (55.55\\%\\text{ of }279) = \\text{?} + (58.33\\%\\text{ of }192) \\]",
         "options": [
-          "180",
           "190",
           "197",
           "205",
-          "216"
+          "215",
+          "227"
         ],
-        "correct_index": 2,
-        "shortcut_method": "7/11 × 242 = 154; 5/9 × 279 = 155; 7/12 × 192 = 112.  ? = 154 + 155 − 112 = 197.",
-        "detailed_explanation": "Step 1: Recall exact multiples: 9.09% = 1/11 so 63.63% = 7/11; 11.11% = 1/9 so 55.55% = 5/9; 8.33% = 1/12 so 58.33% = 7/12.\nStep 2: (7/11) × 242 = 7 × 22 = 154.\nStep 3: (5/9) × 279 = 5 × 31 = 155.\nStep 4: (7/12) × 192 = 7 × 16 = 112.\nStep 5: ? = 154 + 155 − 112 = 309 − 112 = 197."
+        "correct_index": 1,
+        "shortcut_method": "\\(\\frac{7}{11}\\times 242 = 154\\); \\(\\frac{5}{9}\\times 279 = 155\\); \\(\\frac{7}{12}\\times 192 = 112\\). Thus \\(? = 154 + 155 - 112 = 197\\).",
+        "detailed_explanation": "Step 1: Exact fractions: \\(63.63\\% = \\frac{7}{11}\\), \\(55.55\\% = \\frac{5}{9}\\), \\(58.33\\% = \\frac{7}{12}\\).\nStep 2: \\(154 + 155 = 309\\); subtract \\(112 \\Rightarrow ? = 197\\)."
       },
       {
         "id": "q3_5",
@@ -84,17 +84,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "Calculate using split-and-add:   (52.5% of 680) + (47.5% of 520) = ?",
+        "question": "Calculate using split-and-add: \\[ (52.5\\%\\text{ of }680) + (47.5\\%\\text{ of }520) = \\text{?} \\]",
         "options": [
-          "580",
+          "586",
           "596",
           "604",
-          "614",
-          "626"
+          "616",
+          "630"
         ],
         "correct_index": 2,
-        "shortcut_method": "Split around 50%: (340 + 2.5% of 680) + (260 − 2.5% of 520) = 600 + 2.5% of (680 − 520) = 600 + 2.5% of 160 = 604.",
-        "detailed_explanation": "Step 1: Write 52.5% = 50% + 2.5% and 47.5% = 50% − 2.5%.\nStep 2: 50% parts: 0.5×680 + 0.5×520 = 340 + 260 = 600.\nStep 3: Remaining 2.5% (= 1/40) parts: (1/40)×(680 − 520) = 160 ÷ 40 = 4.\nStep 4: Total = 600 + 4 = 604."
+        "shortcut_method": "Split around \\(50\\%\\): \\(340 + 260 + 2.5\\%\\text{ of }(680 - 520) = 600 + \\frac{160}{40} = 604\\).",
+        "detailed_explanation": "Step 1: Write \\(52.5\\% = 50\\% + 2.5\\%\\) and \\(47.5\\% = 50\\% - 2.5\\%\\).\nStep 2: \\(50\\%\\) parts sum to \\(340 + 260 = 600\\).\nStep 3: Remaining \\(2.5\\% = \\frac{1}{40}\\) of \\((680 - 520) = \\frac{160}{40} = 4 \\Rightarrow 604\\)."
       },
       {
         "id": "q3_6",
@@ -102,17 +102,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Evaluate:   (21.42% of 280) + (11.11% of 324) + (15.79% of 380) = ?",
+        "question": "Evaluate: \\[ (21.42\\%\\text{ of }280) + (11.11\\%\\text{ of }324) + (15.79\\%\\text{ of }380) = \\text{?} \\]",
         "options": [
-          "140",
-          "150",
           "156",
-          "164",
-          "174"
+          "162",
+          "170",
+          "180",
+          "192"
         ],
-        "correct_index": 2,
-        "shortcut_method": "7.14%=1/14 → 21.42%=3/14 (×280 = 60); 11.11%=1/9 (×324 = 36); 5.26%=1/19 → 15.79%=3/19 (×380 = 60).  60+36+60 = 156.",
-        "detailed_explanation": "Step 1: Match each percentage to its exact fraction: 21.42% = 3 × 7.14% = 3/14; 11.11% = 1/9; 15.79% = 3 × 5.26% = 3/19.\nStep 2: (3/14) × 280 = 3 × 20 = 60.\nStep 3: (1/9) × 324 = 36.\nStep 4: (3/19) × 380 = 3 × 20 = 60.\nStep 5: 60 + 36 + 60 = 156."
+        "correct_index": 0,
+        "shortcut_method": "\\(\\frac{3}{14}\\times 280 = 60\\); \\(\\frac{1}{9}\\times 324 = 36\\); \\(\\frac{3}{19}\\times 380 = 60\\). Sum \\(= 156\\).",
+        "detailed_explanation": "Step 1: \\(21.42\\% = \\frac{3}{14}\\), \\(11.11\\% = \\frac{1}{9}\\), \\(15.79\\% = \\frac{3}{19}\\).\nStep 2: \\(60 + 36 + 60 = 156\\)."
       },
       {
         "id": "q3_7",
@@ -120,17 +120,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "A fund's unit value rises by 14.28%, then increases by 25%, and finally falls by 20%. What is the net percentage change from the original value?",
+        "question": "A fund's unit value rises by \\(14.28\\%\\), then increases by \\(25\\%\\), and finally falls by \\(20\\%\\). What is the net percentage change from the original value?",
         "options": [
+          "No change (0%)",
           "10% increase",
-          "14.28% increase",
           "16.67% increase",
           "19.28% increase",
-          "No change (0%)"
+          "14.28% increase"
         ],
-        "correct_index": 1,
-        "shortcut_method": "Multiply ratios: (8/7) × (5/4) × (4/5). The 5/4 and 4/5 cancel completely! Left with 8/7 → +1/7 = +14.28% increase.",
-        "detailed_explanation": "Step 1: Convert changes to multipliers: +14.28% (+1/7) → 8/7; +25% (+1/4) → 5/4; −20% (−1/5) → 4/5.\nStep 2: Multiply together: (8/7) × (5/4) × (4/5) = 8/7.\nStep 3: Note the common trap: +25% followed by −20% cancels EXACTLY back to 1 (NOT +5%!).\nStep 4: Net change = 8/7 − 1 = +1/7 ≈ 14.28% increase."
+        "correct_index": 4,
+        "shortcut_method": "Multiply ratios: \\(\\frac{8}{7} \\times \\frac{5}{4} \\times \\frac{4}{5} = \\frac{8}{7}\\) (since \\(+25\\%\\) and \\(-20\\%\\) cancel!). Net change \\(= +\\frac{1}{7} \\approx +14.28\\%\\).",
+        "detailed_explanation": "Step 1: Multipliers: \\(+14.28\\% \\rightarrow \\frac{8}{7}\\); \\(+25\\% \\rightarrow \\frac{5}{4}\\); \\(-20\\% \\rightarrow \\frac{4}{5}\\).\nStep 2: Product \\(= \\frac{8}{7} \\times \\frac{5}{4} \\times \\frac{4}{5} = \\frac{8}{7}\\).\nStep 3: Net change \\(= \\frac{8}{7} - 1 = +\\frac{1}{7} \\approx 14.28\\%\\text{ increase}\\)."
       },
       {
         "id": "q3_8",
@@ -138,17 +138,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "If Company A's revenue is 28.57% MORE than Company B's revenue, by what percentage is Company B's revenue LESS than Company A's revenue?",
+        "question": "If Company A's revenue is \\(28.57\\%\\) MORE than Company B's revenue, by what percentage is Company B's revenue LESS than Company A's revenue?",
         "options": [
+          "18.18%",
           "20.00%",
           "22.22%",
           "25.00%",
-          "28.57%",
-          "18.18%"
+          "28.57%"
         ],
-        "correct_index": 1,
-        "shortcut_method": "One-line fraction rule: +a/b shifts to −a/(a+b).  +28.57% = +2/7 → −2/(2+7) = −2/9 = 22.22% less!",
-        "detailed_explanation": "Step 1: 28.57% = 2/7. So if B = 7 units, A = 7 + 2 = 9 units.\nStep 2: Difference = 9 − 7 = 2 units.\nStep 3: Percentage B is less than A (base is now A = 9) = (2/9) × 100 = 22.22%."
+        "correct_index": 2,
+        "shortcut_method": "One-line rule: \\(+\\frac{a}{b}\\) shifts to \\(-\\frac{a}{a+b}\\). Here \\(+\\frac{2}{7} \\rightarrow -\\frac{2}{9} = 22.22\\%\\) less!",
+        "detailed_explanation": "Step 1: \\(28.57\\% = \\frac{2}{7}\\). If \\(B = 7\\), then \\(A = 7 + 2 = 9\\).\nStep 2: Percentage less than \\(A\\) \\(= \\frac{9 - 7}{9}\\times 100 = \\frac{2}{9}\\times 100 = 22.22\\%\\)."
       },
       {
         "id": "q3_9",
@@ -156,17 +156,17 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Find ?:   √? = (31.25% of 256) − (35% of 180)",
+        "question": "Find \\(?\\): \\[ \\sqrt{\\text{?}} = (31.25\\%\\text{ of }256) - (35\\%\\text{ of }180) \\]",
         "options": [
-          "225",
           "256",
           "289",
           "324",
-          "361"
+          "361",
+          "400"
         ],
-        "correct_index": 2,
-        "shortcut_method": "6.25%=1/16 → 31.25%=5/16 (×256 = 80).  35%=7/20 (×180 = 63).  √? = 80 − 63 = 17 → ? = 17² = 289.",
-        "detailed_explanation": "Step 1: 31.25% = 5 × 6.25% = 5/16, and 35% = 7/20.\nStep 2: (5/16) × 256 = 5 × 16 = 80.\nStep 3: (7/20) × 180 = 7 × 9 = 63.\nStep 4: √? = 80 − 63 = 17 → squaring both sides gives ? = 289."
+        "correct_index": 1,
+        "shortcut_method": "\\(\\frac{5}{16}\\times 256 = 80\\); \\(\\frac{7}{20}\\times 180 = 63\\). Thus \\(\\sqrt{?} = 17 \\Rightarrow ? = 17^2 = 289\\).",
+        "detailed_explanation": "Step 1: \\(31.25\\% = \\frac{5}{16} \\Rightarrow \\frac{5}{16}\\times 256 = 80\\).\nStep 2: \\(35\\% = \\frac{7}{20} \\Rightarrow \\frac{7}{20}\\times 180 = 63\\).\nStep 3: \\(\\sqrt{?} = 80 - 63 = 17 \\Rightarrow ? = 289\\)."
       },
       {
         "id": "q3_10",
@@ -174,17 +174,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Simplify:   (83³ − 37³) ÷ (83² + 83 × 37 + 37²) + √1936 = ?",
+        "question": "Simplify: \\[ \\frac{83^3 - 37^3}{83^2 + 83 \\times 37 + 37^2} + \\sqrt{1936} = \\text{?} \\]",
         "options": [
+          "68",
           "76",
           "84",
           "90",
-          "98",
-          "106"
+          "100"
         ],
-        "correct_index": 2,
-        "shortcut_method": "(a³−b³)/(a²+ab+b²) = a − b = 83 − 37 = 46.  √1936 = 44 (44²=1936).  46 + 44 = 90.",
-        "detailed_explanation": "Step 1: Use identity a³ − b³ = (a − b)(a² + ab + b²). Dividing cancels the quadratic part, leaving 83 − 37 = 46.\nStep 2: √1936 = 44.\nStep 3: 46 + 44 = 90."
+        "correct_index": 3,
+        "shortcut_method": "Cube identity \\(\\frac{a^3 - b^3}{a^2 + ab + b^2} = a - b = 83 - 37 = 46\\). Also \\(\\sqrt{1936} = 44\\). Sum \\(= 90\\).",
+        "detailed_explanation": "Step 1: \\(a^3 - b^3 = (a - b)(a^2 + ab + b^2)\\); dividing leaves \\(83 - 37 = 46\\).\nStep 2: \\(\\sqrt{1936} = 44 \\Rightarrow 46 + 44 = 90\\)."
       },
       {
         "id": "q3_11",
@@ -192,17 +192,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Solve for x:   5^(2x − 1) ÷ 25 = 125²",
+        "question": "Solve for \\(x\\): \\[ 5^{2x - 1} \\div 25 = 125^2 \\]",
         "options": [
-          "3",
+          "3.5",
           "4",
           "4.5",
           "5",
           "6"
         ],
         "correct_index": 2,
-        "shortcut_method": "Base 5 everywhere: (2x − 1) − 2 = 3 × 2 → 2x − 3 = 6 → 2x = 9 → x = 4.5.",
-        "detailed_explanation": "Step 1: Rewrite with base 5: 25 = 5² and 125 = 5³.\nStep 2: Left side becomes 5^(2x−1−2) = 5^(2x−3).\nStep 3: Right side becomes (5³)² = 5⁶.\nStep 4: Equate powers: 2x − 3 = 6 → 2x = 9 → x = 4.5."
+        "shortcut_method": "Base \\(5\\): \\((2x - 1) - 2 = 3 \\times 2 \\Rightarrow 2x - 3 = 6 \\Rightarrow x = 4.5\\).",
+        "detailed_explanation": "Step 1: \\(25 = 5^2\\) and \\(125 = 5^3\\).\nStep 2: Left side \\(= 5^{2x - 3}\\); right side \\(= (5^3)^2 = 5^6\\).\nStep 3: \\(2x - 3 = 6 \\Rightarrow 2x = 9 \\Rightarrow x = 4.5\\)."
       },
       {
         "id": "q3_12",
@@ -210,17 +210,17 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "moderate",
-        "question": "Find ?:   [4⅓ − 1¾ + 1⁵⁄₁₂] × 12 − 21 = ?",
+        "question": "Find \\(?\\): \\[ \\left(4\\frac{1}{3} - 1\\frac{3}{4} + 1\\frac{5}{12}\\right) \\times 12 - 21 = \\text{?} \\]",
         "options": [
-          "18",
-          "24",
           "27",
-          "32",
-          "39"
+          "30",
+          "35",
+          "41",
+          "48"
         ],
-        "correct_index": 2,
-        "shortcut_method": "Multiply 12 inside first! (13×4) − (7×3) + 17 − 21 = 52 − 21 + 17 − 21 = 69 − 42 = 27.",
-        "detailed_explanation": "Step 1: Convert mixed fractions to improper form: 13/3 − 7/4 + 17/12.\nStep 2: Common denominator 12: (52 − 21 + 17)/12 = 48/12 = 4.\nStep 3: Multiply by 12 → 4 × 12 = 48.\nStep 4: 48 − 21 = 27."
+        "correct_index": 0,
+        "shortcut_method": "Multiply \\(12\\) inside: \\((13\\times 4) - (7\\times 3) + 17 - 21 = 52 - 21 + 17 - 21 = 27\\).",
+        "detailed_explanation": "Step 1: Common denominator \\(12\\): \\(\\frac{52 - 21 + 17}{12} = \\frac{48}{12} = 4\\).\nStep 2: \\(4 \\times 12 - 21 = 48 - 21 = 27\\)."
       },
       {
         "id": "q3_13",
@@ -228,17 +228,17 @@
         "origin": "revision",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "What is the unit digit of:   (248)³⁷ − (139)²¹ ?",
+        "question": "What is the unit digit of: \\[ (248)^{37} - (139)^{21} \\]",
         "options": [
-          "1",
           "3",
+          "5",
           "7",
           "8",
           "9"
         ],
         "correct_index": 4,
-        "shortcut_method": "8³⁷ → 37÷4 rem 1 → ends in 8.  9^(odd) always ends in 9.  Borrow 10: 18 − 9 = 9!",
-        "detailed_explanation": "Step 1: Unit digit of powers of 8 repeats every 4 steps. 37 = 4×9 + 1 → ends in 8¹ = 8.\nStep 2: Powers of 9 alternate: odd power ends in 9, even power ends in 1. So 9²¹ ends in 9.\nStep 3: Subtract with borrow since 248³⁷ > 139²¹: 18 − 9 = 9."
+        "shortcut_method": "\\(8^{37}\\) (\\(37\\div 4\\) rem \\(1\\)) ends in \\(8\\); \\(9^{\\text{odd}}\\) ends in \\(9\\). Borrow \\(10\\): \\(18 - 9 = 9\\)!",
+        "detailed_explanation": "Step 1: Cycle of \\(8\\) is \\(4\\): \\(37 = 4\\times 9 + 1 \\Rightarrow 8^1 = 8\\).\nStep 2: Odd power of \\(9\\) always ends in \\(9\\).\nStep 3: Borrow \\(10\\): \\(18 - 9 = 9\\)."
       },
       {
         "id": "q3_14",
@@ -246,17 +246,17 @@
         "origin": "revision",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Find approximate value:   (29.96% of 849.8) + √1224.8 − (13.02)² ≈ ?",
+        "question": "Find the approximate value: \\[ (29.96\\%\\text{ of }849.8) + \\sqrt{1224.8} - (13.02)^2 \\approx \\text{?} \\]",
         "options": [
-          "106",
           "115",
           "121",
           "128",
-          "139"
+          "136",
+          "145"
         ],
-        "correct_index": 2,
-        "shortcut_method": "30% of 850 = 255.  √1225 = 35 (ends in 25 → 3×4=12 → 35!).  13² = 169.  255 + 35 − 169 = 121.",
-        "detailed_explanation": "Step 1: 29.96% ≈ 30%, 849.8 ≈ 850 → 0.30 × 850 = 255.\nStep 2: √1224.8 ≈ √1225 = 35.\nStep 3: (13.02)² ≈ 13² = 169.\nStep 4: 255 + 35 − 169 = 290 − 169 = 121."
+        "correct_index": 1,
+        "shortcut_method": "\\(30\\%\\) of \\(850 = 255\\); \\(\\sqrt{1225} = 35\\); \\(13^2 = 169\\). Result \\(= 255 + 35 - 169 = 121\\).",
+        "detailed_explanation": "Step 1: \\(30\\%\\text{ of }850 = 255\\).\nStep 2: \\(\\sqrt{1224.8} \\approx \\sqrt{1225} = 35\\); \\((13.02)^2 \\approx 169\\).\nStep 3: \\(255 + 35 - 169 = 121\\)."
       },
       {
         "id": "q3_15",
@@ -264,17 +264,17 @@
         "origin": "revision",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Find approximate ?:   ? × 11.98 ≈ (49.94% of 720.3) + (23.97 × 6.02)",
+        "question": "Find approximate \\(?\\): \\[ \\text{?} \\times 11.98 \\approx (49.94\\%\\text{ of }720.3) + (23.97 \\times 6.02) \\]",
         "options": [
-          "34",
+          "31",
+          "35",
           "39",
           "42",
-          "46",
-          "51"
+          "47"
         ],
-        "correct_index": 2,
-        "shortcut_method": "50% of 720 = 360; 24 × 6 = 144.  Sum = 504.  ? ≈ 504 ÷ 12 = 42.",
-        "detailed_explanation": "Step 1: Round neatly: 49.94% of 720.3 ≈ 50% of 720 = 360.\nStep 2: 23.97 × 6.02 ≈ 24 × 6 = 144.\nStep 3: Add: 360 + 144 = 504.\nStep 4: Divide by 11.98 ≈ 12 → 504 ÷ 12 = 42."
+        "correct_index": 3,
+        "shortcut_method": "\\(50\\%\\) of \\(720 = 360\\); \\(24 \\times 6 = 144\\). Sum \\(= 504 \\Rightarrow ? \\approx \\frac{504}{12} = 42\\).",
+        "detailed_explanation": "Step 1: \\(49.94\\%\\text{ of }720.3 \\approx 360\\); \\(23.97 \\times 6.02 \\approx 144\\).\nStep 2: \\(360 + 144 = 504\\).\nStep 3: \\(? \\approx \\frac{504}{12} = 42\\)."
       }
     ]
   },
@@ -287,7 +287,7 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "Statements:\nAll Bonds are Notes.\nSome Notes are Bills.\nNo Bill is Cash.\nConclusions:\nI. Some Notes are definitely not Cash.\nII. No Bond is Cash.",
+        "question": "Statements:\nAll Bonds are Notes.\nSome Notes are Bills.\nNo Bill is Cash.\nConclusions:\nI. No Bond is Cash.\nII. Some Notes are definitely not Cash.",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -295,9 +295,9 @@
           "Neither I nor II follows",
           "Both I and II follow"
         ],
-        "correct_index": 0,
-        "shortcut_method": "The overlap part (Notes ∩ Bills) can NEVER be Cash → Some Notes are not Cash (I ✓). Bonds & Cash have no direct link → II is uncertain (✕).",
-        "detailed_explanation": "Draw circles: Bonds sits fully inside Notes. Bills overlaps Notes. Cash is completely separated from Bills.\nConclusion I: Because the portion of Notes that lies inside Bills cannot touch Cash, at least some Notes are definitely NOT Cash → True.\nConclusion II: Bonds and Cash have no restriction preventing them from overlapping inside Notes → Uncertain, so definite 'No' fails.\nOnly I follows."
+        "correct_index": 1,
+        "shortcut_method": "The overlap part (Notes ∩ Bills) can NEVER be Cash → Some Notes are not Cash (II ✓). Bonds & Cash have no direct link → II is uncertain (✕).",
+        "detailed_explanation": "Draw circles: Bonds sits fully inside Notes. Bills overlaps Notes. Cash is completely separated from Bills.\nConclusion II: Because the portion of Notes that lies inside Bills cannot touch Cash, at least some Notes are definitely NOT Cash → True.\nConclusion III: Bonds and Cash have no restriction preventing them from overlapping inside Notes → Uncertain, so definite 'No' fails.\nOnly II follows."
       },
       {
         "id": "r3_2",
@@ -449,7 +449,7 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Statements: A ≥ B = C < D;  E > D ≥ F;  G = A\nConclusions:\nI. G > F\nII. G ≤ F",
+        "question": "Statements: A ≥ B = C < D;  E > D ≥ F;  G = A\nConclusions:\nI. G > F\nII. G < F",
         "options": [
           "Only I follows",
           "Only II follows",
@@ -457,9 +457,9 @@
           "Neither I nor II follows",
           "Both I and II follow"
         ],
-        "correct_index": 2,
-        "shortcut_method": "G = A ≥ B = C < D ≥ F reverses direction → all 3 relations (>, =, <) possible between G & F. I covers '>' and II covers '≤' → Either I or II!",
-        "detailed_explanation": "Substituting G = A gives G ≥ B = C < D ≥ F. Conflicting signs around D mean G could be >, <, or = to F. Conclusion I covers (>) and Conclusion II covers (< or =). Together all three cases are exhausted → Either I or II follows."
+        "correct_index": 3,
+        "shortcut_method": "Trap alert! Between G (= A) and F, opposite signs allow >, <, OR =. Here '=' is MISSING! Complementary pairing fails → Neither follows!",
+        "detailed_explanation": "Substituting G = A gives G ≥ B = C < D ≥ F. Conflicting signs mean G could be >, <, or = to F. Because neither conclusion covers '=', 'Either I or II' fails → Neither I nor II follows."
       },
       {
         "id": "r3_11",
@@ -567,74 +567,86 @@
     ]
   },
   "ga": {
-    "story_title": "Mehangai ka Naya Meter: Kaise Badla Desh ka Consumer aur Wholesale Price Index",
-    "story_subtitle": "Jaanein kaise naye base years, House Consumption Expenditure Survey aur Output Producer Price Index se badal rahi hai Bharat ki mehangai mapne ki kahani",
+    "story_title": "Mehngai Napne Ke Naye Tarazu: Retail Basket 2024, Wholesale Ke 957 Items Aur Factory-Gate Index",
+    "story_subtitle": "Day 3 Anchor + Fresh Updates — Retail vs Wholesale inflation base years, naya factory-gate index, aur Dec 29–30 ke fresh banking/market rules simple bhasha mein.",
     "story_scenes": [
       {
-        "label": "Scene 1 · Mehangai Maapne ka Naya Andaaz",
+        "label": "Scene 1 · Do Alag Tarazu: Aam Aadmi Ki Mehngai (CPI) Vs Thok Bazaar (WPI)",
         "paragraphs": [
-          "Sochiye aap bazaar mein sabzi, kapde aur bijli ka bill bharte hain, lekin sarkar ko pata hi na ho ki aam aadmi kis cheez par sabse zyada kharcha kar raha hai. Isi gap ko bharne ke liye, desh ki mehangai (inflation) ko maapne wale ahem data mein bade badlav laye gaye hain. Consumer Price Index yaani aam upbhokta dwara kharidi jaane wali cheezon ke daam ke liye naya base year ==2024 (2024=100)== chuna gaya hai.",
-          "Sarkar ne iske liye Household Consumption Expenditure Survey yaani parivaron ke kharche ka survey jo ki ==2023-24== ka hai, uske naye weights (weightage) ko anchor banaya hai. Is naye badlav ke tahat ab purane samay ki tarah 697 cheezein nahi, balki kul ==957 items== ko shamil kiya gaya hai taaki aaj ki modern lifestyle aur naye kharche jaise online shopping aur electronic gadgets bhi mehangai mein theek se jud sakein."
+          "Socho desh mein mehngai napne ke do alag tarazu hain — aur exam mein sabse bada trap in dono ke numbers aapas mein mix kar dena hai! Pehla tarazu hai **Consumer Price Index** (aam parivar jo roz rashan, bijli, kiraya khareedta hai uski mehngai), jise **Ministry of Statistics and Programme Implementation** nikalta hai. ==12 February 2026== ko iska base year (tulna karne ka purana saal) ==2012=100 se badal kar 2024=100== kar diya gaya. Ismein kharch ke weights ==Household Consumption Expenditure Survey 2023–24== se liye gaye aur samaan ko ==12 international groups== (**Classification of Individual Consumption According to Purpose** — yaani khane, kapde, ghar, health jaise 12 hisse) mein baanta gaya.",
+          "Doosra tarazu hai **Wholesale Price Index** (thok bazaar mein bulk khareed-farokht ki mehngai), jise Commerce Ministry ka **Department for Promotion of Industry and Internal Trade** nikalta hai. ==15 June 2026== ko iska base year ==2011–12 se badal kar 2022–23== kiya gaya. Dhyaan do — yahan par items ki ginti ==697 se badha kar 957== ki gayi (ye Wholesale index mein hua, Retail mein nahi!). Bijli ke group mein **solar aur wind power** jode gaye, aur crude oil–natural gas ko Fuel & Power group mein shift kiya gaya."
         ]
       },
       {
-        "label": "Scene 2 · COICOP Ke 12 Division aur WPI-PPI ka Khel",
+        "label": "Scene 2 · Naya Factory-Gate Meter (Output Producer Price Index) Aur 14-Day Cash Auction",
         "paragraphs": [
-          "Aam tor par purane tarike mein saman alag tarah se batte the, lekin ab international standard yani ==COICOP (Classification of Individual Consumption According to Purpose)== ke mutabiq kul ==12 divisions== mein poore kharche ko baata gaya hai. Yeh badlav Feb aur June ==2026== ke dauran lagaye gaye hain taaki sabhi aam aur khaas kharidon ka sahi andaza mil sake.",
-          "Wohi doosri taraf, Wholesale Price Index yaani thok bhav ka index, jiska base year ==2022-23== hai, usme bhi sudhar kiya ja raha hai. Ab bharat sarkar ek naya concept laayi hai jise ==Output Producer Price Index (Output PPI)== kehte hain. Yeh factory se nikalte hi saman ke daam ko track karta hai, jisse aage chalkar thok aur khudra dono mehngai ka behterin andaza milta hai."
+          "Thok bazaar ke saath ek bilkul naya meter bhi launch hua: **Output Producer Price Index** — seedhi bhasha mein woh index jo factory ke gate par hi samaan ki keemat napta hai (tax aur transport judne se pehle). Wholesale Price Index agle ==5 saal== tak iske saath parallel chalega taaki data ki tulna toote nahi.",
+          "Aur aaj ==30 December 2026== ki taaza khabar: banks ko short-term cash dene ke liye central bank ne ==14-day Variable Rate Repo auction== (14 din ka loan jahan interest rate banks ki boli se decide hota hai) rakhi. Central bank ne ==₹1,50,000 crore== offer kiye, lekin banks ne total ==₹84,625 crore== ki boli lagayi — exam mein offered amount aur accepted amount ke beech confusion create kiya jata hai!"
         ]
       },
       {
-        "label": "Scene 3: Bank, Market aur Liquidity ke Halchal",
+        "label": "Scene 3 · Chhote Banks Ke Digital Rules Aur Online Bond Platforms Par Ad Code",
         "paragraphs": [
-          "Dusri taraf financial markets mein, December ==2026== ke aakhiri dino mein RBI (Reserve Bank of India) ne banking system mein paise ki kami-beshi ko sambhalne ke liye ==14-din ka Variable Rate Repo auction== chalaya jisme banks ne ==1,50,000 crore rupaye== ke samne ==84,625 crore rupaye== ki boli lagayi. Iska matlab hai ki banks ko abhi short-term mein itne hi paise ki zaroorat thi.",
-          "Sath hi sath, capital market regulator SEBI ne Online Bond Platform Providers ke liye naya advertisement code jari kiya hai aur Motilal Oswal jaisi brokerages ne stock exchanges aur capital market companies ki earning estimates ko badha diya hai kyunki option trading turnover mein zabardast uchaal dekhne ko mila hai."
+          "==29 December 2026== ko central bank ne chhote aur local banks — jaise rural/urban co-operative banks, regional rural banks, local area banks aur payments banks — ke liye online banking (mobile/internet banking) chalu karne ke ek-samaaan (**Digital Banking Channels Authorisation**) rules update kiye taaki customer safety har jagah barabar rahe.",
+          "Saath hi late December 2026 mein share-market regulator ne online bond bechne wali websites (**Online Bond Platform Providers**) ke liye strict **Advertisement Code** jaari kiya, taaki koi bhi platform jhoothe ya bhadkau return ke vaade karke aam investors ko na phansa sake."
         ]
       }
     ],
     "fresh_wire": [
       {
-        "date": "Wed, 30 Dec 2026",
-        "source": "RBI Press",
-        "title": "14-day Variable Rate Repo auction results",
-        "tag": "Frequently Asked",
-        "note": "Examines often confuse notified amount with actual accepted bids in liquidity management auctions."
-      },
-      {
-        "date": "Tue, 29 Dec 2026",
-        "source": "RBI Notifications",
-        "title": "Digital Banking Channels Authorisation for Co-operative and Payments Banks",
+        "date": "30 Dec 2026",
+        "source": "Central Bank Press",
+        "title": "14-Day Variable-Rate Cash Auction: ₹1,50,000 Cr Offered vs ₹84,625 Cr Bid",
         "tag": "Trap",
-        "note": "Ensure you know that rural, urban, regional rural co-operative banks along with local area banks and payments banks received synchronized digital banking channel guidelines."
+        "note": "Trap: Examiners swap the notified offer amount (₹1,50,000 crore) with the actual bids received (₹84,625 crore)."
       },
       {
-        "date": "Wed, 30 Dec 2026",
-        "source": "ET Markets",
-        "title": "Brokerage raises earnings for capital market stocks due to closing auction changes",
+        "date": "29 Dec 2026",
+        "source": "Central Bank Rules",
+        "title": "Uniform Online Banking Approval Rules For Co-operative & Payments Banks",
         "tag": "Frequently Asked",
-        "note": "Remember that regulatory changes in closing auctions by SEBI led to a massive surge in average daily options-premium turnover."
+        "note": "Frequently Asked: Covers urban/rural co-operative banks, regional rural banks, local area banks, and payments banks together."
+      },
+      {
+        "date": "Late Dec 2026",
+        "source": "Market Regulator Rules",
+        "title": "Advertisement Code Issued For Online Bond Platforms",
+        "tag": "Frequently Asked",
+        "note": "Frequently Asked: Online Bond Platform Providers must follow strict ad guidelines preventing misleading return claims."
       }
     ],
     "fact_lock": [
       {
-        "tag": "ECONOMY",
-        "text": "Consumer Price Index base year is revised to 2024 (2024=100) using Household Consumption Expenditure Survey 2023-24 weights."
+        "tag": "TRAP",
+        "text": "Consumer Price Index (retail inflation, compiled by Ministry of Statistics): base year shifted 2012=100 → 2024=100 (first released 12 Feb 2026); uses 2023–24 household survey weights and 12 international consumption groups (COICOP)."
+      },
+      {
+        "tag": "TRAP",
+        "text": "Wholesale Price Index (bulk prices, compiled by Department for Promotion of Industry and Internal Trade): base year shifted 2011–12 → 2022–23 (released 15 Jun 2026); tracked items expanded from 697 to 957 (NOT in retail index!)."
       },
       {
         "tag": "ECONOMY",
-        "text": "The number of items tracked in the revised Consumer Price Index basket has expanded significantly from 697 to 957 items."
+        "text": "In the 2022–23 Wholesale Price Index revision, solar and wind power were added under Electricity, and Crude Petroleum & Natural Gas moved to the Fuel & Power group."
       },
       {
         "tag": "ECONOMY",
-        "text": "Consumer Price Index classification is now structured under 12 COICOP (Classification of Individual Consumption According to Purpose) divisions."
+        "text": "Output Producer Price Index (tracks factory-gate prices before taxes and wholesale margins) was launched alongside the revised Wholesale Price Index, which will run concurrently for 5 years."
       },
       {
-        "tag": "ECONOMY",
-        "text": "Wholesale Price Index base year stands at 2022-23, and it is complemented by the introduction of Output Producer Price Index (Output PPI)."
+        "tag": "RATES",
+        "text": "30 December 2026 14-day Variable Rate Repo (market-bid cash loan) auction: notified amount = ₹1,50,000 crore; total bids received = ₹84,625 crore."
+      },
+      {
+        "tag": "RULES",
+        "text": "29 December 2026: Central bank issued uniform digital-channel approval directions covering co-operative banks, regional rural banks, local area banks, and payments banks."
       },
       {
         "tag": "MARKETS",
-        "text": "SEBI issued specific advertisement code guidelines for Online Bond Platform Providers (OBPPs) in late December 2026."
+        "text": "Late December 2026: Securities market regulator issued an Advertisement Code specifically governing Online Bond Platform Providers."
+      },
+      {
+        "tag": "FREQUENT",
+        "text": "Day 1 Recall: 64th Monetary Policy Committee (Dec 2–4, 2026) hiked Repo Rate +0.50% to 6.00% and retained the 'calibrated tightening' stance (not neutral)."
       }
     ],
     "mcqs": [
@@ -644,16 +656,16 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Consider the following statements regarding the recent inflation data and index base year revisions: \nI. The Consumer Price Index has been revised with a new base year of 2024 (2024=100). \nII. The item basket has expanded from 697 items to 957 items based on the Household Consumption Expenditure Survey 2023-24. \nIII. The classification now follows 15 COICOP divisions instead of traditional categories. \nWhich of the above statements is/are correct?",
+        "question": "Consider the following statements about India's 2026 inflation index base-year revisions:\nI. The retail inflation index (Consumer Price Index) moved to base year 2024=100 using 2023–24 household consumption survey weights and 12 international consumption groups.\nII. The wholesale inflation index (Wholesale Price Index) moved to base year 2022–23 and expanded its tracked items from 697 to 957.\nIII. The retail inflation index is compiled by the Department for Promotion of Industry and Internal Trade.\nWhich of the statements given above is/are correct?",
         "options": [
           "Only I and II",
           "Only II and III",
           "Only I and III",
-          "All I, II, and III",
+          "All I, II and III",
           "Only I"
         ],
         "correct_index": 0,
-        "explanation": "Statements I and II are correct because the Consumer Price Index base year is 2024 (2024=100) and items increased from 697 to 957 using Household Consumption Expenditure Survey 2023-24 weights. Statement III is incorrect because it uses 12 COICOP divisions, not 15."
+        "explanation": "Trap in Statement III: Retail inflation (Consumer Price Index) is compiled by the Ministry of Statistics and Programme Implementation, while Wholesale inflation is compiled by the Department for Promotion of Industry and Internal Trade. Statements I and II are both true."
       },
       {
         "id": "ga3_2",
@@ -661,16 +673,16 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "What is the current base year for the Wholesale Price Index (WPI) as part of national macroeconomic measurement updates?",
+        "question": "Under the June 15, 2026 Wholesale Price Index revision (base year 2022–23), which pair of changes is accurate?",
         "options": [
-          "2011-12",
-          "2014=100",
-          "2022-23",
-          "2020-21",
-          "2024=100"
+          "Items cut from 957 to 697; coal shifted out of energy",
+          "Items expanded from 697 to 957; solar and wind power added under Electricity",
+          "Base year set to 2024=100; 12 household consumption divisions adopted",
+          "Wholesale index abolished immediately on June 15, 2026",
+          "Crude oil shifted from Fuel & Power into Primary Articles"
         ],
-        "correct_index": 2,
-        "explanation": "The Wholesale Price Index uses 2022-23 as its official base year, while the revised Consumer Price Index uses 2024 (2024=100)."
+        "correct_index": 1,
+        "explanation": "The 2022–23 Wholesale Price Index expanded tracked items from 697 to 957, added solar and wind under Electricity, and shifted Crude Petroleum & Natural Gas INTO Fuel & Power."
       },
       {
         "id": "ga3_3",
@@ -678,50 +690,50 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "hard",
-        "question": "Consider the following statements about the Output Producer Price Index (Output PPI): \nI. It is designed to track factory-gate price movements before goods reach the wholesale or retail markets. \nII. It replaces the Consumer Price Index entirely for rural areas. \nIII. It complements the existing Wholesale Price Index and Consumer Price Index framework. \nWhich of the statements given above is/are correct?",
+        "question": "Consider the following statements about the Output Producer Price Index launched alongside the 2022–23 Wholesale Price Index:\nI. It measures prices received by producers at the factory gate before indirect taxes and retail margins.\nII. The Wholesale Price Index will run alongside it concurrently for 5 years.\nIII. It completely replaces the retail Consumer Price Index for urban households.\nWhich statement(s) is/are correct?",
         "options": [
-          "Only I and II",
+          "Only I",
           "Only II and III",
+          "Only I and II",
           "Only I and III",
-          "All I, II, and III",
-          "Only I"
+          "I, II and III"
         ],
         "correct_index": 2,
-        "explanation": "Statements I and III are correct. Output PPI tracks factory-gate prices and works alongside WPI and CPI to give a comprehensive inflation picture. Statement II is incorrect as Output PPI does not replace the Consumer Price Index."
+        "explanation": "Statements I and II are correct: Output Producer Price Index tracks factory-gate prices, and Wholesale Price Index runs alongside it for 5 years. Statement III is false because retail inflation continues separately."
       },
       {
         "id": "ga3_4",
-        "syllabus_ref": "GA-U4",
+        "syllabus_ref": "GA-U2",
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "In the context of the Reserve Bank of India's liquidity operations in December 2026, what was the notified amount for the 14-day Variable Rate Repo (VRR) auction?",
+        "question": "In the central bank's 14-day Variable Rate Repo (market-bid cash loan) auction on December 30, 2026, what were the notified offer amount and actual bids received respectively?",
         "options": [
-          "₹50,000 crore",
-          "₹1,00,000 crore",
-          "₹1,50,000 crore",
-          "₹2,00,000 crore",
-          "₹84,625 crore"
+          "₹84,625 crore notified; ₹1,50,000 crore received",
+          "₹1,00,000 crore notified; ₹84,625 crore received",
+          "₹2,00,000 crore notified; ₹1,50,000 crore received",
+          "₹1,50,000 crore notified; ₹84,625 crore received",
+          "₹1,50,000 crore notified; ₹1,50,000 crore received"
         ],
-        "correct_index": 2,
-        "explanation": "The Reserve Bank of India notified an amount of ₹1,50,000 crore for the 14-day Variable Rate Repo auction held on December 30, 2026 (against which total bids received were ₹84,625 crore)."
+        "correct_index": 3,
+        "explanation": "Watch the swap trap: the notified offer was ₹1,50,000 crore, while banks placed bids totalling ₹84,625 crore."
       },
       {
         "id": "ga3_5",
-        "syllabus_ref": "GA-U4",
+        "syllabus_ref": "GA-U1",
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "Which regulatory body recently issued an Advertisement Code specifically for Online Bond Platform Providers (OBPPs)?",
+        "question": "Which body issued the late-December 2026 Advertisement Code specifically governing Online Bond Platform Providers?",
         "options": [
-          "Reserve Bank of India (RBI)",
-          "Securities and Exchange Board of India (SEBI)",
-          "Insurance Regulatory and Development Authority of India (IRDAI)",
-          "Pension Fund Regulatory and Development Authority (PFRDA)",
-          "Ministry of Finance"
+          "Reserve Bank of India",
+          "Ministry of Corporate Affairs",
+          "Insurance Regulatory and Development Authority of India",
+          "Pension Fund Regulatory and Development Authority",
+          "Securities and Exchange Board of India"
         ],
-        "correct_index": 1,
-        "explanation": "The Securities and Exchange Board of India (SEBI) issued the Advertisement Code for Online Bond Platform Providers (OBPPs) in late December 2026."
+        "correct_index": 4,
+        "explanation": "Online bond platforms operate inside the capital markets ecosystem, regulated by the Securities and Exchange Board of India."
       },
       {
         "id": "ga3_6",
@@ -729,33 +741,33 @@
         "origin": "new",
         "source_day": 3,
         "difficulty": "moderate",
-        "question": "The newly introduced COICOP divisions used for standardizing the consumer expenditure and inflation basket stand for which of the following?",
+        "question": "In the revised 2024=100 retail inflation index, household spending is sorted into 12 divisions under the international standard abbreviated as COICOP. What does COICOP stand for?",
         "options": [
           "Classification of Individual Consumption According to Purpose",
-          "Consumer Official Index for Corporate Operations and Pricing",
-          "Central Organization for Industrial Consumption and Production",
+          "Consumer Official Index for Corporate Output and Pricing",
+          "Central Organisation for Industrial Consumption and Production",
           "Cost of Inflation Consumption and Output Pricing",
-          "Consumer Operational Index for Commercial Output Pricing"
+          "Consolidated Official Index of Consumer Outlay Patterns"
         ],
         "correct_index": 0,
-        "explanation": "COICOP stands for Classification of Individual Consumption According to Purpose, which is the international standard used for categorizing consumption expenditure into 12 divisions."
+        "explanation": "COICOP stands for Classification of Individual Consumption According to Purpose — the global standard dividing household spending into 12 clear buckets."
       },
       {
         "id": "ga3_7",
-        "syllabus_ref": "GA-U1",
+        "syllabus_ref": "GA-U2",
         "origin": "revision",
         "source_day": 1,
-        "difficulty": "moderate",
-        "question": "During the 64th RBI Monetary Policy Committee meeting held in December 2026, what was the primary policy stance maintained by the central bank?",
+        "difficulty": "hard",
+        "question": "In the 64th Monetary Policy Committee meeting (December 2–4, 2026), which exact policy stance was retained alongside raising the main lending rate to 6.00%?",
         "options": [
           "Accommodative",
-          "Neutral / Withdrawal of Accommodation",
-          "Aggressive Easing",
-          "Stagflationary Targeting",
-          "Fixed Currency Peg"
+          "Calibrated tightening",
+          "Neutral",
+          "Withdrawal of accommodation",
+          "Growth-first easing"
         ],
         "correct_index": 1,
-        "explanation": "In the 64th RBI Monetary Policy Committee meeting, the central bank maintained its focus on the withdrawal of accommodation to anchor inflation while supporting growth."
+        "explanation": "Verified against the December 4, 2026 Monetary Policy Statement (Day 1 Anchor): the committee retained 'calibrated tightening', signalling only a pause or hike ahead, not a rate cut."
       },
       {
         "id": "ga3_8",
@@ -763,16 +775,16 @@
         "origin": "revision",
         "source_day": 1,
         "difficulty": "hard",
-        "question": "Consider the following statements regarding SEBI's 216th Board Meeting decisions in December 2026: \nI. New structural disclosure norms were introduced for alternative investment funds. \nII. Measures were approved to enhance transparency in market infrastructure institutions. \nIII. Foreign Portfolio Investor registration was completely banned across all categories. \nWhich of the above statements is/are correct?",
+        "question": "Consider the following statements about the December 22, 2026 216th capital-market board decisions:\nI. Minimum application size for small-company public share issues was cut from ₹2 lakh to ₹1 lakh.\nII. Minimum investor consent for private pooled funds (Alternative Investment Funds) was unified at 75% by value.\nIII. Registration of Foreign Portfolio Investors was completely banned across all categories.\nWhich of the above statements is/are correct?",
         "options": [
-          "Only I and II",
+          "Only I",
           "Only II and III",
+          "Only I and II",
           "Only I and III",
-          "All I, II, and III",
-          "Only I"
+          "I, II and III"
         ],
-        "correct_index": 0,
-        "explanation": "Statements I and II are correct as SEBI's 216th Board Meeting focused on strengthening disclosure norms and market infrastructure institutions. Statement III is false because Foreign Portfolio Investor registration was not banned."
+        "correct_index": 2,
+        "explanation": "Statements I and II are correct. Statement III is false — Foreign Portfolio Investors were NOT banned; in fact, their extra owner-tracking disclosure burden was eased."
       },
       {
         "id": "ga3_9",
@@ -780,16 +792,16 @@
         "origin": "revision",
         "source_day": 2,
         "difficulty": "moderate",
-        "question": "Under the Reserve Bank of India liquidity management framework, what is the exact function of the Standing Deposit Facility (SDF)?",
+        "question": "Which bank cash-management tool lets the central bank absorb extra cash from commercial banks WITHOUT pledging government bonds as collateral?",
         "options": [
-          "To provide emergency overnight loans to banks against government securities",
-          "To absorb excess liquidity from commercial banks without requiring them to pledge collateral",
-          "To lend long-term funds for infrastructure development",
-          "To regulate foreign exchange reserves directly",
-          "To control statutory liquidity ratio requirements"
+          "Marginal Standing Facility (emergency borrowing ceiling)",
+          "Cash Reserve Ratio (mandatory zero-interest reserve)",
+          "Bank Rate (long-term penalty benchmark)",
+          "Standing Deposit Facility (no-collateral deposit floor)",
+          "Statutory Liquidity Ratio (safe-asset holding rule)"
         ],
-        "correct_index": 1,
-        "explanation": "The Standing Deposit Facility (SDF) is a floor facility used by the Reserve Bank of India to absorb excess liquidity from commercial banks without needing them to provide government securities as collateral."
+        "correct_index": 3,
+        "explanation": "The Standing Deposit Facility (at 5.75% as of Dec 2026) absorbs excess bank cash without requiring collateral bonds."
       },
       {
         "id": "ga3_10",
@@ -797,16 +809,16 @@
         "origin": "revision",
         "source_day": 2,
         "difficulty": "hard",
-        "question": "Which of the following monetary policy instruments is primarily used by the Reserve Bank of India for fine-tuning short-term liquidity through variable interest rates rather than fixed repo rates?",
+        "question": "Which statement correctly matches the late-December 2026 banking liquidity deficit and Central Government bond auction figures?",
         "options": [
-          "Cash Reserve Ratio (CRR)",
-          "Statutory Liquidity Ratio (SLR)",
-          "Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions",
-          "Bank Rate",
-          "Open Market Operations via permanent outright purchases"
+          "Cash deficit ₹36,000 crore; dated bond auction ₹3.53 trillion",
+          "Cash deficit ₹1.40 trillion; dated bond auction ₹14,050 crore",
+          "Cash deficit ₹2.10 trillion; dated bond auction ₹50,000 crore",
+          "Cash deficit ₹3.53 billion; dated bond auction ₹36,000 crore",
+          "Cash deficit ₹3.53 trillion (₹3.53 lakh crore); dated bond auction ₹36,000 crore"
         ],
-        "correct_index": 2,
-        "explanation": "Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions are flexible Liquidity Adjustment Facility tools used by the RBI to manage short-term liquidity dynamically through market-determined bidding rates."
+        "correct_index": 4,
+        "explanation": "On 28 December 2026, banking cash deficit touched ₹3.53 trillion (₹3.53 lakh crore) alongside a ₹36,000 crore Central Government dated bond auction (and separate ₹14,050 crore state bond switch)."
       }
     ]
   },
