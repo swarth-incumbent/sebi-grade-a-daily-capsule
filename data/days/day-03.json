@@ -565,5 +565,250 @@
       "Clear stand in the final line of Paragraph 1 ('not truly sustainable unless paired with much stronger risk awareness').",
       "Every body paragraph starts with a crisp one-line topic sentence ('First, easy market access...', 'Second, market swings...', 'Third, sustaining this momentum...')."
     ]
-  }
+  },
+  "ga": {
+    "story_title": "Mehangai ka Naya Meter: Kaise Badla Desh ka Consumer aur Wholesale Price Index",
+    "story_subtitle": "Jaanein kaise naye base years, House Consumption Expenditure Survey aur Output Producer Price Index se badal rahi hai Bharat ki mehangai mapne ki kahani",
+    "story_scenes": [
+      {
+        "label": "Scene 1 · Mehangai Maapne ka Naya Andaaz",
+        "paragraphs": [
+          "Sochiye aap bazaar mein sabzi, kapde aur bijli ka bill bharte hain, lekin sarkar ko pata hi na ho ki aam aadmi kis cheez par sabse zyada kharcha kar raha hai. Isi gap ko bharne ke liye, desh ki mehangai (inflation) ko maapne wale ahem data mein bade badlav laye gaye hain. Consumer Price Index yaani aam upbhokta dwara kharidi jaane wali cheezon ke daam ke liye naya base year ==2024 (2024=100)== chuna gaya hai.",
+          "Sarkar ne iske liye Household Consumption Expenditure Survey yaani parivaron ke kharche ka survey jo ki ==2023-24== ka hai, uske naye weights (weightage) ko anchor banaya hai. Is naye badlav ke tahat ab purane samay ki tarah 697 cheezein nahi, balki kul ==957 items== ko shamil kiya gaya hai taaki aaj ki modern lifestyle aur naye kharche jaise online shopping aur electronic gadgets bhi mehangai mein theek se jud sakein."
+        ]
+      },
+      {
+        "label": "Scene 2 · COICOP Ke 12 Division aur WPI-PPI ka Khel",
+        "paragraphs": [
+          "Aam tor par purane tarike mein saman alag tarah se batte the, lekin ab international standard yani ==COICOP (Classification of Individual Consumption According to Purpose)== ke mutabiq kul ==12 divisions== mein poore kharche ko baata gaya hai. Yeh badlav Feb aur June ==2026== ke dauran lagaye gaye hain taaki sabhi aam aur khaas kharidon ka sahi andaza mil sake.",
+          "Wohi doosri taraf, Wholesale Price Index yaani thok bhav ka index, jiska base year ==2022-23== hai, usme bhi sudhar kiya ja raha hai. Ab bharat sarkar ek naya concept laayi hai jise ==Output Producer Price Index (Output PPI)== kehte hain. Yeh factory se nikalte hi saman ke daam ko track karta hai, jisse aage chalkar thok aur khudra dono mehngai ka behterin andaza milta hai."
+        ]
+      },
+      {
+        "label": "Scene 3: Bank, Market aur Liquidity ke Halchal",
+        "paragraphs": [
+          "Dusri taraf financial markets mein, December ==2026== ke aakhiri dino mein RBI (Reserve Bank of India) ne banking system mein paise ki kami-beshi ko sambhalne ke liye ==14-din ka Variable Rate Repo auction== chalaya jisme banks ne ==1,50,000 crore rupaye== ke samne ==84,625 crore rupaye== ki boli lagayi. Iska matlab hai ki banks ko abhi short-term mein itne hi paise ki zaroorat thi.",
+          "Sath hi sath, capital market regulator SEBI ne Online Bond Platform Providers ke liye naya advertisement code jari kiya hai aur Motilal Oswal jaisi brokerages ne stock exchanges aur capital market companies ki earning estimates ko badha diya hai kyunki option trading turnover mein zabardast uchaal dekhne ko mila hai."
+        ]
+      }
+    ],
+    "fresh_wire": [
+      {
+        "date": "Wed, 30 Dec 2026",
+        "source": "RBI Press",
+        "title": "14-day Variable Rate Repo auction results",
+        "tag": "Frequently Asked",
+        "note": "Examines often confuse notified amount with actual accepted bids in liquidity management auctions."
+      },
+      {
+        "date": "Tue, 29 Dec 2026",
+        "source": "RBI Notifications",
+        "title": "Digital Banking Channels Authorisation for Co-operative and Payments Banks",
+        "tag": "Trap",
+        "note": "Ensure you know that rural, urban, regional rural co-operative banks along with local area banks and payments banks received synchronized digital banking channel guidelines."
+      },
+      {
+        "date": "Wed, 30 Dec 2026",
+        "source": "ET Markets",
+        "title": "Brokerage raises earnings for capital market stocks due to closing auction changes",
+        "tag": "Frequently Asked",
+        "note": "Remember that regulatory changes in closing auctions by SEBI led to a massive surge in average daily options-premium turnover."
+      }
+    ],
+    "fact_lock": [
+      {
+        "tag": "ECONOMY",
+        "text": "Consumer Price Index base year is revised to 2024 (2024=100) using Household Consumption Expenditure Survey 2023-24 weights."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "The number of items tracked in the revised Consumer Price Index basket has expanded significantly from 697 to 957 items."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "Consumer Price Index classification is now structured under 12 COICOP (Classification of Individual Consumption According to Purpose) divisions."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "Wholesale Price Index base year stands at 2022-23, and it is complemented by the introduction of Output Producer Price Index (Output PPI)."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "SEBI issued specific advertisement code guidelines for Online Bond Platform Providers (OBPPs) in late December 2026."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "ga3_1",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding the recent inflation data and index base year revisions: \nI. The Consumer Price Index has been revised with a new base year of 2024 (2024=100). \nII. The item basket has expanded from 697 items to 957 items based on the Household Consumption Expenditure Survey 2023-24. \nIII. The classification now follows 15 COICOP divisions instead of traditional categories. \nWhich of the above statements is/are correct?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 0,
+        "explanation": "Statements I and II are correct because the Consumer Price Index base year is 2024 (2024=100) and items increased from 697 to 957 using Household Consumption Expenditure Survey 2023-24 weights. Statement III is incorrect because it uses 12 COICOP divisions, not 15."
+      },
+      {
+        "id": "ga3_2",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "What is the current base year for the Wholesale Price Index (WPI) as part of national macroeconomic measurement updates?",
+        "options": [
+          "2011-12",
+          "2014=100",
+          "2022-23",
+          "2020-21",
+          "2024=100"
+        ],
+        "correct_index": 2,
+        "explanation": "The Wholesale Price Index uses 2022-23 as its official base year, while the revised Consumer Price Index uses 2024 (2024=100)."
+      },
+      {
+        "id": "ga3_3",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Consider the following statements about the Output Producer Price Index (Output PPI): \nI. It is designed to track factory-gate price movements before goods reach the wholesale or retail markets. \nII. It replaces the Consumer Price Index entirely for rural areas. \nIII. It complements the existing Wholesale Price Index and Consumer Price Index framework. \nWhich of the statements given above is/are correct?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 2,
+        "explanation": "Statements I and III are correct. Output PPI tracks factory-gate prices and works alongside WPI and CPI to give a comprehensive inflation picture. Statement II is incorrect as Output PPI does not replace the Consumer Price Index."
+      },
+      {
+        "id": "ga3_4",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "In the context of the Reserve Bank of India's liquidity operations in December 2026, what was the notified amount for the 14-day Variable Rate Repo (VRR) auction?",
+        "options": [
+          "₹50,000 crore",
+          "₹1,00,000 crore",
+          "₹1,50,000 crore",
+          "₹2,00,000 crore",
+          "₹84,625 crore"
+        ],
+        "correct_index": 2,
+        "explanation": "The Reserve Bank of India notified an amount of ₹1,50,000 crore for the 14-day Variable Rate Repo auction held on December 30, 2026 (against which total bids received were ₹84,625 crore)."
+      },
+      {
+        "id": "ga3_5",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Which regulatory body recently issued an Advertisement Code specifically for Online Bond Platform Providers (OBPPs)?",
+        "options": [
+          "Reserve Bank of India (RBI)",
+          "Securities and Exchange Board of India (SEBI)",
+          "Insurance Regulatory and Development Authority of India (IRDAI)",
+          "Pension Fund Regulatory and Development Authority (PFRDA)",
+          "Ministry of Finance"
+        ],
+        "correct_index": 1,
+        "explanation": "The Securities and Exchange Board of India (SEBI) issued the Advertisement Code for Online Bond Platform Providers (OBPPs) in late December 2026."
+      },
+      {
+        "id": "ga3_6",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "The newly introduced COICOP divisions used for standardizing the consumer expenditure and inflation basket stand for which of the following?",
+        "options": [
+          "Classification of Individual Consumption According to Purpose",
+          "Consumer Official Index for Corporate Operations and Pricing",
+          "Central Organization for Industrial Consumption and Production",
+          "Cost of Inflation Consumption and Output Pricing",
+          "Consumer Operational Index for Commercial Output Pricing"
+        ],
+        "correct_index": 0,
+        "explanation": "COICOP stands for Classification of Individual Consumption According to Purpose, which is the international standard used for categorizing consumption expenditure into 12 divisions."
+      },
+      {
+        "id": "ga3_7",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "During the 64th RBI Monetary Policy Committee meeting held in December 2026, what was the primary policy stance maintained by the central bank?",
+        "options": [
+          "Accommodative",
+          "Neutral / Withdrawal of Accommodation",
+          "Aggressive Easing",
+          "Stagflationary Targeting",
+          "Fixed Currency Peg"
+        ],
+        "correct_index": 1,
+        "explanation": "In the 64th RBI Monetary Policy Committee meeting, the central bank maintained its focus on the withdrawal of accommodation to anchor inflation while supporting growth."
+      },
+      {
+        "id": "ga3_8",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding SEBI's 216th Board Meeting decisions in December 2026: \nI. New structural disclosure norms were introduced for alternative investment funds. \nII. Measures were approved to enhance transparency in market infrastructure institutions. \nIII. Foreign Portfolio Investor registration was completely banned across all categories. \nWhich of the above statements is/are correct?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 0,
+        "explanation": "Statements I and II are correct as SEBI's 216th Board Meeting focused on strengthening disclosure norms and market infrastructure institutions. Statement III is false because Foreign Portfolio Investor registration was not banned."
+      },
+      {
+        "id": "ga3_9",
+        "syllabus_ref": "GA-U2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "moderate",
+        "question": "Under the Reserve Bank of India liquidity management framework, what is the exact function of the Standing Deposit Facility (SDF)?",
+        "options": [
+          "To provide emergency overnight loans to banks against government securities",
+          "To absorb excess liquidity from commercial banks without requiring them to pledge collateral",
+          "To lend long-term funds for infrastructure development",
+          "To regulate foreign exchange reserves directly",
+          "To control statutory liquidity ratio requirements"
+        ],
+        "correct_index": 1,
+        "explanation": "The Standing Deposit Facility (SDF) is a floor facility used by the Reserve Bank of India to absorb excess liquidity from commercial banks without needing them to provide government securities as collateral."
+      },
+      {
+        "id": "ga3_10",
+        "syllabus_ref": "GA-U2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Which of the following monetary policy instruments is primarily used by the Reserve Bank of India for fine-tuning short-term liquidity through variable interest rates rather than fixed repo rates?",
+        "options": [
+          "Cash Reserve Ratio (CRR)",
+          "Statutory Liquidity Ratio (SLR)",
+          "Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions",
+          "Bank Rate",
+          "Open Market Operations via permanent outright purchases"
+        ],
+        "correct_index": 2,
+        "explanation": "Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions are flexible Liquidity Adjustment Facility tools used by the RBI to manage short-term liquidity dynamically through market-determined bidding rates."
+      }
+    ]
+  },
+  "ga_generated_at": "2026-12-30T05:25:39.746378Z"
 }
