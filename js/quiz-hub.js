@@ -792,6 +792,29 @@ export async function renderQuizHub(container, {
     const sm = session.summary;
     const passed = sm.pct >= 30;
     const paceOk = sm.avgSec <= 36;
+    const activeFilter = session.reviewFilter || 'all';
+
+    const classified = session.questions.map((q, idx) => {
+      const chosen = session.responses[idx];
+      const status = chosen === undefined ? 'skipped' : chosen === q.correct_index ? 'correct' : 'wrong';
+      return { q, idx, chosen, status };
+    });
+    const filtered = activeFilter === 'all' ? classified : classified.filter((item) => item.status === activeFilter);
+
+    const filterLabelMap = {
+      all: `All (${sm.total})`,
+      correct: `Correct (${sm.correct})`,
+      wrong: `Wrong (${sm.wrong})`,
+      skipped: `Skipped (${sm.skipped})`,
+    };
+
+    const setFilterAndScroll = (nextFilter, shouldScroll = false) => {
+      session.reviewFilter = nextFilter;
+      renderSummary();
+      if (shouldScroll) {
+        container.querySelector('#review-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
 
     container.innerHTML = `
       <section class="section-card summary-hero">
@@ -812,10 +835,24 @@ export async function renderQuizHub(container, {
           </div>
         </div>
 
-        <div class="stat-tiles">
-          <div class="stat-tile"><div class="stat-tile-num" style="color:var(--accent);">+${sm.correct}</div><div class="stat-tile-label">Correct</div></div>
-          <div class="stat-tile"><div class="stat-tile-num" style="color:var(--redpen);">−${(sm.wrong * 0.25).toFixed(2)}</div><div class="stat-tile-label">${sm.wrong} Wrong</div></div>
-          <div class="stat-tile"><div class="stat-tile-num">${sm.skipped}</div><div class="stat-tile-label">Skipped</div></div>
+        <div class="stat-tiles" role="group" aria-label="Filter reviewed questions by result">
+          <button type="button" class="stat-tile stat-tile-filter is-filter-correct ${activeFilter === 'correct' ? 'is-active' : ''}" data-review-filter="correct" aria-pressed="${activeFilter === 'correct'}">
+            <div class="stat-tile-num" style="color:var(--accent);">+${sm.correct}</div>
+            <div class="stat-tile-label">Correct${activeFilter === 'correct' ? ' · Filtered' : ''}</div>
+          </button>
+          <button type="button" class="stat-tile stat-tile-filter is-filter-wrong ${activeFilter === 'wrong' ? 'is-active' : ''}" data-review-filter="wrong" aria-pressed="${activeFilter === 'wrong'}">
+            <div class="stat-tile-num" style="color:var(--redpen);">−${(sm.wrong * 0.25).toFixed(2)}</div>
+            <div class="stat-tile-label">${sm.wrong} Wrong${activeFilter === 'wrong' ? ' · Filtered' : ''}</div>
+          </button>
+          <button type="button" class="stat-tile stat-tile-filter is-filter-skipped ${activeFilter === 'skipped' ? 'is-active' : ''}" data-review-filter="skipped" aria-pressed="${activeFilter === 'skipped'}">
+            <div class="stat-tile-num">${sm.skipped}</div>
+            <div class="stat-tile-label">Skipped${activeFilter === 'skipped' ? ' · Filtered' : ''}</div>
+          </button>
+        </div>
+        <div class="filter-hint">
+          ${activeFilter === 'all'
+            ? 'Tap Correct, Wrong, or Skipped above to filter the review below.'
+            : `Showing ${filtered.length} ${activeFilter} question${filtered.length === 1 ? '' : 's'} — tap the active tile again to show all.`}
         </div>
 
         ${session.isMock ? `
@@ -841,9 +878,20 @@ export async function renderQuizHub(container, {
       </section>
 
       <section id="review-list" style="display:grid;gap:0.9rem;">
-        <h2 style="font-size:1.35rem;">Question-by-Question Review</h2>
-        ${session.questions.map((q, idx) => {
-          const chosen = session.responses[idx];
+        <div class="review-head">
+          <h2 style="font-size:1.35rem;margin:0;">Question-by-Question Review</h2>
+          <div class="review-filter-pills" role="group" aria-label="Review filter">
+            ${['all', 'correct', 'wrong', 'skipped'].map((key) => `
+              <button type="button" class="review-filter-pill ${activeFilter === key ? `is-active is-${key}` : ''}" data-pill-filter="${key}" aria-pressed="${activeFilter === key}">${filterLabelMap[key]}</button>
+            `).join('')}
+          </div>
+        </div>
+        ${filtered.length === 0 ? `
+          <div class="section-card" style="text-align:center;padding:1.65rem 1.25rem;">
+            <p style="margin:0 0 0.85rem;color:var(--ink-soft);">No ${activeFilter} questions in this attempt.</p>
+            <button type="button" class="btn btn-primary" data-pill-filter="all">Show All ${sm.total} Questions</button>
+          </div>
+        ` : filtered.map(({ q, idx, chosen }) => {
           const isBM = state.bookmarkedQs.includes(q.qKey);
           const isFl = state.flaggedQs.includes(q.qKey);
           const solMode = session.solTabs[idx] || 'shortcut';
@@ -891,6 +939,18 @@ export async function renderQuizHub(container, {
     container.querySelector('#btn-back-hub').addEventListener('click', () => { session = null; renderSetup(); });
     container.querySelector('#btn-scroll-review').addEventListener('click', () => {
       container.querySelector('#review-list').scrollIntoView({ behavior: 'smooth' });
+    });
+    container.querySelectorAll('[data-review-filter]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const key = b.dataset.reviewFilter;
+        const nextFilter = activeFilter === key ? 'all' : key;
+        setFilterAndScroll(nextFilter, false);
+      });
+    });
+    container.querySelectorAll('[data-pill-filter]').forEach((b) => {
+      b.addEventListener('click', () => {
+        setFilterAndScroll(b.dataset.pillFilter, false);
+      });
     });
     container.querySelectorAll('[data-rev-flag]').forEach((b) => {
       b.addEventListener('click', () => {
