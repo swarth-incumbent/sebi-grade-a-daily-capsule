@@ -2,6 +2,7 @@
   "day": 4,
   "date": "2026-12-31",
   "weekday": "Thursday",
+  "practice_generated_at": "2026-12-31T06:53:17.803872Z",
   "ga": {
     "story_title": "Union Budget 2026-27 Ka MasterPlan: Sarkari Karza aur Fiscal Deficit Ka Naya Safar",
     "story_subtitle": "Samajhiye kaise desh ke budget aur Public Debt-to-GDP glide path se aane wale saalo me aarthik anushashan banaya ja raha hai.",
@@ -260,5 +261,568 @@
       }
     ]
   },
-  "ga_generated_at": "2026-12-31T02:52:12.239980Z"
+  "ga_generated_at": "2026-12-31T02:52:12.239980Z",
+  "quant": {
+    "topic": "Number Properties, Divisibility & LCM/HCF",
+    "questions": [
+      {
+        "id": "q4_1",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "If the 9-digit number \\(78x3945y2\\) is divisible by \\(88\\) and \\(y\\) takes its largest possible value, what is the value of \\(5x + 2y\\)?",
+        "options": [
+          "14",
+          "19",
+          "23",
+          "28",
+          "34"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Check divisibility by \\(8\\) on \\(5y2 \\Rightarrow\\) largest \\(y = 9\\). Alternating sum for \\(11\\): \\((7+x+9+5+2)-(8+3+4+9) = x - 1 \\equiv 0 \\pmod{11} \\Rightarrow x = 1\\). Thus \\(5(1)+2(9)=23\\).",
+        "detailed_explanation": "Step 1: Since \\(88 = 8 \\times 11\\) and \\(\\gcd(8, 11) = 1\\), the number must be divisible by both \\(8\\) and \\(11\\).\nStep 2: For divisibility by \\(8\\), the last three digits \\(5y2\\) must be divisible by \\(8\\). Testing \\(y = 1, 5, 9\\) gives \\(512, 552, 592\\); the largest value is \\(y = 9\\).\nStep 3: For divisibility by \\(11\\), the difference between the sum of odd-placed digits \\((7 + x + 9 + 5 + 2 = 23 + x)\\) and even-placed digits \\((8 + 3 + 4 + 9 = 24)\\) must be a multiple of \\(11\\). So \\(x - 1 = 0 \\Rightarrow x = 1\\).\nStep 4: Therefore, \\(5x + 2y = 5(1) + 2(9) = 5 + 18 = 23\\)."
+      },
+      {
+        "id": "q4_2",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "The 8-digit number \\(42573k8m\\) (with non-zero digits \\(k, m\\)) is divisible by \\(72\\). What is the maximum possible value of \\(2k + 3m\\)?",
+        "options": [
+          "40",
+          "43",
+          "46",
+          "50",
+          "55"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "Digit sum \\(= 29 + k + m \\equiv 0 \\pmod{9} \\Rightarrow k + m \\in \\{7, 16\\}\\). To maximize \\(2k+3m\\), maximize \\(m\\) with \\(k+m=16\\): \\(m=8 \\Rightarrow k=8\\), check \\(888 \\div 8 = 111\\) (exact!). Thus \\(2(8)+3(8)=40\\).",
+        "detailed_explanation": "Step 1: Since \\(72 = 8 \\times 9\\) and \\(\\gcd(8, 9) = 1\\), the number must be divisible by both \\(8\\) and \\(9\\).\nStep 2: Sum of digits \\(= 4 + 2 + 5 + 7 + 3 + k + 8 + m = 29 + k + m\\). For divisibility by \\(9\\) with \\(1 \\le k, m \\le 9\\), we need \\(k + m = 7\\) or \\(k + m = 16\\).\nStep 3: For divisibility by \\(8\\), the last three digits \\(k8m\\) must be divisible by \\(8\\), so \\(8m\\) must be divisible by \\(4\\), forcing \\(m \\in \\{4, 8\\}\\) (since \\(m \\ne 0\\)).\nStep 4: Checking \\(k + m = 16\\): \\((k, m) = (8, 8)\\) gives last three digits \\(888\\), and \\(888 \\div 8 = 111\\) (exact). Hence \\(2k + 3m = 2(8) + 3(8) = 40\\)."
+      },
+      {
+        "id": "q4_3",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "What is the remainder when the expression below is divided by \\(13\\)? \\[ 3^{65} + 5^{42} \\]",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "8"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "Notice \\(3^3 = 27 \\equiv 1 \\pmod{13}\\) and \\(5^2 = 25 \\equiv -1 \\pmod{13}\\). So \\(3^{65} = (3^3)^{21}\\cdot 3^2 \\equiv 9\\) and \\(5^{42} = (5^2)^{21} \\equiv -1\\). Remainder \\(= 9 + (-1) = 8\\).",
+        "detailed_explanation": "Step 1: Find small powers close to multiples of \\(13\\): \\(3^3 = 27 = 2(13) + 1 \\equiv 1 \\pmod{13}\\).\nStep 2: Rewrite \\(3^{65} = (3^3)^{21} \\times 3^2 \\equiv 1^{21} \\times 9 = 9 \\pmod{13}\\).\nStep 3: Similarly, \\(5^2 = 25 = 2(13) - 1 \\equiv -1 \\pmod{13}\\), so \\(5^{42} = (5^2)^{21} \\equiv (-1)^{21} = -1 \\pmod{13}\\).\nStep 4: Adding remainders: \\(9 + (-1) = 8\\). Since \\(0 \\le 8 < 13\\), the exact remainder is \\(8\\)."
+      },
+      {
+        "id": "q4_4",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Using negative remainders, find the remainder when the product below is divided by \\(19\\): \\[ 197 \\times 203 \\times 214 \\times 221 \\]",
+        "options": [
+          "4",
+          "7",
+          "9",
+          "12",
+          "15"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Replace mod \\(19\\): \\(7 \\times (-6) \\times 5 \\times (-7) = 49 \\times 30\\). Since \\(49 \\equiv 11\\) and \\(30 \\equiv 11\\), product \\(\\equiv 121 = 6(19)+7 \\Rightarrow 7\\).",
+        "detailed_explanation": "Step 1: Divide each factor by \\(19\\) and keep the smallest remainder (positive or negative): \\(197 = 10(19) + 7 \\equiv 7\\); \\(203 = 11(19) - 6 \\equiv -6\\); \\(214 = 11(19) + 5 \\equiv 5\\); \\(221 = 12(19) - 7 \\equiv -7\\).\nStep 2: Multiply the remainders: \\(7 \\times (-6) \\times 5 \\times (-7) = (+49) \\times 30\\).\nStep 3: Reduce each term mod \\(19\\): \\(49 = 2(19) + 11 \\equiv 11\\) and \\(30 = 19 + 11 \\equiv 11\\).\nStep 4: \\(11 \\times 11 = 121 = 6(19) + 7\\), so the final remainder is \\(7\\)."
+      },
+      {
+        "id": "q4_5",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "A positive integer \\(N\\), when divided successively by \\(5\\), \\(7\\), and \\(8\\), leaves remainders \\(4\\), \\(5\\), and \\(3\\) respectively. What is the remainder when \\(N\\) is divided by \\(28\\)?",
+        "options": [
+          "8",
+          "13",
+          "18",
+          "22",
+          "25"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Work backward with smallest last quotient \\(0\\): \\(0\\times 8 + 3 = 3 \\Rightarrow 3\\times 7 + 5 = 26 \\Rightarrow 26\\times 5 + 4 = 134\\). Divide by \\(28\\): \\(134 = 28(4) + 22\\).",
+        "detailed_explanation": "Step 1: In successive division, each new division acts on the previous quotient. Taking the final quotient as \\(k\\): last step \\(= 8k + 3\\).\nStep 2: Previous step \\(= 7(8k + 3) + 5 = 56k + 26\\).\nStep 3: Original number \\(N = 5(56k + 26) + 4 = 280k + 134\\).\nStep 4: Since \\(280\\) is an exact multiple of \\(28\\), the remainder of \\(N \\div 28\\) equals the remainder of \\(134 \\div 28 = 4\\) remainder \\(22\\)."
+      },
+      {
+        "id": "q4_6",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Let \\(d\\) be the greatest number that divides \\(1094\\), \\(1526\\), and \\(2174\\) leaving the exact same remainder \\(r\\) in each case. What is the value of \\(d + r\\)?",
+        "options": [
+          "202",
+          "212",
+          "218",
+          "224",
+          "230"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "If remainder is identical, \\(d = \\gcd\\) of pairwise differences: \\(\\gcd(432, 648, 1080) = 216\\). Divide \\(1094\\) by \\(216\\): \\(1094 = 5(216) + 14 \\Rightarrow r = 14\\). So \\(d + r = 230\\).",
+        "detailed_explanation": "Step 1: When three numbers leave the same remainder \\(r\\) on division by \\(d\\), their differences are exact multiples of \\(d\\).\nStep 2: Compute differences: \\(1526 - 1094 = 432\\), \\(2174 - 1526 = 648\\), and \\(2174 - 1094 = 1080\\).\nStep 3: Take Highest Common Factor (HCF): \\(432 = 2 \\times 216\\), \\(648 = 3 \\times 216\\), \\(1080 = 5 \\times 216\\), so \\(d = 216\\).\nStep 4: Find the common remainder: \\(1094 \\div 216 = 5\\) with remainder \\(r = 14\\) (check: \\(1526 = 7\\times 216 + 14\\), \\(2174 = 10\\times 216 + 14\\)). Therefore \\(d + r = 216 + 14 = 230\\)."
+      },
+      {
+        "id": "q4_7",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "What is the least 4-digit number which, when divided by \\(12\\), \\(15\\), \\(18\\), and \\(20\\), leaves remainders \\(7\\), \\(10\\), \\(13\\), and \\(15\\) respectively?",
+        "options": [
+          "1065",
+          "1070",
+          "1075",
+          "1085",
+          "1250"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Notice constant gap \\(d - r = 5\\). Find \\(\\text{LCM}(12, 15, 18, 20) = 180\\). Least 4-digit multiple is \\(180 \\times 6 = 1080\\). Subtract the gap: \\(1080 - 5 = 1075\\).",
+        "detailed_explanation": "Step 1: Compare each divisor with its remainder: \\(12 - 7 = 5\\), \\(15 - 10 = 5\\), \\(18 - 13 = 5\\), and \\(20 - 15 = 5\\). So \\((N + 5)\\) is divisible by all four numbers.\nStep 2: Calculate Least Common Multiple (LCM): \\(12 = 2^2\\cdot 3\\), \\(15 = 3\\cdot 5\\), \\(18 = 2\\cdot 3^2\\), \\(20 = 2^2\\cdot 5 \\Rightarrow \\text{LCM} = 2^2 \\cdot 3^2 \\cdot 5 = 180\\).\nStep 3: Thus \\(N = 180k - 5\\). For \\(N \\ge 1000\\), test \\(k = 5 \\Rightarrow 895\\) (3 digits) and \\(k = 6 \\Rightarrow 1080 - 5 = 1075\\).\nStep 4: Quick check: \\(1075 = 89(12)+7 = 71(15)+10 = 59(18)+13 = 53(20)+15\\)."
+      },
+      {
+        "id": "q4_8",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "The HCF and LCM of two positive integers are \\(18\\) and \\(1080\\) respectively. If neither number equals \\(18\\), what is the minimum possible sum of the two numbers?",
+        "options": [
+          "306",
+          "324",
+          "342",
+          "360",
+          "414"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "Write numbers as \\(18x, 18y\\) with \\(\\gcd(x, y)=1\\) and \\(xy = \\frac{1080}{18} = 60\\). Closest coprime pair is \\((5, 12)\\) (skip \\((6, 10)\\) since \\(\\gcd=2\\)!). Minimum sum \\(= 18(5 + 12) = 306\\).",
+        "detailed_explanation": "Step 1: Let the two numbers be \\(18x\\) and \\(18y\\), where \\(x\\) and \\(y\\) are coprime (no common factor other than \\(1\\)).\nStep 2: Using \\(\\text{Product} = \\text{HCF} \\times \\text{LCM}\\): \\(18x \\times 18y = 18 \\times 1080 \\Rightarrow xy = \\frac{1080}{18} = 60\\).\nStep 3: List all factor pairs of \\(60\\) excluding \\((1, 60)\\): \\((2, 30)\\) not coprime, \\((3, 20)\\) coprime, \\((4, 15)\\) coprime, \\((5, 12)\\) coprime, \\((6, 10)\\) not coprime (trap!).\nStep 4: Sums of \\(x + y\\) for valid pairs are \\(23\\), \\(19\\), and \\(17\\). Minimum sum \\(= 18 \\times 17 = 306\\) (numbers \\(90\\) and \\(216\\))."
+      },
+      {
+        "id": "q4_9",
+        "syllabus_ref": "QA-U1.4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Four automated signals flash at intervals of \\(12\\), \\(18\\), \\(24\\), and \\(30\\) seconds respectively. If they flash together at \\(09{:}00{:}00\\), how many times in total will they flash together from \\(09{:}00{:}00\\) up to and including \\(09{:}54{:}00\\)?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "12"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "\\(\\text{LCM}(12, 18, 24, 30) = 360\\text{ s} = 6\\text{ min}\\). Over \\(54\\text{ min}\\): \\(\\frac{54}{6} = 9\\) intervals, plus \\(1\\) for the initial flash at \\(09{:}00{:}00 \\Rightarrow 10\\) times.",
+        "detailed_explanation": "Step 1: Find the exact repeat cycle using the Least Common Multiple (LCM): \\(12 = 2^2\\cdot 3\\), \\(18 = 2\\cdot 3^2\\), \\(24 = 2^3\\cdot 3\\), \\(30 = 2\\cdot 3\\cdot 5 \\Rightarrow \\text{LCM} = 2^3 \\cdot 3^2 \\cdot 5 = 360\\) seconds.\nStep 2: Convert to minutes: \\(\\frac{360}{60} = 6\\) minutes.\nStep 3: Total elapsed span is \\(54\\) minutes, so they flash together after \\(\\frac{54}{6} = 9\\) intervals (at \\(09{:}06, 09{:}12, \\dots, 09{:}54\\)).\nStep 4: Include the starting simultaneous flash at \\(09{:}00{:}00\\): \\(9 + 1 = 10\\) times (forgetting \\(+1\\) is the classic trap giving \\(9\\))."
+      },
+      {
+        "id": "q4_10",
+        "syllabus_ref": "QA-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Simplify: \\[ \\left(2\\frac{1}{4}\\text{ of }\\frac{16}{9}\\right) + \\frac{19^2 - \\sqrt{1369}}{\\sqrt[3]{729}} - \\frac{3^4}{9} = \\text{?} \\]",
+        "options": [
+          "27",
+          "31",
+          "34",
+          "39",
+          "44"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "\\(\\frac{9}{4}\\times\\frac{16}{9} = 4\\); \\(\\frac{361 - 37}{9} = \\frac{324}{9} = 36\\); \\(\\frac{81}{9} = 9\\). Result \\(= 4 + 36 - 9 = 31\\).",
+        "detailed_explanation": "Step 1: Resolve 'of' first: \\(2\\frac{1}{4} \\times \\frac{16}{9} = \\frac{9}{4} \\times \\frac{16}{9} = 4\\).\nStep 2: Evaluate powers and roots: \\(19^2 = 361\\), \\(\\sqrt{1369} = 37\\), and \\(\\sqrt[3]{729} = 9\\). So \\(\\frac{361 - 37}{9} = \\frac{324}{9} = 36\\).\nStep 3: Evaluate the last term: \\(\\frac{3^4}{9} = \\frac{81}{9} = 9\\).\nStep 4: Combine left to right: \\(4 + 36 - 9 = 31\\)."
+      },
+      {
+        "id": "q4_11",
+        "syllabus_ref": "QA-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Solve for \\(x\\) and then find \\(x^2 + 3x + 5\\): \\[ 2^{3x - 1} \\times 4^{x + 1} = 8^{x + 3} \\]",
+        "options": [
+          "33",
+          "37",
+          "42",
+          "48",
+          "55"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "Equate base-\\(2\\) exponents: \\((3x - 1) + 2(x + 1) = 3(x + 3) \\Rightarrow 5x + 1 = 3x + 9 \\Rightarrow x = 4\\). Substitute: \\(16 + 12 + 5 = 33\\).",
+        "detailed_explanation": "Step 1: Express every base as a power of \\(2\\): \\(4 = 2^2\\) and \\(8 = 2^3\\).\nStep 2: Equation becomes \\(2^{3x - 1} \\times 2^{2x + 2} = 2^{3x + 9} \\Rightarrow 2^{5x + 1} = 2^{3x + 9}\\).\nStep 3: Equate exponents: \\(5x + 1 = 3x + 9 \\Rightarrow 2x = 8 \\Rightarrow x = 4\\).\nStep 4: Evaluate \\(x^2 + 3x + 5 = 4^2 + 3(4) + 5 = 16 + 12 + 5 = 33\\)."
+      },
+      {
+        "id": "q4_12",
+        "syllabus_ref": "QA-U1.2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "moderate",
+        "question": "What approximate value should come in place of \\(?\\)? \\[ (47.92\\%\\text{ of }625.18) + \\left(\\sqrt{2601.4} \\times 5.96\\right) - (18.08)^2 \\approx \\text{?} \\]",
+        "options": [
+          "264",
+          "270",
+          "276",
+          "282",
+          "288"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Round smartly: \\(48\\% \\text{ of } 625 = \\frac{12}{25}\\times 625 = 300\\); \\(\\sqrt{2601} = 51\\), \\(51 \\times 6 = 306\\); \\(18^2 = 324\\). So \\(300 + 306 - 324 = 282\\).",
+        "detailed_explanation": "Step 1: Round each figure to the nearest clean benchmark: \\(47.92\\% \\approx 48\\%\\), \\(625.18 \\approx 625\\), \\(\\sqrt{2601.4} \\approx \\sqrt{2601} = 51\\), \\(5.96 \\approx 6\\), and \\(18.08^2 \\approx 18^2 = 324\\).\nStep 2: Swap/convert percentage: \\(48\\%\\) of \\(625 = 625\\%\\) of \\(48 = \\frac{25}{4} \\times 48 = 300\\).\nStep 3: Multiply: \\(51 \\times 6 = 306\\).\nStep 4: Combine: \\(300 + 306 - 324 = 282\\)."
+      },
+      {
+        "id": "q4_13",
+        "syllabus_ref": "QA-U1.2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "What approximate value should replace \\(?\\)? \\[ \\left(\\sqrt[3]{2197.12} \\times 14.98\\right) + (84.03\\%\\text{ of }450.2) - (11.96)^2 \\approx \\text{?} \\]",
+        "options": [
+          "409",
+          "418",
+          "429",
+          "438",
+          "448"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "\\(\\sqrt[3]{2197} = 13\\), \\(13\\times 15 = 195\\); \\(84\\%\\text{ of }450 = 4.5 \\times 84 = 378\\); \\(12^2 = 144\\). Thus \\(195 + 378 - 144 = 429\\).",
+        "detailed_explanation": "Step 1: Round values: \\(\\sqrt[3]{2197.12} \\approx \\sqrt[3]{2197} = 13\\), \\(14.98 \\approx 15\\), \\(84.03\\% \\approx 84\\%\\), \\(450.2 \\approx 450\\), and \\(11.96^2 \\approx 12^2 = 144\\).\nStep 2: \\(13 \\times 15 = 195\\).\nStep 3: Use percentage swap: \\(84\\%\\) of \\(450 = 450\\%\\) of \\(84 = 4.5 \\times 84 = 336 + 42 = 378\\).\nStep 4: Combine: \\(195 + 378 - 144 = 573 - 144 = 429\\)."
+      },
+      {
+        "id": "q4_14",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Evaluate using exact percentage-to-fraction equivalents: \\[ (18.75\\%\\text{ of }384) + (38.46\\%\\text{ of }520) - (16.67\\%\\text{ of }468) = \\text{?} \\]",
+        "options": [
+          "169",
+          "176",
+          "182",
+          "188",
+          "194"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "\\(\\frac{3}{16}\\times 384 = 72\\); \\(\\frac{5}{13}\\times 520 = 200\\); \\(\\frac{1}{6}\\times 468 = 78\\). Result \\(= 72 + 200 - 78 = 194\\).",
+        "detailed_explanation": "Step 1: Recall exact conversions: \\(18.75\\% = \\frac{3}{16}\\), \\(38.46\\% = \\frac{5}{13}\\) (since \\(\\frac{1}{13} \\approx 7.69\\%\\)), and \\(16.67\\% = \\frac{1}{6}\\).\nStep 2: Multiply each term: \\(\\frac{3}{16} \\times 384 = 3 \\times 24 = 72\\); \\(\\frac{5}{13} \\times 520 = 5 \\times 40 = 200\\); \\(\\frac{1}{6} \\times 468 = 78\\).\nStep 3: Combine: \\(72 + 200 - 78 = 272 - 78 = 194\\)."
+      },
+      {
+        "id": "q4_15",
+        "syllabus_ref": "QA-U1.3",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "A mutual fund Net Asset Value (NAV) first increases by \\(14.28\\%\\), then falls by \\(16.67\\%\\), and finally increases by \\(27.27\\%\\) to reach \\(₹1{,}200\\). What was its original value?",
+        "options": [
+          "₹945",
+          "₹990",
+          "₹1,020",
+          "₹1,050",
+          "₹1,100"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Chain fractions: \\(\\frac{8}{7} \\times \\frac{5}{6} \\times \\frac{14}{11} = \\frac{40}{33}\\) (cancel \\(7\\) into \\(14\\)). Original \\(= 1200 \\times \\frac{33}{40} = 30 \\times 33 = ₹990\\).",
+        "detailed_explanation": "Step 1: Convert percentage shifts to multipliers: \\(+14.28\\% = +\\frac{1}{7} \\Rightarrow \\times\\frac{8}{7}\\); \\(-16.67\\% = -\\frac{1}{6} \\Rightarrow \\times\\frac{5}{6}\\); \\(+27.27\\% = +\\frac{3}{11} \\Rightarrow \\times\\frac{14}{11}\\).\nStep 2: Multiply the three factors together: \\(\\frac{8}{7} \\times \\frac{5}{6} \\times \\frac{14}{11} = \\frac{8 \\times 5 \\times 2}{6 \\times 11} = \\frac{80}{66} = \\frac{40}{33}\\).\nStep 3: Solve \\(\\text{Original} \\times \\frac{40}{33} = ₹1{,}200 \\Rightarrow \\text{Original} = 1200 \\times \\frac{33}{40} = ₹990\\)."
+      }
+    ]
+  },
+  "reasoning": {
+    "topic": "Syllogisms — 'Only a few' & 'Only'",
+    "questions": [
+      {
+        "id": "r4_1",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Statements:\n1. Only a few Pens are Quills.\n2. No Quill is a Ruler.\n\nConclusions:\nI. All Pens being Quills is a possibility.\nII. Some Pens are not Rulers.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "'Only a few P are Q' = Some P are Q + Some P are NOT Q → kills 'All P are Q' forever (I is false). The P∩Q slice stays outside R (II is true).",
+        "detailed_explanation": "Step 1: 'Only a few Pens are Quills' has two definite parts: (a) Some Pens are Quills, and (b) Some Pens are NOT Quills.\nStep 2: Conclusion I asks if 'All Pens are Quills' is possible — directly contradicted by part (b), so I does NOT follow.\nStep 3: Because some Pens are Quills and no Quill is a Ruler, that shared group of Pens can never be Rulers. Therefore II definitely follows."
+      },
+      {
+        "id": "r4_2",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Statements:\n1. Only Bonds are Coupons.\n2. Only a few Bonds are Debentures.\n\nConclusions:\nI. No Coupon is a Debenture.\nII. All Debentures being Bonds is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "'Only B are C' locks C exclusively inside B → No C is D (I true). 'Only a few B are D' is one-way: B→D is restricted, NOT D→B, so All D can fit inside B (II true).",
+        "detailed_explanation": "Step 1: 'Only Bonds are Coupons' means ALL Coupons are Bonds AND Coupons cannot belong to any other category (here, Debentures). Hence No Coupon is a Debenture — I definitely follows.\nStep 2: 'Only a few Bonds are Debentures' restricts Bonds (Some B are D and Some B are not D), but places NO restriction on whether all Debentures lie inside Bonds.\nStep 3: Thus 'All Debentures being Bonds' is a valid possibility — II also follows. Both I and II follow."
+      },
+      {
+        "id": "r4_3",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Statements:\n1. Only a few Ledgers are Memos.\n2. Only a few Memos are Notes.\n\nConclusions:\nI. All Memos being Ledgers is a possibility.\nII. All Memos being Notes is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "One-way trap: 'Only a few L are M' leaves 'All M in L' possible (I true). 'Only a few M are N' guarantees 'Some M are NOT N', killing 'All M in N' (II false).",
+        "detailed_explanation": "Step 1: Statement 1 means Some Ledgers are Memos and Some Ledgers are not Memos. It does NOT stop all Memos from being inside Ledgers, so Conclusion I is a valid possibility.\nStep 2: Statement 2 means Some Memos are Notes and Some Memos are NOT Notes.\nStep 3: Because some Memos definitely cannot be Notes, 'All Memos being Notes' is impossible — Conclusion II does NOT follow."
+      },
+      {
+        "id": "r4_4",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Statements:\n1. Only a few Grants are Hedges.\n2. Only a few Hedges are Journals.\n\nConclusions:\nI. All Grants are Journals.\nII. No Grant is a Journal.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Classic false Either–Or trap! 'All' + 'No' is NEVER a complementary pair — 'Some G are J and Some G are not J' makes BOTH false simultaneously → Neither follows.",
+        "detailed_explanation": "Step 1: Neither statement directly links Grants and Journals, so neither 'All Grants are Journals' nor 'No Grant is a Journal' follows definitely.\nStep 2: Check for Either–Or: a valid Either–Or needs a universal–particular complementary pair (Some + No, or All + Some not), NOT All + No.\nStep 3: If some Grants overlap Journals and some Grants stay outside Journals, BOTH Conclusion I and Conclusion II fail at the same time. Hence Neither follows."
+      },
+      {
+        "id": "r4_5",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Statements:\n1. Only a few Audits are Checks.\n2. Some Checks are Reports.\n\nConclusions:\nI. Some Audits are Reports.\nII. No Audit is a Report.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "No direct definite link between Audits and Reports → both individually false. Same subjects (A, R) + positive/negative pair (Some + No) → Either I or II follows!",
+        "detailed_explanation": "Step 1: 'Only a few Audits are Checks' and 'Some Checks are Reports' create no definite overlap between Audits and Reports (nor definite separation).\nStep 2: So individually both Conclusion I and Conclusion II are false.\nStep 3: Now check Either–Or conditions: (a) both are individually false, (b) identical elements (Audits, Reports), (c) complementary pair (Some + No). All three hold, so Either I or II follows."
+      },
+      {
+        "id": "r4_6",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Statements:\n1. Only Permits are Quotas.\n2. Only a few Permits are Rebates.\n3. All Rebates are Subsidies.\n\nConclusions:\nI. No Quota is a Subsidy.\nII. Some Subsidies are not Permits.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "'Only Permits are Quotas' locks Quotas away from EVERY other term (R, S) → No Quota is a Subsidy (I true). All Subsidies can fit inside Permits → II is not definite (false).",
+        "detailed_explanation": "Step 1: 'Only Permits are Quotas' means All Quotas are Permits, and Quotas cannot intersect Rebates or Subsidies at all. Therefore No Quota is a Subsidy (Conclusion I follows).\nStep 2: 'Only a few Permits are Rebates' means some Permits are Rebates and some Permits are not Rebates, while 'All Rebates are Subsidies' places Rebates inside Subsidies.\nStep 3: However, the entire Subsidy circle can still sit completely inside Permits (with Rebates inside it). Thus 'Some Subsidies are not Permits' is NOT definite — II does NOT follow."
+      },
+      {
+        "id": "r4_7",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Statements:\n1. Only a few Funds are Grants.\n2. Only a few Grants are Hedges.\n\nConclusions:\nI. All Funds are Hedges.\nII. Some Funds are not Hedges.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Exact same order (Funds → Hedges) + 'All + Some not' is a true complementary pair! Neither is individually definite → Either I or II follows.",
+        "detailed_explanation": "Step 1: No definite relation connects Funds directly to Hedges, so 'All Funds are Hedges' can fail, and 'Some Funds are not Hedges' can also fail (it is possible to draw all Funds inside Hedges without breaking either statement).\nStep 2: Check Either–Or: both are individually false, share identical subject–predicate order (Funds, Hedges), and form the exact logical contradiction 'All' vs 'Some not'.\nStep 3: In every possible Venn diagram, either every Fund is a Hedge or at least one Fund is not. Hence Either I or II follows."
+      },
+      {
+        "id": "r4_8",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Statements:\n1. Only a few Assets are Bills.\n2. No Bill is a Coin.\n3. Only a few Deeds are Coins.\n\nConclusions:\nI. Some Assets are not Coins.\nII. Some Deeds are not Bills.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "Bridge across 'No B is C': A∩B is barred from C (I true) and D∩C is barred from B (II true) → Both follow!",
+        "detailed_explanation": "Step 1: From Statement 1, some Assets are Bills. From Statement 2, no Bill is a Coin. So the Assets that are Bills can never be Coins — Conclusion I definitely follows.\nStep 2: From Statement 3, some Deeds are Coins. Since no Coin is a Bill, the Deeds that are Coins can never be Bills — Conclusion II definitely follows.\nStep 3: Therefore, Both conclusions I and II follow."
+      },
+      {
+        "id": "r4_9",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Statements:\n1. Only a few Keys are Locks.\n2. All Metals are Locks.\n\nConclusions:\nI. Some Keys are Metals.\nII. No Key being a Metal is a possibility.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Metals sit inside Locks, NOT forced into the K∩L slice → 'Some K are M' is not definite (I false), so 'No K is M' stays completely possible (II true).",
+        "detailed_explanation": "Step 1: Statement 1 guarantees some Keys overlap Locks and some Keys lie outside Locks. Statement 2 puts all Metals inside Locks.\nStep 2: Metals can be placed entirely inside the part of Locks that does NOT overlap Keys.\nStep 3: Therefore Conclusion I ('Some Keys are Metals') does NOT definitely follow, while Conclusion II ('No Key being a Metal is a possibility') definitely holds."
+      },
+      {
+        "id": "r4_10",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Statements:\nP ≥ Q = R ≤ S; T ≤ R < U; V = S\n\nConclusions:\nI. V > T\nII. P > S",
+        "options": [
+          "Only conclusion I is true",
+          "Only conclusion II is true",
+          "Either conclusion I or II is true",
+          "Neither conclusion I nor II is true",
+          "Both conclusions I and II are true"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "V = S ≥ R ≥ T gives V ≥ T (NOT strictly V > T → I false). P ≥ R ≤ S has opposite gates around R → II false. Test all-equal values: both fail → Neither.",
+        "detailed_explanation": "Step 1: Connect V to T: V = S ≥ R ≥ T ⇒ V ≥ T. Since equality is allowed (V = S = R = T), strict 'V > T' is NOT definitely true.\nStep 2: Connect P to S: P ≥ Q = R ≤ S. The direction flips at R (≥ then ≤), so no definite relation holds between P and S.\nStep 3: Both conclusions fail simultaneously when all variables except U are equal. Hence Neither conclusion is true."
+      },
+      {
+        "id": "r4_11",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Statements:\nA > B ≥ C = D; E ≤ D < F; G ≥ F\n\nConclusions:\nI. A > E\nII. G > C",
+        "options": [
+          "Only conclusion I is true",
+          "Only conclusion II is true",
+          "Either conclusion I or II is true",
+          "Neither conclusion I nor II is true",
+          "Both conclusions I and II are true"
+        ],
+        "correct_index": 4,
+        "shortcut_method": "Gate check: A→E is (> ≥ = ≥) with one strict '>' → A > E (I true). G→C is (≥ > =) with one strict '>' → G > C (II true). Both true!",
+        "detailed_explanation": "Step 1: Trace A to E: A > B ≥ C = D ≥ E. Every inequality faces the same way and includes the strict '>' between A and B, so A > E definitely holds.\nStep 2: Trace G to C: G ≥ F > D = C. Every inequality faces the same way and includes the strict '>' between F and D, so G > C definitely holds.\nStep 3: Therefore, Both conclusions I and II are true."
+      },
+      {
+        "id": "r4_12",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Coded Symbols:\n'X @ Y' means X > Y\n'X # Y' means X ≥ Y\n'X % Y' means X < Y\n'X & Y' means X ≤ Y\n'X * Y' means X = Y\n\nStatements: M # N * P; Q @ P; R & M; N % S\n\nConclusions:\nI. Q # M\nII. S @ P",
+        "options": [
+          "Only conclusion I is true",
+          "Only conclusion II is true",
+          "Either conclusion I or II is true",
+          "Neither conclusion I nor II is true",
+          "Both conclusions I and II are true"
+        ],
+        "correct_index": 1,
+        "shortcut_method": "Decode quickly: Q > P = N ≤ M (gates clash at N → I false). S > N = P → S > P (II true). Only II follows.",
+        "detailed_explanation": "Step 1: Decode statements: M ≥ N = P, Q > P, R ≤ M, and N < S (so S > N).\nStep 2: Conclusion I asks Q ≥ M. Bridging via P and N gives Q > P = N ≤ M — opposite directions at N, so no definite relation holds (I is false).\nStep 3: Conclusion II asks S > P. Bridging via N gives S > N = P ⇒ S > P definitely holds (II is true)."
+      },
+      {
+        "id": "r4_13",
+        "syllabus_ref": "RE-U1.1",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "hard",
+        "question": "Coded Symbols:\n'X @ Y' means X is not smaller than Y\n'X # Y' means X is neither smaller nor equal to Y\n'X % Y' means X is not greater than Y\n'X & Y' means X is neither greater nor equal to Y\n'X * Y' means X is neither greater nor smaller than Y\n\nStatements: K @ L * M; M % N\n\nConclusions:\nI. K # N\nII. K % N",
+        "options": [
+          "Only conclusion I is true",
+          "Only conclusion II is true",
+          "Either conclusion I or II is true",
+          "Neither conclusion I nor II is true",
+          "Both conclusions I and II are true"
+        ],
+        "correct_index": 2,
+        "shortcut_method": "Decode: @ = ≥, # = >, % = ≤, & = <, * = =. Chain: K ≥ L = M ≤ N (opposite gates → uncertain). Together I (>) and II (≤) cover all 3 cases (>, =, <) → Either I or II!",
+        "detailed_explanation": "Step 1: Translate the negated phrases: 'not smaller' = ≥ (@), 'neither smaller nor equal' = > (#), 'not greater' = ≤ (%), 'neither greater nor equal' = < (&), 'neither greater nor smaller' = = (*).\nStep 2: Statements become K ≥ L = M ≤ N. Opposite signs around M mean neither K > N nor K ≤ N is individually definite.\nStep 3: Since for any two numbers either K > N holds or K ≤ N holds (covering >, <, and = completely), Either conclusion I or II is true."
+      },
+      {
+        "id": "r4_14",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "moderate",
+        "question": "Statements:\n1. All Wallets are Cards.\n2. Some Cards are Coins.\n3. No Coin is a Note.\n\nConclusions:\nI. Some Cards are not Notes.\nII. Some Wallets are Coins.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 0,
+        "shortcut_method": "The X∩Y part is locked outside Z → Some Cards are not Notes (I true). Wallets sit inside Cards with no forced link to Coins (II false).",
+        "detailed_explanation": "Step 1: Some Cards are Coins, and no Coin is a Note. Therefore, those Cards that are Coins can never be Notes — Conclusion I definitely follows.\nStep 2: All Wallets are inside Cards, while Some Cards overlap Coins. We can easily keep the Wallet circle disjoint from Coins.\nStep 3: So Conclusion II does NOT definitely follow. Only I follows."
+      },
+      {
+        "id": "r4_15",
+        "syllabus_ref": "RE-U1.2",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Statements:\n1. No Equity is a Future.\n2. Some Futures are Gold.\n\nConclusions:\nI. Some Equities are not Gold.\nII. All Gold are Equities.",
+        "options": [
+          "Only conclusion I follows",
+          "Only conclusion II follows",
+          "Either conclusion I or II follows",
+          "Neither conclusion I nor II follows",
+          "Both conclusions I and II follow"
+        ],
+        "correct_index": 3,
+        "shortcut_method": "Classic direction trap! Some Gold are NOT Equities (G∩F stays out of E), NOT 'Some E are not G' — All E can fit inside G (I false, II false) → Neither follows.",
+        "detailed_explanation": "Step 1: From 'Some Futures are Gold' and 'No Equity is a Future', the true definite conclusion is 'Some Gold are NOT Equities' (which kills Conclusion II immediately).\nStep 2: Do NOT reverse 'Some Gold are not Equities' into 'Some Equities are not Gold' — all Equities can still sit completely inside Gold without violating either statement.\nStep 3: Hence Conclusion I also fails, and Neither conclusion follows."
+      }
+    ]
+  },
+  "descriptive_english": {
+    "task_type": "precis",
+    "prompt": "Why Household Savings Are Shifting from Physical Assets to Equities",
+    "structure_guide": "Day-4 Focus — Cutting Examples & Redundancies: Read once to extract the central cause–benefit–caution arc, then compress to ~1/3rd (101–125 words, including a crisp 4–6 word Title on Line 1). Drop illustrative clutter (festival names, city lists, ₹500 SIP figures) and collapse repeated phrases into one crisp sentence per idea in neutral, third-person prose.",
+    "passage": "For decades, Indian households treated tangible holdings as the default vault for family wealth, relying heavily on residential plots, apartment units, and gold jewellery bought during weddings and auspicious festivals such as Akshaya Tritiya and Dhanteras. Such entrenched habits reflected both cultural comfort and relatively shallow trust in formal financial instruments. Today, however, a decisive structural shift is clearly underway as domestic savings steadily migrate from physical assets toward financial markets, especially equities and equity-oriented mutual funds. Several mutually reinforcing economic and technological forces explain this transformation. First, real-estate ownership carries steep entry costs, poor liquidity, opaque pricing, heavy stamp duties, and recurring maintenance expenses—a family needing urgent hospital funds often waits months before finding a serious buyer willing to pay fair market value. Second, seamless digital onboarding has erased legacy paperwork and friction: opening a dematerialised account now takes mere minutes on a smartphone, while instant payment rails allow salaried workers and small shopkeepers in growing cities such as Indore, Surat, and Coimbatore to start automated monthly systematic investment plans with sums as modest as ₹500. Third, steadily improving financial literacy, transparent fee disclosures, clear electronic account statements, and tighter oversight by market regulators have reduced fears of sudden fraud or broker default, encouraging younger earners to stay calmly invested through temporary market swings rather than panic-selling whenever gloomy headlines appear. Fourth, persistent inflation has repeatedly shown families that idle bank deposits, locked savings accounts, and unrented flats often erode real purchasing power after taxes, whereas diversified equity portfolios have historically compounded at a healthier pace over multi-year horizons. Even so, this historic transition demands careful prudence and self-control. Unregistered social media influencers promising effortless quick gains, excessive speculation in short-dated derivatives, and blind herd buying can wipe out hard-earned savings overnight. Ultimately, shifting household wealth into equities can deepen domestic capital pools, lower India's dependence on volatile foreign inflows, and fund long-term infrastructure and business growth—provided households pair convenient digital access with disciplined asset allocation, steady patience, and realistic risk awareness.",
+    "questions": [],
+    "model_answer": "Shifting Indian Household Savings to Equities\n\nIndian households are gradually moving savings away from traditional physical assets such as property and gold toward financial equities and mutual funds. Physical holdings suffer from high entry costs, low liquidity, hidden pricing, and upkeep expenses, whereas inflation erodes post-tax returns on idle deposits. Meanwhile, smartphone-based account opening, instant digital payments, wider financial literacy, and stricter regulatory oversight have lowered barriers and built retail confidence in long-term market investing. Although risky speculation, misleading online tips, and herd behaviour threaten unprepared savers, a disciplined shift into equities can strengthen domestic capital, reduce reliance on volatile foreign inflows, and finance long-term national growth—provided investors combine easy access with sound asset allocation and realistic risk awareness.",
+    "model_notes": [
+      "Exact length discipline: 113 body words (119 with title) sits cleanly inside the 101–125 word window (almost exactly one-third of the 333-word passage).",
+      "Aggressive pruning of examples: festival names (Akshaya Tritiya, Dhanteras), city lists (Indore, Surat, Coimbatore), and the ₹500 figure were all stripped while keeping the underlying idea intact.",
+      "Single-paragraph logical arc: captures the shift (physical → equity), drivers (liquidity + digital ease + regulation + inflation), caution (speculation/tips), and macro payoff without copying full sentences."
+    ]
+  }
 }
