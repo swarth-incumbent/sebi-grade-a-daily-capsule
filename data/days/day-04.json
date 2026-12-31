@@ -1,0 +1,264 @@
+{
+  "day": 4,
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "ga": {
+    "story_title": "Union Budget 2026-27 Ka MasterPlan: Sarkari Karza aur Fiscal Deficit Ka Naya Safar",
+    "story_subtitle": "Samajhiye kaise desh ke budget aur Public Debt-to-GDP glide path se aane wale saalo me aarthik anushashan banaya ja raha hai.",
+    "story_scenes": [
+      {
+        "label": "Scene 1 · Budget 2026-27 Ka Fiscal Anchor",
+        "paragraphs": [
+          "Aaiye samjhte hain ki desh ki aarthik tabyat ko sudharne ke liye Central Government ne Union Budget mein kya bada target rakha hai. Financial Year 2026-27 ke liye sarkaar ne apna Fiscal Deficit (yani sarkaar ki kul aamdani aur kul kharch ke beech ka antar) ==4.3% of GDP== tay kiya hai, jo ki rupaye mein ==₹16.96 lakh crore== banta hai.",
+          "Yah anushashan yah sunishchit karta hai ki sarkaar be-hisaab udhaar na le, jisse desh ki aarthik sthiti majboot rahe aur mahangai par lagam lagi rahe."
+        ]
+      },
+      {
+        "label": "Scene 2 · FRBM Debt-to-GDP Glide Path",
+        "paragraphs": [
+          "Fiscal Responsibility and Budget Management (FRBM) Act ke tahat sarkaar ne ek lamba lakshya rakha hai jise hum Debt-to-GDP Glide Path kehte hain. Iske mutabik, desh ka kul public debt jo abhi ==55.6%== hai, use ghata kar ==March 2031 tak 50% (±1% ki range) ke andar== lana hai.",
+          "Yah lamba rastaa desh ke public finance ko surakshit karega aur videshi niveshkon (foreign investors) ka vishwas Indian markets mein banaye rakhega."
+        ]
+      },
+      {
+        "label": "Scene 3 · Market & Regulation Updates",
+        "paragraphs": [
+          "Saath hi saath, financial markets mein naye saal ke shuru hone par Reserve Bank of India (RBI) aur market regulator Securities and Exchange Board of India (SEBI) ne kai naye niyam aur reports jari ki hain. Jisme December ka Financial Stability Report (FSR) aur co-operative se lekar payments banks tak ke liye digital banking channel rules shamil hain.",
+          "Yah sabhi kadam milkar Indian banking sector aur aam nagrik ke len-den ko aur zyada surakshit banate hain."
+        ]
+      }
+    ],
+    "fresh_wire": [
+      {
+        "date": "Wed, 30 Dec 2026",
+        "source": "RBI Press",
+        "title": "RBI releases the Financial Stability Report, December 2026",
+        "tag": "Frequently Asked",
+        "note": "Examiners often ask about the periodicity and publisher of the Financial Stability Report; it is released biannually by the Reserve Bank of India."
+      },
+      {
+        "date": "Wed, 30 Dec 2026",
+        "source": "RBI Press",
+        "title": "Result of the 14-day Variable Rate Repo auction",
+        "tag": "Trap",
+        "note": "Note that total bids received can be lower than notified amounts when banking system liquidity shifts, as seen in the ₹1.5 lakh crore notified versus ₹84,625 crore bids."
+      },
+      {
+        "date": "Tue, 29 Dec 2026",
+        "source": "RBI Notifications",
+        "title": "Digital Banking Channels Authorisation Amendment Directions",
+        "tag": "Frequently Asked",
+        "note": "Uniform digital banking channel rules apply across all tiered institutions including Regional Rural Banks, Co-operative Banks, and Payments Banks."
+      },
+      {
+        "date": "Thu, 31 Dec 2026",
+        "source": "ET Markets",
+        "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+        "tag": "Trap",
+        "note": "Crude oil shocks directly impact India's imported inflation, pushing retail numbers above upper tolerance bands."
+      },
+      {
+        "date": "Thu, 31 Dec 2026",
+        "source": "ET Markets",
+        "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+        "tag": "Frequently Asked",
+        "note": "Global bullion trends are tied closely to US Federal Reserve rate expectations and dollar index movements."
+      }
+    ],
+    "fact_lock": [
+      {
+        "tag": "ECONOMY",
+        "text": "Union Budget 2026-27 Fiscal Deficit target is set at ==4.3% of Gross Domestic Product== amounting to ==₹16.96 lakh crore==."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "FRBM Debt-to-GDP Glide Path aims to reduce public debt from current ==55.6%== down to ==50% (±1%) by March 2031==."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "14-day Variable Rate Repo (VRR) auction held on 30 December 2026 had a notified amount of ==₹1,50,000 crore== against which total bids received were ==₹84,625 crore==."
+      },
+      {
+        "tag": "RULES",
+        "text": "Digital banking channel authorization directions issued on 29 December 2026 cover Rural Co-operatives, Urban Co-operatives, Regional Rural Banks, Local Area Banks, and Payments Banks."
+      },
+      {
+        "tag": "STATIC",
+        "text": "Financial Stability Report (FSR) reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC)."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "ga4_1",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "According to the Union Budget 2026-27, what is the targeted fiscal deficit as a percentage of Gross Domestic Product (GDP), and what is its absolute rupee value?",
+        "options": [
+          "4.3% of GDP and ₹16.96 lakh crore",
+          "4.5% of GDP and ₹15.80 lakh crore",
+          "4.0% of GDP and ₹13.90 lakh crore",
+          "3.5% of GDP and ₹14.50 lakh crore",
+          "5.0% of GDP and ₹18.20 lakh crore"
+        ],
+        "correct_index": 0,
+        "explanation": "In Union Budget 2026-27, the annual fiscal deficit anchor is set at exactly 4.3% of Gross Domestic Product, translating to ₹16.96 lakh crore."
+      },
+      {
+        "id": "ga4_2",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding the FRBM Debt-to-GDP Glide Path announced in Budget 2026-27:\nI. The current public debt baseline is 55.6% of Gross Domestic Product.\nII. The target is to bring down debt to 50% (±1%) by March 2031.\nIII. The fiscal deficit target for 2026-27 is locked at 5.0%.\nWhich of the above statement(s) is/are correct?",
+        "options": [
+          "Only I",
+          "Only III",
+          "I and II only",
+          "II and III only",
+          "All I, II, and III"
+        ],
+        "correct_index": 2,
+        "explanation": "Statements I and II are correct because public debt is 55.6% and the glide path targets 50% (±1%) by March 2031. Statement III is incorrect since the fiscal deficit target for 2026-27 is 4.3%, not 5.0%."
+      },
+      {
+        "id": "ga4_3",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "In the 14-day Variable Rate Repo (VRR) auction held by the Reserve Bank of India on December 30, 2026, what was the notified amount and the total amount of bids received?",
+        "options": [
+          "Notified ₹80,000 crore; Bids received ₹90,000 crore",
+          "Notified ₹50,000 crore; Bids received ₹45,000 crore",
+          "Notified ₹1,00,000 crore; Bids received ₹1,00,000 crore",
+          "Notified ₹1,50,000 crore; Bids received ₹84,625 crore",
+          "Notified ₹2,00,000 crore; Bids received ₹1,50,000 crore"
+        ],
+        "correct_index": 3,
+        "explanation": "For the 14-day Variable Rate Repo auction on December 30, 2026, the notified amount was ₹1,50,000 crore and total bids received stood at ₹84,625 crore."
+      },
+      {
+        "id": "ga4_4",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Which institutional committee releases the Financial Stability Report (FSR), as published in its December 2026 edition?",
+        "options": [
+          "National Statistical Office Advisory Committee",
+          "Public Accounts Committee of Parliament",
+          "Monetary Policy Committee (MPC)",
+          "Securities and Exchange Board of India Executive Board",
+          "Sub-Committee of the Financial Stability and Development Council (FSDC)"
+        ],
+        "correct_index": 4,
+        "explanation": "The Financial Stability Report reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) and is released by the Reserve Bank of India."
+      },
+      {
+        "id": "ga4_5",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "Which category of financial institutions was NOT part of the uniform digital-channel authorization directions issued by the Reserve Bank of India on December 29, 2026?",
+        "options": [
+          "Rural Co-operative Banks",
+          "Payments Banks",
+          "Export-Import Bank of India (EXIM Bank)",
+          "Local Area Banks",
+          "Regional Rural Banks"
+        ],
+        "correct_index": 2,
+        "explanation": "Export-Import Bank of India (EXIM Bank) is a specialized term-lending institution and was not covered under the digital-channel authorization directions issued for retail and co-operative banks/payments banks on December 29, 2026."
+      },
+      {
+        "id": "ga4_6",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "By which deadline does the FRBM Debt-to-GDP Glide Path target reaching the 50% (±1%) debt level?",
+        "options": [
+          "March 2029",
+          "March 2030",
+          "March 2028",
+          "March 2035",
+          "March 2031"
+        ],
+        "correct_index": 4,
+        "explanation": "The fiscal roadmap anchors public debt reduction to reach 50% (±1%) by March 2031."
+      },
+      {
+        "id": "ga4_7",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "Consider the following parameters regarding the 64th RBI Monetary Policy Committee meeting in December 2026:\nI. Repo rate was hiked by 50 basis points to 6.00%.\nII. Cash Reserve Ratio (CRR) was revised upward to 4.5%.\nIII. Real Gross Domestic Product growth for financial year 2026-27 was projected at 7.5%.\nWhich of the above statement(s) is/are correct?",
+        "options": [
+          "Only I",
+          "I and III only",
+          "II and III only",
+          "Only II",
+          "All I, II, and III"
+        ],
+        "correct_index": 1,
+        "explanation": "Statements I and II are correct based on the fact lock: repo rate went up by +0.50% to 6.00% and real GDP growth was projected at 7.5%. CRR remained unchanged at 3.00% (making statement II incorrect)."
+      },
+      {
+        "id": "ga4_8",
+        "syllabus_ref": "GA-U2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "moderate",
+        "question": "What is the primary operational distinction of the Standing Deposit Facility (SDF) compared to traditional reverse repo operations?",
+        "options": [
+          "SDF carries a floating interest rate determined daily by market bids.",
+          "SDF is used exclusively for long-term infrastructural lending.",
+          "SDF absorbs extra bank liquidity without requiring collateral, unlike traditional reverse repo.",
+          "SDF requires collateral government securities, whereas reverse repo does not.",
+          "SDF is applicable only to foreign institutional investors."
+        ],
+        "correct_index": 2,
+        "explanation": "The Standing Deposit Facility (SDF) acts as a lower floor rate (5.75%) that absorbs excess liquidity from commercial banks without needing any collateral securities."
+      },
+      {
+        "id": "ga4_9",
+        "syllabus_ref": "GA-U4",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Regarding the base year revisions and index structures implemented for inflation tracking in 2026, which of the following pairs is correctly matched?",
+        "options": [
+          "Consumer Price Index (CPI) base shifted to 2024=100 and uses COICOP consumption groups",
+          "Output Producer Price Index replaced WPI permanently without any concurrent run",
+          "Wholesale Price Index tracked items reduced from 957 to 697",
+          "Consumer Price Index (CPI) base shifted to 2011-12",
+          "Wholesale Price Index (WPI) base shifted to 2024=100"
+        ],
+        "correct_index": 0,
+        "explanation": "Consumer Price Index base year was shifted to 2024=100, incorporating 12 international consumption groups (COICOP). WPI base year is 2022-23, and Output PPI runs concurrently for 5 years."
+      },
+      {
+        "id": "ga4_10",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Following SEBI's Board meeting on December 22, 2026, what modifications were approved for Small and Medium Enterprises public share issues?",
+        "options": [
+          "Minimum application amount was set at ₹50,000 with 1,000 allottees",
+          "Minimum application amount was lowered from ₹2 lakh to ₹1 lakh, and minimum allottees raised from 200 to 500",
+          "Minimum application amount was increased to ₹5 lakh",
+          "SME public issues were completely abolished",
+          "Minimum allottees were reduced from 500 to 100"
+        ],
+        "correct_index": 1,
+        "explanation": "SEBI changed SME public issue rules by lowering the minimum application amount from ₹2 lakh to ₹1 lakh while raising the minimum number of allottees from 200 to 500."
+      }
+    ]
+  },
+  "ga_generated_at": "2026-12-31T02:52:12.239980Z"
+}
