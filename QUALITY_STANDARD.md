@@ -39,3 +39,9 @@ Every generated day (`data/days/day-XX.json`), whether auto-generated for Genera
 
 ## 6. Automated Pre-Commit Gate (`scripts/validate_questions.py`)
 Every day JSON must pass `python3 scripts/validate_questions.py` with **zero errors** before committing, updating `data/index.json`, bumping `sw.js`, and pushing to `swarth-incumbent/sebi-grade-a-daily-capsule`.
+
+## 7. Standard Quiz Hub Day-Selection Logic
+- The **Smart Mix** checkbox is permanently replaced by the **`Only Day X`** checkbox (where `X` is the selected `Cutoff Day X`).
+- **When `Only Day X` is checked:** the quiz pool, subject dropdown counts, Missed/Flagged/Bookmarked queues, and session title include **strictly** questions belonging to Day `X` (`q.day === cutoffDay`).
+- **When `Only Day X` is unchecked:** the quiz draws a shuffled cumulative mix of questions from **Days 1–X** (`q.day <= cutoffDay`).
+- **Post-Submission Summary Filters:** Every submitted quiz summary scorecard exposes clickable **`Correct`**, **`Wrong`**, and **`Skipped`** tiles synced with the review filter pills to isolate any bucket without losing original question numbers.

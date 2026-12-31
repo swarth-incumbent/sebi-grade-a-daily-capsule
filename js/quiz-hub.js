@@ -90,7 +90,7 @@ export async function renderQuizHub(container, {
   let diffFilter = 'all';
   let qCount = 15;
   let quizMode = 'practice';
-  let smartMix = true;
+  let onlySelectedDay = false;
 
   let pools = await loadCumulativePool(availableDays, cutoffDay);
   let session = null;
@@ -99,45 +99,20 @@ export async function renderQuizHub(container, {
     pools = await loadCumulativePool(availableDays, cutoffDay);
   }
 
-  function filterSubjectPool(subj) {
-    return (pools[subj] || []).filter((q) => diffFilter === 'all' || q.difficulty === diffFilter);
+  function filterSubjectPool(subj, dayOnly = onlySelectedDay) {
+    return (pools[subj] || []).filter((q) => {
+      if (dayOnly && q.day !== cutoffDay) return false;
+      return diffFilter === 'all' || q.difficulty === diffFilter;
+    });
   }
 
-  function buildSmartSelection(basePool, desiredCount) {
-    const targetN = desiredCount === 'all' ? basePool.length : Math.min(desiredCount, basePool.length);
-    if (!smartMix || targetN === basePool.length) {
-      return shuffle(basePool).slice(0, targetN);
-    }
+  function countSubjectPool(subj, dayOnly = onlySelectedDay) {
+    return (pools[subj] || []).filter((q) => !dayOnly || q.day === cutoffDay).length;
+  }
 
-    const priorityScore = (q) => {
-      const st = state.questionStats[q.qKey];
-      if (!st) return 0;
-      if (st.lastCorrect === false) return 1;
-      return 2;
-    };
-
-    const sortPool = (list) => {
-      const g0 = shuffle(list.filter((q) => priorityScore(q) === 0));
-      const g1 = shuffle(list.filter((q) => priorityScore(q) === 1));
-      const g2 = shuffle(list.filter((q) => priorityScore(q) === 2));
-      return [...g0, ...g1, ...g2];
-    };
-
-    const fromDayX = sortPool(basePool.filter((q) => q.day === cutoffDay));
-    const fromEarlier = sortPool(basePool.filter((q) => q.day < cutoffDay));
-
-    const wantDayX = fromEarlier.length > 0 ? Math.round(targetN * 0.6) : targetN;
-    const picked = fromDayX.slice(0, wantDayX);
-    const neededEarlier = targetN - picked.length;
-    picked.push(...fromEarlier.slice(0, neededEarlier));
-
-    if (picked.length < targetN) {
-      const used = new Set(picked.map((p) => p.qKey));
-      const leftovers = sortPool(basePool.filter((q) => !used.has(q.qKey)));
-      picked.push(...leftovers.slice(0, targetN - picked.length));
-    }
-
-    return shuffle(picked);
+  function selectQuizQuestions(activePool, desiredCount) {
+    const targetN = desiredCount === 'all' ? activePool.length : Math.min(desiredCount, activePool.length);
+    return shuffle(activePool).slice(0, targetN);
   }
 
   function stampCurrentQTime() {
@@ -335,13 +310,15 @@ export async function renderQuizHub(container, {
   function renderSetup() {
     stopQuizTimer();
     const readyDays = availableDays.filter((d) => d <= maxAvailDay);
-    const basePool = filterSubjectPool(subject);
-    const dayXCount = basePool.filter((q) => q.day === cutoffDay).length;
-    const earlierCount = basePool.filter((q) => q.day < cutoffDay).length;
+    const fullPool = filterSubjectPool(subject, false);
+    const basePool = filterSubjectPool(subject, onlySelectedDay);
+    const dayXCount = fullPool.filter((q) => q.day === cutoffDay).length;
+    const earlierCount = fullPool.filter((q) => q.day < cutoffDay).length;
     const missedInPool = basePool.filter((q) => state.questionStats[q.qKey]?.lastCorrect === false);
     const flaggedInPool = basePool.filter((q) => state.flaggedQs.includes(q.qKey));
     const bmInPool = basePool.filter((q) => state.bookmarkedQs.includes(q.qKey));
     const totalAllSubjects = pools.ga.length + pools.quant.length + pools.reasoning.length;
+    const rangeLabel = onlySelectedDay ? `Day ${cutoffDay} only` : `Days 1–${cutoffDay}`;
 
     const mockGA = Math.min(25, pools.ga.length);
     const mockQ = Math.min(25, pools.quant.length);
@@ -375,14 +352,14 @@ export async function renderQuizHub(container, {
           <div class="form-field">
             <label class="form-label" for="qz-subject">Subject</label>
             <select id="qz-subject" class="form-select">
-              <option value="ga" ${subject === 'ga' ? 'selected' : ''}>General Awareness (${pools.ga.length} MCQs)</option>
-              <option value="quant" ${subject === 'quant' ? 'selected' : ''}>Quantitative Aptitude (${pools.quant.length} MCQs · Textbook KaTeX)</option>
-              <option value="reasoning" ${subject === 'reasoning' ? 'selected' : ''}>Reasoning Ability (${pools.reasoning.length} MCQs · Dual Solutions)</option>
+              <option value="ga" ${subject === 'ga' ? 'selected' : ''}>General Awareness (${countSubjectPool('ga')} MCQs)</option>
+              <option value="quant" ${subject === 'quant' ? 'selected' : ''}>Quantitative Aptitude (${countSubjectPool('quant')} MCQs · Textbook KaTeX)</option>
+              <option value="reasoning" ${subject === 'reasoning' ? 'selected' : ''}>Reasoning Ability (${countSubjectPool('reasoning')} MCQs · Dual Solutions)</option>
             </select>
           </div>
 
           <div class="form-field">
-            <label class="form-label" for="qz-cutoff">Cutoff Day X (Strictly Days 1–X)</label>
+            <label class="form-label" for="qz-cutoff">Cutoff Day X (${onlySelectedDay ? `Only Day ${cutoffDay}` : `Days 1–${cutoffDay}`})</label>
             <select id="qz-cutoff" class="form-select">
               ${readyDays.map((d) => `<option value="${d}" ${d === cutoffDay ? 'selected' : ''}>Up to Day ${d} ★ (MCQs ready)</option>`).join('')}
             </select>
@@ -415,13 +392,19 @@ export async function renderQuizHub(container, {
           </div>
 
           <label class="checkbox-row">
-            <input type="checkbox" id="qz-smart-mix" ${smartMix ? 'checked' : ''} />
-            <span><strong>Smart Mix:</strong> ~60% from Day ${cutoffDay} &amp; ~40% from Days 1–${Math.max(1, cutoffDay - 1)} (prioritizing unattempted &amp; missed).</span>
+            <input type="checkbox" id="qz-only-day" ${onlySelectedDay ? 'checked' : ''} />
+            <span><strong>Only Day ${cutoffDay}:</strong> ${onlySelectedDay
+              ? `Showing only Day ${cutoffDay} questions (${dayXCount} available). Uncheck for a mix from Days 1–${cutoffDay}.`
+              : `Check this to show only Day ${cutoffDay} questions. Unchecked = mix of questions up to Day ${cutoffDay}.`}</span>
           </label>
 
           <div class="pool-box">
-            <strong>${basePool.length} questions available strictly from Days 1–${cutoffDay} (${SUBJ_META[subject].short})</strong>
-            <span>Day ${cutoffDay}: ${dayXCount} · Earlier days: ${earlierCount} · Missed queue: ${missedInPool.length} · Flagged: ${flaggedInPool.length} · Bookmarked: ${bmInPool.length}</span>
+            <strong>${basePool.length} question${basePool.length === 1 ? '' : 's'} available strictly from ${rangeLabel} (${SUBJ_META[subject].short})</strong>
+            <span>${onlySelectedDay
+              ? (basePool.length === 0
+                ? `No ${SUBJ_META[subject].short} questions added for Day ${cutoffDay} yet — say "Generate next day" or uncheck Only Day ${cutoffDay}.`
+                : `Day ${cutoffDay} only: ${basePool.length} · Missed queue: ${missedInPool.length} · Flagged: ${flaggedInPool.length} · Bookmarked: ${bmInPool.length}`)
+              : `Day ${cutoffDay}: ${dayXCount} · Earlier days: ${earlierCount} · Missed queue: ${missedInPool.length} · Flagged: ${flaggedInPool.length} · Bookmarked: ${bmInPool.length}`}</span>
           </div>
 
           <div class="quick-actions">
@@ -536,15 +519,17 @@ export async function renderQuizHub(container, {
       container.querySelectorAll('[data-qmode]').forEach((b) => {
         b.addEventListener('click', () => { quizMode = b.dataset.qmode; renderSetup(); });
       });
-      container.querySelector('#qz-smart-mix').addEventListener('change', (e) => {
-        smartMix = e.target.checked;
+      container.querySelector('#qz-only-day').addEventListener('change', (e) => {
+        onlySelectedDay = e.target.checked;
+        renderSetup();
       });
 
       container.querySelector('#btn-start-drill').addEventListener('click', () => {
-        const selected = buildSmartSelection(basePool, qCount);
+        const selected = selectQuizQuestions(basePool, qCount);
         const timerSec = quizMode === 'exam' ? Math.max(60, Math.round(selected.length * 36)) : 0;
+        const scopeText = onlySelectedDay ? `Day ${cutoffDay} Only` : `Days 1–${cutoffDay}`;
         startSession({
-          label: `${SUBJ_META[subject].label} (Days 1–${cutoffDay})`,
+          label: `${SUBJ_META[subject].label} (${scopeText})`,
           mode: quizMode,
           questions: selected,
           timeSec: timerSec,
@@ -553,13 +538,16 @@ export async function renderQuizHub(container, {
         });
       });
       container.querySelector('#btn-retry-missed').addEventListener('click', () => {
-        startSession({ label: `${SUBJ_META[subject].short} Missed Queue`, mode: 'practice', questions: shuffle(missedInPool), timeSec: 0 });
+        const scopeText = onlySelectedDay ? `Day ${cutoffDay} Only` : `Days 1–${cutoffDay}`;
+        startSession({ label: `${SUBJ_META[subject].short} Missed Queue (${scopeText})`, mode: 'practice', questions: shuffle(missedInPool), timeSec: 0 });
       });
       container.querySelector('#btn-start-flagged').addEventListener('click', () => {
-        startSession({ label: `${SUBJ_META[subject].short} Flagged`, mode: 'practice', questions: shuffle(flaggedInPool), timeSec: 0 });
+        const scopeText = onlySelectedDay ? `Day ${cutoffDay} Only` : `Days 1–${cutoffDay}`;
+        startSession({ label: `${SUBJ_META[subject].short} Flagged (${scopeText})`, mode: 'practice', questions: shuffle(flaggedInPool), timeSec: 0 });
       });
       container.querySelector('#btn-start-bm').addEventListener('click', () => {
-        startSession({ label: `${SUBJ_META[subject].short} Bookmarked`, mode: 'practice', questions: shuffle(bmInPool), timeSec: 0 });
+        const scopeText = onlySelectedDay ? `Day ${cutoffDay} Only` : `Days 1–${cutoffDay}`;
+        startSession({ label: `${SUBJ_META[subject].short} Bookmarked (${scopeText})`, mode: 'practice', questions: shuffle(bmInPool), timeSec: 0 });
       });
     } else {
       container.querySelector('#mock-cutoff').addEventListener('change', async (e) => {
