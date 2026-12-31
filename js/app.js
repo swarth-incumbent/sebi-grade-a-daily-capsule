@@ -93,11 +93,11 @@ function renderMissingDayNotice(label, dayMeta, isGa = false) {
   const latestAvail = Math.max(...availableDays, 1);
   return `
     <section class="section-card" style="text-align:center;padding:2rem 1.35rem;">
-      <span class="pill brass">${isGa ? 'Auto-Updates At 05:30 IST' : 'Ready For Manual Generation'}</span>
+      <span class="pill brass">${isGa ? 'Auto-Updates ~04:45–05:45 IST' : 'Ready For Manual Generation'}</span>
       <h2 style="font-size:1.35rem;margin:0.65rem 0 0.45rem;">Day ${dayMeta.day} ${esc(label)} Is Not Ready Yet</h2>
       <p style="max-width:56ch;margin:0 auto 1.15rem;color:var(--ink-soft);font-size:0.9rem;">
         ${isGa
-          ? `Fresh daily news for <strong>${esc(dayMeta.date)} (${esc(dayMeta.weekday)})</strong> auto-generates on that morning at <strong>05:30 IST</strong>. Your Quant, Reasoning &amp; Descriptive work are kept separate and never overwritten.`
+          ? `Fresh daily news for <strong>${esc(dayMeta.date)} (${esc(dayMeta.weekday)})</strong> auto-generates early that morning around <strong>04:45–05:45 IST</strong> (with an automatic backup run if GitHub delays the queue). Your Quant, Reasoning &amp; Descriptive work are kept separate and never overwritten.`
           : `Ask <strong>"Generate next day"</strong> in chat whenever you want verified, exam-level Quant, Reasoning &amp; Descriptive English added to <code>data/days/day-${padded}.json</code>.`
         }
       </p>

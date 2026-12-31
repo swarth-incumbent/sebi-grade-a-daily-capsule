@@ -2,9 +2,12 @@ name: Daily General Awareness Auto-Update (GA Only)
 
 on:
   schedule:
-    # Runs daily at 00:00 UTC (05:30 IST) — updates ONLY General Awareness!
-    # Quant, Reasoning & Descriptive English are NEVER overwritten by cron.
-    - cron: '0 0 * * *'
+    # Off-peak schedules avoid GitHub Actions' heavily congested 00:00 UTC spike
+    # (which was delaying runs by 5-6+ hours). daily_generate.py uses IST (+05:30),
+    # so 23:17 UTC cleanly targets the upcoming morning's IST date.
+    # Primary: 23:17 UTC = 04:47 IST | Backup (safe no-op if already ready): 00:13 UTC = 05:43 IST
+    - cron: '17 23 * * *'
+    - cron: '13 0 * * *'
   workflow_dispatch:
     inputs:
       day:
@@ -27,6 +30,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-ga-update
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -63,4 +70,8 @@ jobs:
           git config user.name "sebi-prep-bot"
           git config user.email "sebi-prep-bot@users.noreply.github.com"
           git add data/days/ data/index.json
-          git diff --staged --quiet || (git commit -m "chore(daily-ga): refresh today's GA story & MCQs" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(daily-ga): refresh today's GA story & MCQs"
+            git pull --rebase origin main
+            git push
+          fi

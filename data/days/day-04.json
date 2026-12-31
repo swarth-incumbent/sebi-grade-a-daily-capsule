@@ -205,7 +205,7 @@
           "All I, II, and III"
         ],
         "correct_index": 1,
-        "explanation": "Statements I and II are correct based on the fact lock: repo rate went up by +0.50% to 6.00% and real GDP growth was projected at 7.5%. CRR remained unchanged at 3.00% (making statement II incorrect)."
+        "explanation": "Statements I and III are correct based on the fact lock: repo rate went up by +0.50% to 6.00% and real GDP growth was projected at 7.5%. Cash Reserve Ratio (CRR) remained unchanged at 3.00% (making statement II incorrect)."
       },
       {
         "id": "ga4_8",

@@ -385,7 +385,7 @@ Generate EXACTLY 15 questions."""
     full_day["date"] = day_meta["date"]
     full_day["weekday"] = day_meta["weekday"]
     full_day["ga"] = ga_data
-    full_day["ga_generated_at"] = dt.datetime.utcnow().isoformat() + "Z"
+    full_day["ga_generated_at"] = dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")
 
     if args.mode == "all":
         quant_data = gen_quiz_batch("quant")
@@ -419,7 +419,7 @@ Return ONLY valid JSON:
         full_day["quant"] = quant_data
         full_day["reasoning"] = reasoning_data
         full_day["descriptive_english"] = de_data
-        full_day["generated_at"] = dt.datetime.utcnow().isoformat() + "Z"
+        full_day["generated_at"] = dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z")
     else:
         print(f"[ga-only] Preserved existing sections: {[k for k in ('quant', 'reasoning', 'descriptive_english') if full_day.get(k)]}")
 
