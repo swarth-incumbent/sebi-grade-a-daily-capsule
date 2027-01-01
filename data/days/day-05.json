@@ -1,0 +1,254 @@
+{
+  "day": 5,
+  "date": "2027-01-01",
+  "weekday": "Friday",
+  "ga": {
+    "story_title": "Tijori Ka Batwara: 16th Finance Commission Ki Nayi Lakeer",
+    "story_subtitle": "Center aur States ke beech tax batwara, 10% GDP contribution ka naya formula, aur naye saal 2027 ka pehla market mood",
+    "story_scenes": [
+      {
+        "label": "Scene 1 · Rashtrapati Bhavan Ka Farmaan Aur 41% Ka Hisab",
+        "paragraphs": [
+          "Samvidhan ke ==Article 280 (Samvidhanik anuchhed)== ke tehat har paanch saal mein ek aisi sanstha banti hai jo tay karti hai ki Kendra Sarkar (Central Government) jo tax ikattha karegi, usme se kitna hissa Rajya Sarkaron (State Governments) ko milega. Niti Aayog ke pehle Vice-Chairman ==Dr. Arvind Panagariya== ki adhyakshata mein gathit ==16th Finance Commission (16va Vitta Aayog)== ne saal ==2026 se 2031 (paanch saal)== ke liye apni aakhiri report tayar kar li hai. Is aayog ne Kendra ke kul batware-yogya tax pool (Divisible Pool) mein se Rajyon ka khada hissedari yani vertical share poora ==41%== par barkarar rakha hai, jo ki 15ve aayog ke barabar hi hai.",
+          "Examiner yahan aksar confuse karta hai ki kya Rajyon ka hissa badha kar 42% ya 50% kar diya gaya. Yaad rakhiye, Jammu & Kashmir aur Ladakh ke Union Territory banne ke baad se yeh hissa 42% se ghatakar 41% kiya gaya tha, aur 16ve Vitta Aayog ne is ==41% vertical share== ko bina kisi badlav ke continue rakha hai."
+        ]
+      },
+      {
+        "label": "Scene 2 · Horizontal Formula: Kaunsa Rajya Kitna Payega?",
+        "paragraphs": [
+          "Lekin sabse bada dhamaka hua hai aapas ke batware yani horizontal distribution formula mein. Pehle Rajyon ko paisa baantne mein unki aamdaani ki doori (Income Distance), aabadi (Population base year 2011), aur kshetraphal (Area) jaise purane paimanon par zor hota tha. Is baar 16ve Finance Commission ne ek naya paimana joda hai: ==State Gross Domestic Product Contribution (Rajya ka desh ki kul aarthik aamdaani mein yogdan)== jisko seedhe ==10% ka weight (hissa)== diya gaya hai.",
+          "Is badlav ka maksad un audyogik aur vikasit rajyon ko puraskrit karna hai jo desh ki GDP mein sabse zyada tax aur aarthik vikas dete hain. Iske alawa Revenue Deficit Grants (aamdaani mein ghate ki bharpai ke anudan) ko bilkul sakht sharton se baandh diya gaya hai aur local bodies yani Panchayaton aur Nagar Nigam ke anudan ko seedhe performance se jod diya gaya hai."
+        ]
+      },
+      {
+        "label": "Scene 3 · 2027 Ki Shuruat: Rupee 94 Ke Kagar Par Aur Bond Yield Ka Jhatka",
+        "paragraphs": [
+          "Idhar naye saal ==2027 ke pehle din (1 January 2027)== financial markets mein thodi halchal dekhi gayi. Kacha tel (Crude Oil) $90 per barrel se upar bane rehne aur videshi niveshakon ki bikwali se Bharatiya Rupaya ==93.46 per US dollar== par band hua tha aur dealer 93.60 tak girawat ka andaza laga rahe the. Market mein yeh charcha aam hai ki agar rupaya ==94 ke ahem support star== ko chhuega toh Reserve Bank of India (desh ka central bank) dollar bech kar rupaye ko sambhalne ke liye utrega.",
+          "Wahi dusri taraf, sarkaari karz par milne wala munafa yani benchmark 10-year government bond yield saal 2026 ke dauran poore ==71 basis points (0.71%)== badh kar ==7.304%== tak pahunch chuka hai, jisse aane wale hafton mein sarkaari udhari par byaj ka bojh badhna tay hai."
+        ]
+      }
+    ],
+    "fresh_wire": [
+      {
+        "date": "01 Jan 2027",
+        "source": "ET Markets",
+        "title": "Rupee touches 93.46 per dollar, market eyes 94 support boundary",
+        "tag": "Frequently Asked",
+        "note": "Exams test the exact psychological threshold level of 94 where central bank currency intervention is anticipated."
+      },
+      {
+        "date": "01 Jan 2027",
+        "source": "ET Markets",
+        "title": "Benchmark 10-year G-Sec yield ends 2026 higher by 71 bps at 7.304%",
+        "tag": "Trap",
+        "note": "Examiners often swap bond prices and bond yields; remember rising yields mean falling bond prices and higher government borrowing costs."
+      },
+      {
+        "date": "31 Dec 2026",
+        "source": "SEBI News",
+        "title": "Adjudication and settlement orders issued against front-running entities",
+        "tag": "Frequently Asked",
+        "note": "Front-running means buying or selling securities ahead of a large confidential client order to profit unfairly from price movement."
+      }
+    ],
+    "fact_lock": [
+      {
+        "tag": "RULES",
+        "text": "The 16th Finance Commission was constituted under Article 280 of the Constitution of India under the Chairmanship of Dr. Arvind Panagariya (former Vice-Chairman of NITI Aayog)."
+      },
+      {
+        "tag": "RATES",
+        "text": "The vertical tax devolution share allocated to State Governments from the Central Divisible Tax Pool is maintained at exactly ==41%== for the award period 2026–31."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "In the horizontal tax distribution formula, a brand-new metric measuring State Gross Domestic Product (SGDP) contribution has been allocated a ==10% weight==."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "The benchmark 10-year Indian Government Bond yield concluded the calendar year 2026 at ==7.304%==, registering an annual surge of ==71 basis points (0.71%)==."
+      },
+      {
+        "tag": "MARKETS",
+        "text": "The Indian Rupee traded near ==93.46 per US Dollar== at year-end, with currency dealers anticipating central bank defense at the ==94.00 support level==."
+      },
+      {
+        "tag": "STATIC",
+        "text": "Front-running is an illegal market practice under the SEBI (Prohibition of Fraudulent and Unfair Trade Practices) Regulations where an intermediary uses advance non-public knowledge of large upcoming orders for personal profit."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "ga5_1",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "hard",
+        "question": "Regarding the 16th Finance Commission (for the award period 2026–31), consider the following statements:\nI. It was constituted under Article 280 of the Indian Constitution under the Chairmanship of Dr. Arvind Panagariya.\nII. It recommended raising the vertical share of tax devolution to States from 41% to 45%.\nIII. It introduced a new 10% horizontal distribution weight based on each State's contribution to the Gross Domestic Product.\nWhich of the statements given above is/are correct?",
+        "options": [
+          "I and III only",
+          "I, II and III",
+          "I and II only",
+          "II and III only",
+          "I only"
+        ],
+        "correct_index": 0,
+        "explanation": "Statements I and III are correct. Dr. Arvind Panagariya heads the 16th Finance Commission constituted under Article 280, and it introduced a new 10% horizontal weight for State Gross Domestic Product contribution. Statement II is incorrect because the vertical share to States was retained at 41%, not raised to 45%."
+      },
+      {
+        "id": "ga5_2",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "moderate",
+        "question": "What is the vertical tax devolution share recommended by the 16th Finance Commission to be transferred from the Union's divisible pool of taxes to the State Governments for the period 2026–2031?",
+        "options": [
+          "41%",
+          "39%",
+          "42%",
+          "40%",
+          "45%"
+        ],
+        "correct_index": 0,
+        "explanation": "The 16th Finance Commission retained the vertical tax devolution share to the States at 41% of the central divisible pool, maintaining the same proportion established after Jammu and Kashmir was reorganized into Union Territories."
+      },
+      {
+        "id": "ga5_3",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "hard",
+        "question": "Which of the following statements regarding the horizontal devolution criteria and reforms introduced by the 16th Finance Commission is INCORRECT?",
+        "options": [
+          "Revenue Deficit Grants have been restructured to enforce tighter fiscal discipline on recipient States.",
+          "The horizontal devolution formula completely eliminated population as a criterion.",
+          "The award period of the 16th Finance Commission spans five financial years from 2026 to 2031.",
+          "A 10% weight was introduced to reward States' contribution to national Gross Domestic Product.",
+          "Local body grants to Panchayats and Municipalities have been linked more strictly to measurable governance performance."
+        ],
+        "correct_index": 1,
+        "explanation": "Statement C is incorrect because the horizontal formula did not completely eliminate population; population remains a vital demographic indicator alongside area, forest canopy, and income criteria. Statements A, B, D, and E are all accurate."
+      },
+      {
+        "id": "ga5_4",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "moderate",
+        "question": "In government bond markets, what was the closing yield of the benchmark 10-year Indian Government Security (G-Sec) at the close of calendar year 2026 after rising by approximately 71 basis points over the year?",
+        "options": [
+          "7.000%",
+          "7.150%",
+          "7.304%",
+          "7.500%",
+          "6.594%"
+        ],
+        "correct_index": 2,
+        "explanation": "The benchmark 10-year Indian Government Bond yield ended 2026 at 7.304%, climbing roughly 71 basis points (0.71 percentage points) over the calendar year amid high oil prices and elevated US Treasury yields."
+      },
+      {
+        "id": "ga5_5",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "hard",
+        "question": "In capital market regulations, the practice of an intermediary or broker taking an equity or derivative position in their own account prior to executing a large confidential client order to profit from the anticipated price change is formally known as:",
+        "options": [
+          "Spoofing by submitting and cancelling non-genuine bids",
+          "Insider trading based on unpublished corporate financial disclosures",
+          "Wash trading to artificially boost traded volumes",
+          "Circular trading among colluding shell brokerages",
+          "Front-running"
+        ],
+        "correct_index": 4,
+        "explanation": "Front-running refers to buying or selling a security ahead of a large institutional or client trade with advance non-public knowledge of that trade, to profit from the subsequent price movement. SEBI issued multiple penalty and settlement orders on this practice on 31 December 2026."
+      },
+      {
+        "id": "ga5_6",
+        "syllabus_ref": "GA-U4",
+        "origin": "new",
+        "source_day": 5,
+        "difficulty": "moderate",
+        "question": "As per foreign exchange market updates at the beginning of 2027, the Indian Rupee was trading near 93.46 per US Dollar. At which crucial psychological support level do currency dealers expect the Reserve Bank of India to actively intervene via foreign currency dollar sales?",
+        "options": [
+          "92.50 per US Dollar",
+          "95.00 per US Dollar",
+          "94.00 per US Dollar",
+          "93.50 per US Dollar",
+          "96.00 per US Dollar"
+        ],
+        "correct_index": 2,
+        "explanation": "Dealers anticipated official dollar sales and intervention by the Reserve Bank of India if the rupee weakens toward the critical 94.00 per US Dollar support threshold."
+      },
+      {
+        "id": "ga5_7",
+        "syllabus_ref": "GA-U4",
+        "origin": "revision",
+        "source_day": 4,
+        "difficulty": "hard",
+        "question": "According to the Union Budget 2026–27 and the Fiscal Responsibility and Budget Management (FRBM) roadmap, consider the following statements:\nI. The fiscal deficit target for FY 2026–27 is set at 4.3% of Gross Domestic Product, amounting to ₹16.96 lakh crore.\nII. The central government's debt-to-GDP glide path aims to bring public debt down from 55.6% to 50% (±1%) by March 2031.\nIII. The 14-day Variable Rate Repo auction held on 30 December 2026 saw bids of ₹1,50,000 crore against a notified amount of ₹84,625 crore.\nWhich of the above statements is/are correct?",
+        "options": [
+          "I and III only",
+          "I only",
+          "II and III only",
+          "I and II only",
+          "I, II and III"
+        ],
+        "correct_index": 3,
+        "explanation": "Statements I and II are correct. Statement III is inverted: the notified auction amount was ₹1,50,000 crore, while the bids received from cash-strapped banks stood at ₹84,625 crore."
+      },
+      {
+        "id": "ga5_8",
+        "syllabus_ref": "GA-U4",
+        "origin": "revision",
+        "source_day": 3,
+        "difficulty": "hard",
+        "question": "Regarding the updated price indices implemented in 2026, which of the following statements is INCORRECT?",
+        "options": [
+          "The Consumer Price Index base year was revised from 2012=100 to 2024=100.",
+          "Solar and wind electricity were incorporated into the Wholesale Price Index under the Electricity group.",
+          "The Wholesale Price Index basket shifted base year to 2022–23 and expanded its tracked items to 957.",
+          "The Consumer Price Index basket expanded its tracked commodities to exactly 957 items.",
+          "An Output Producer Price Index was launched concurrently with the revised Wholesale Price Index for a 5-year transition."
+        ],
+        "correct_index": 3,
+        "explanation": "Statement D is incorrect: it was the Wholesale Price Index (WPI) basket that expanded from 697 to 957 items, not the Consumer Price Index (CPI). Statements A, B, C, and E are all verified facts."
+      },
+      {
+        "id": "ga5_9",
+        "syllabus_ref": "GA-U2",
+        "origin": "revision",
+        "source_day": 2,
+        "difficulty": "moderate",
+        "question": "What key operational distinction separates the Standing Deposit Facility (SDF, operating at 5.75% since Dec 2026) from the traditional Reverse Repo facility in the Reserve Bank of India's liquidity framework?",
+        "options": [
+          "Standing Deposit Facility requires banks to pledge gold bullion instead of government securities.",
+          "Standing Deposit Facility absorbs excess liquidity from commercial banks without providing government securities as collateral.",
+          "Standing Deposit Facility is an uncollateralized lending window where the central bank injects funds into banks.",
+          "Standing Deposit Facility is exclusively available to non-banking financial companies.",
+          "Standing Deposit Facility operates at a rate higher than the Repo Rate."
+        ],
+        "correct_index": 1,
+        "explanation": "The Standing Deposit Facility (SDF) empowers the Reserve Bank of India to absorb surplus funds from eligible commercial banks without providing government securities as collateral, unlike traditional reverse repo transactions."
+      },
+      {
+        "id": "ga5_10",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "hard",
+        "question": "At its 216th Board Meeting held on December 22, 2026, the Securities and Exchange Board of India (SEBI) amended the eligibility and bidding criteria for Initial Public Offerings (IPOs) on the SME exchange platform. What were the revised thresholds?",
+        "options": [
+          "Minimum application size remained at ₹2 lakh and minimum allottees increased to 300.",
+          "Minimum application size lowered to ₹1 lakh and minimum allottees lowered to 100.",
+          "Minimum application size raised to ₹3 lakh and minimum allottees raised to 1,000.",
+          "Minimum application size raised to ₹2 lakh and minimum allottees raised to 500.",
+          "Minimum application size lowered to ₹1 lakh (4 lots × ₹25,000) and minimum allottees raised from 200 to 500."
+        ],
+        "correct_index": 4,
+        "explanation": "SEBI approved lowering the minimum application size for SME platform IPOs from ₹2 lakh to ₹1 lakh (structured as 4 lots of ₹25,000) while increasing the minimum number of allottees from 200 to 500 to expand retail participation and curb price manipulation."
+      }
+    ]
+  },
+  "ga_generated_at": "2027-01-01T03:50:53.441619Z"
+}
