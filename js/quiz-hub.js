@@ -115,8 +115,26 @@ export async function renderQuizHub(container, {
     return shuffle(activePool).slice(0, targetN);
   }
 
+  function getQuestionSeconds(idx) {
+    if (!session || idx === undefined) return 0;
+    const base = session.qTimes[idx] || 0;
+    if (
+      !session.submitted &&
+      idx === session.currentIdx &&
+      session.responses[idx] === undefined &&
+      session.qEnteredAt !== null
+    ) {
+      return base + Math.max(0, (Date.now() - session.qEnteredAt) / 1000);
+    }
+    return base;
+  }
+
   function stampCurrentQTime() {
-    if (!session || session.submitted) return;
+    if (!session || session.submitted || session.qEnteredAt === null) return;
+    if (session.responses[session.currentIdx] !== undefined) {
+      session.qEnteredAt = null;
+      return;
+    }
     const now = Date.now();
     const delta = Math.max(0, (now - session.qEnteredAt) / 1000);
     session.qTimes[session.currentIdx] = (session.qTimes[session.currentIdx] || 0) + delta;
@@ -127,7 +145,7 @@ export async function renderQuizHub(container, {
     if (!session) return;
     stampCurrentQTime();
     session.currentIdx = Math.max(0, Math.min(session.questions.length - 1, nextIdx));
-    session.qEnteredAt = Date.now();
+    session.qEnteredAt = session.responses[session.currentIdx] === undefined ? Date.now() : null;
     renderRunner();
   }
 
@@ -156,13 +174,13 @@ export async function renderQuizHub(container, {
       finishedElapsedSec: 0,
     };
 
-    // Unified 1-second ticker: updates countdown (Exam/Mock) AND live per-question pace pill!
+    // Unified 1-second ticker: updates countdown (Exam/Mock) AND live per-question pace pill (paused once answered)!
     activeTimer = setInterval(() => {
       if (!session || session.submitted) {
         stopQuizTimer();
         return;
       }
-      const qSec = Math.floor((session.qTimes[session.currentIdx] || 0) + (Date.now() - session.qEnteredAt) / 1000);
+      const qSec = Math.floor(getQuestionSeconds(session.currentIdx));
       const paceEl = container.querySelector('#q-pace-pill');
       if (paceEl) {
         paceEl.textContent = `⏱ ${qSec}s`;
@@ -199,8 +217,10 @@ export async function renderQuizHub(container, {
       const optMap = { '1': 0, '2': 1, '3': 2, '4': 3, '5': 4, a: 0, b: 1, c: 2, d: 3, e: 4 };
       if (key in optMap && !locked && optMap[key] < q.options.length) {
         e.preventDefault();
+        stampCurrentQTime();
         const opt = optMap[key];
         session.responses[idx] = opt;
+        session.qEnteredAt = null;
         if (isPractice) {
           recordQuestionResult(state, q, opt === q.correct_index);
           if (onProgressChange) onProgressChange();
@@ -277,7 +297,11 @@ export async function renderQuizHub(container, {
     const pct = total > 0 ? Math.round((Math.max(0, netScore) / total) * 100) : 0;
     const attempted = correct + wrong;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-    const avgSec = attempted > 0 ? Math.round(session.finishedElapsedSec / attempted) : Math.round(session.finishedElapsedSec / Math.max(1, total));
+    const totalSolveSec = session.questions.reduce(
+      (sum, _, idx) => sum + (session.responses[idx] !== undefined ? (session.qTimes[idx] || 0) : 0),
+      0
+    );
+    const avgSec = attempted > 0 ? Math.round(totalSolveSec / attempted) : Math.round(session.finishedElapsedSec / Math.max(1, total));
 
     let slowestIdx = 0;
     let slowestSec = 0;
@@ -584,7 +608,7 @@ export async function renderQuizHub(container, {
     const isBM = state.bookmarkedQs.includes(q.qKey);
     const solMode = session.solTabs[idx] || 'shortcut';
     const revealNow = isPractice && chosen !== undefined;
-    const qSec = Math.floor((session.qTimes[idx] || 0) + (Date.now() - session.qEnteredAt) / 1000);
+    const qSec = Math.floor(getQuestionSeconds(idx));
 
     container.innerHTML = `
       <div class="runner-bar">
@@ -709,8 +733,10 @@ export async function renderQuizHub(container, {
 
     container.querySelectorAll('[data-opt]:not(:disabled)').forEach((btn) => {
       btn.addEventListener('click', () => {
+        stampCurrentQTime();
         const opt = Number(btn.dataset.opt);
         session.responses[idx] = opt;
+        session.qEnteredAt = null;
         if (isPractice) {
           recordQuestionResult(state, q, opt === q.correct_index);
           if (onProgressChange) onProgressChange();
@@ -760,6 +786,7 @@ export async function renderQuizHub(container, {
     if (clrBtn) {
       clrBtn.addEventListener('click', () => {
         delete session.responses[idx];
+        session.qEnteredAt = Date.now();
         renderRunner();
       });
     }
