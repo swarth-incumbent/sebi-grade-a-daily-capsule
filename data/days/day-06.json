@@ -1,0 +1,246 @@
+{
+  "day": 6,
+  "date": "2027-01-02",
+  "weekday": "Saturday",
+  "ga": {
+    "story_title": "Day 6 Capsule: SEBI Ke Naye Mutual Fund & Secondary Market Rules, Aur Markets Ka Hal",
+    "story_subtitle": "Jan 2027 ki shuruwat mein SEBI ke naye guidelines, IPO approvals aur global stock market ke उतार-चढ़ाव ki poori kahani.",
+    "story_scenes": [
+      {
+        "label": "Scene 1 · SEBI ke Naye Rules aur IPO Dhamaka",
+        "paragraphs": [
+          "Naye saal ki shuruwat mein, market regulator Securities and Exchange Board of India (SEBI — yaani desh ke share market aur mutual funds ko chalane aur bachane wali mukhya sanstha) ne kuch bade kadam uthaye hain. Jaise ki Royal Chain aur Shreejikrupa Project ke public share issues (IPO — Initial Public Offering, yaani jab ek private company pehli baar aam janta ko apne shares bechkar paisa jutati hai) ko ==₹1,500 crore== ke total fund raising ke liye manzoori mil gayi hai.",
+          "Royal Chain akeli ==₹850 crore== fresh capital aur ==₹150 crore== offer for sale ke zariye jutayegi, jiska mukhya maksad unka karza chukana hai. Iske alawa, SEBI ne market mein transparency lane ke liye alag-alag cases mein Special Court ke zariye conviction aur settlement orders bhi jari kiye hain."
+        ]
+      },
+      {
+        "label": "Scene 2 · Global Markets aur Indian Bond Market Ka Pressure",
+        "paragraphs": [
+          "Naye saal ke pehle din hi global aur domestic financial markets mein kafi halchal rahi. America ki Wall Street ke major indices ne saal ==2026== mein लगातार chauthe saal gain (munafa) darj kiya, lekin aakhri quarter mein kafi utar-chadhaav dekhne ko mila. Taiwan, South Korea aur Japan ke markets ne achha perform kiya, jabki India, China aur Hong Kong ke indices thode niche rahe.",
+          "Idhar India mein, US Treasury yields (America ke sarkari bond par milne wala return) ke badhne aur crude oil (kachcha tel) ke daam mehenge hone ki wajah se Indian government bonds par dabav ban gaya. Benchmark ==2036 ke sarkari bond ki yield== badhkar ==7.3418%== par pahunch gayi, jo pichle ==2 months== ka sabse uncha level hai."
+        ]
+      },
+      {
+        "label": "Scene 3 · Pichle Dinon Ke Revision aur Financial Anchors",
+        "paragraphs": [
+          "Apni taiyari ko mazboot rakhne ke liye humein pichle dinon ke important figures ko bhi yaad rakhna hoga. Jaise Reserve Bank of India ki Monetary Policy Committee ne December ==2026== ki baithak mein repo rate ko ==0.50% (50 basis points)== badhkar ==6.00%== kar diya tha, aur stance ko 'calibrated tightening' rakha hai.",
+          "Wohi Union Budget ==2026-27== mein fiscal deficit (rajkoshiya ghata) ka target ==4.3% of Gross Domestic Product== yaani ==₹16.96 lakh crore== tay kiya gaya hai, aur ==16th Finance Commission== ke chairman ==Dr. Arvind Panagariya== ke tahat states ko vertical devolution share ==41%== par banaya gaya hai."
+        ]
+      }
+    ],
+    "fresh_wire": [
+      {
+        "date": "01 Jan 2027",
+        "source": "SEBI News",
+        "title": "Removal of Additional Disclosure Framework",
+        "tag": "Frequently Asked",
+        "note": "SEBI dwara Additional Disclosure Framework ko hatane ke naye nirdesh jari kiye gaye hain taaki compliance easy ho sake."
+      },
+      {
+        "date": "01 Jan 2027",
+        "source": "ET Markets",
+        "title": "Sebi clears Rs 1,500-cr IPOs",
+        "tag": "Trap",
+        "note": "Royal Chain aur Shreejikrupa Project ke IPOs ki total amount ==₹1,500 crore== hai jisme Royal Chain ka akela IPO ==₹850 crore== fresh capital ka hai."
+      },
+      {
+        "date": "01 Jan 2027",
+        "source": "ET Markets",
+        "title": "US Treasury selloff drags India bonds to 2-month low",
+        "tag": "Frequently Asked",
+        "note": "Benchmark 2036 ka sarkari bond yield badhkar ==7.3418%== ho gaya hai, jo pichle 2 mahino ka sabse high level hai."
+      }
+    ],
+    "fact_lock": [
+      {
+        "tag": "MARKETS",
+        "text": "SEBI ne Royal Chain aur Shreejikrupa Project ke ==₹1,500 crore== ke public share issues ko manzoori di hai, jisme se Royal Chain ==₹850 crore== fresh capital jutayegi."
+      },
+      {
+        "tag": "ECONOMY",
+        "text": "US Treasury yields aur crude oil ke badhne ki wajah se India ka benchmark 2036 sarkari bond yield badhkar ==7.3418%== ho gaya hai, jo 2-month high hai."
+      },
+      {
+        "tag": "STATIC",
+        "text": "December 2026 mein Reserve Bank ne repo rate ko ==550 basis points se badhakar 6.00%== (50 bps hike) kar diya tha, aur SDF rate ==5.75%== hai."
+      },
+      {
+        "tag": "RULES",
+        "text": "Union Budget 2026-27 ke anusar fiscal deficit target ==4.3% of Gross Domestic Product== yani ==₹16.96 lakh crore== rakha gaya hai."
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "ga6_1",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "moderate",
+        "question": "Hal hi mein Securities and Exchange Board of India (market regulator) ne kin do companies ke public share issues ko manzoori di hai jinki kul rashi ==₹1,500 crore== hai?",
+        "options": [
+          "Eternal aur Eicher Motors",
+          "Shreejikrupa Project aur Finvasia Securities",
+          "Royal Chain aur Shreejikrupa Project",
+          "Finvasia Securities aur Meesho",
+          "Dhiraj Pal Enterprises aur Royal Chain"
+        ],
+        "correct_index": 2,
+        "explanation": "SEBI ne Royal Chain aur Shreejikrupa Project ke public share issues ko manzoori di hai jinki kul rashi ==₹1,500 crore== hai."
+      },
+      {
+        "id": "ga6_2",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "hard",
+        "question": "US Treasury yields aur oil prices ke badhne ki wajah se Indian bond market par jo dabav aaya, uske sandarbh mein benchmark ==2036 ke sarkari bond ki yield== badhkar kitne pratishat par pahunch gayi?",
+        "options": [
+          "7.3040%",
+          "7.3418%",
+          "7.5000%",
+          "7.2040%",
+          "6.0000%"
+        ],
+        "correct_index": 1,
+        "explanation": "Indian government bonds par dabav ke chalte benchmark 2036 bond yield badhkar ==7.3418%== ho gayi, jo pichle do mahino ka sabse uncha star hai."
+      },
+      {
+        "id": "ga6_3",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "moderate",
+        "question": "Royal Chain ke public share issue ke bare mein kaun sa kathan sahi hai?",
+        "options": [
+          "Yeh ==₹850 crore== fresh capital aur ==₹150 crore== offer for sale ke zariye jutayegi.",
+          "Iska aakar kewal ==₹100 crore== hai.",
+          "Yeh poora ka poora karza chukane ke liye nahi hai.",
+          "Isme koi fresh capital shamil nahi hai.",
+          "Yeh kewal ==₹1,500 crore== ka offer for sale hai."
+        ],
+        "correct_index": 0,
+        "explanation": "Royal Chain ==₹850 crore== fresh capital ke roop mein aur ==₹150 crore== offer for sale ke zariye jutayegi jiska mukhya upyog karza chukane mein hoga."
+      },
+      {
+        "id": "ga6_4",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "hard",
+        "question": "Consider the following statements regarding global and domestic equity markets in calendar year 2026:\nI. Wall Street ke major indices ne lagataar ==4th straight year== mein gains (munafa) darj kiya, lekin aakhri quarter mein rocky finish raha.\nII. Taiwan, South Korea aur Japan ke markets ne achha perform kiya, jabki Indian, Chinese aur Hong Kong indices mein गिरावट (decline) aayi.\nIII. Sabhi major global indices ne 2026 mein barabar positive return diya.\nWhich of the above statements is/are correct?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 0,
+        "explanation": "Statement I aur II bilkul sahi hain kyunki Wall Street ne lagataar chauthe saal gain kiya aur Asia mein Taiwan, South Korea, Japan up the jabki India, China, Hong Kong niche the. Statement III galat hai kyunki sabhi ne barabar return nahi diya."
+      },
+      {
+        "id": "ga6_5",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "moderate",
+        "question": "Hal hi ke ET Markets data ke mutabik, BSE 200 ki kitni stocks ne 52-week low hit kiya hai, jisme Eternal aur Eicher Motors bhi shamil hain?",
+        "options": [
+          "14 stocks",
+          "10 stocks",
+          "4 stocks",
+          "3 stocks",
+          "5 stocks"
+        ],
+        "correct_index": 4,
+        "explanation": "Kull ==5== BSE 200 stocks, jisme Eternal, Eicher Motors aur Meesho shamil hain, ne fresh 52-week low hit kiya."
+      },
+      {
+        "id": "ga6_6",
+        "syllabus_ref": "GA-U1",
+        "origin": "new",
+        "source_day": 6,
+        "difficulty": "hard",
+        "question": "Consider the fresh regulatory updates reported from SEBI at the start of January 2027:\nI. Conviction by the Special Court in prosecution cases.\nII. Removal of Additional Disclosure Framework.\nIII. Settlement Order in the matter of delay in intimation change by foreign portfolio investor qualified subsidiary fund.\nWhich of the above official regulatory actions were reported?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 3,
+        "explanation": "Diye gaye teeno items SEBI ke official RSS updates (Conviction by Special Court, Removal of Additional Disclosure Framework, aur FPI QSF settlement order) ka hissa hain."
+      },
+      {
+        "id": "ga6_7",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 1,
+        "difficulty": "moderate",
+        "question": "Reserve Bank ki December ==2026== ki baithak mein repo rate ko kitna badhaya gaya tha aur naya repo rate kya hai?",
+        "options": [
+          "+0.25% badhakar 5.75%",
+          "+0.75% badhakar 6.25%",
+          "Unchanged at 5.50%",
+          "+0.50% badhakar 5.50%",
+          "+0.50% (50 basis points) badhakar 6.00%"
+        ],
+        "correct_index": 4,
+        "explanation": "December 2026 ki monetary policy mein repo rate ko ==0.50% (50 basis points)== badhakar ==6.00%== kar diya gaya tha."
+      },
+      {
+        "id": "ga6_8",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 4,
+        "difficulty": "moderate",
+        "question": "Union Budget ==2026-27== ke anusar desh ka fiscal deficit (rajkoshiya ghata) target Gross Domestic Product ka kitna pratishat aur kitni kul rashi tay kiya gaya hai?",
+        "options": [
+          "4.0% aur ₹15.20 lakh crore",
+          "5.0% aur ₹18.00 lakh crore",
+          "3.5% aur ₹14.50 lakh crore",
+          "4.3% aur ==₹16.96 lakh crore==",
+          "4.5% aur ₹17.10 lakh crore"
+        ],
+        "correct_index": 3,
+        "explanation": "Union Budget 2026-27 mein fiscal deficit target ==4.3% of Gross Domestic Product== yani ==₹16.96 lakh crore== rakha gaya hai."
+      },
+      {
+        "id": "ga6_9",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 5,
+        "difficulty": "moderate",
+        "question": "16th Finance Commission (award period ==2026–31==) ke tahat states ko Central Divisible Tax Pool se milne wala vertical tax devolution share kitna nirdharit kiya gaya hai?",
+        "options": [
+          "45%",
+          "32%",
+          "41%",
+          "40%",
+          "42%"
+        ],
+        "correct_index": 2,
+        "explanation": "16th Finance Commission ke tahat vertical tax devolution share state governments ke liye ==41%== par banaya gaya hai."
+      },
+      {
+        "id": "ga6_10",
+        "syllabus_ref": "GA-U1",
+        "origin": "revision",
+        "source_day": 5,
+        "difficulty": "hard",
+        "question": "Consider the following statements based on the year-end financial market snapshot of December 2026:\nI. Benchmark 10-year Indian Government Bond yield saal ke ant mein ==7.304%== par band hui, jisme saal bhar mein ==71 basis points (0.71%)== ki tezi aayi.\nII. Indian Rupee saal ke ant mein lagbhag ==93.46 per US Dollar== par trade kar raha tha.\nIII. Front-running ek legal market practice hai jahan intermediary bina kisi niji fayde ke kaam karta hai.\nWhich of the above statements is/are correct?",
+        "options": [
+          "Only I and II",
+          "Only II and III",
+          "Only I and III",
+          "All I, II, and III",
+          "Only I"
+        ],
+        "correct_index": 0,
+        "explanation": "Statement I aur II bilkul sahi hain (10-year bond yield ==7.304%== with 71 bps surge; Rupee near ==93.46 per US Dollar==). Statement III galat hai kyunki front-running ek **illegal** market practice hai under SEBI FUTP Regulations."
+      }
+    ]
+  },
+  "ga_generated_at": "2027-01-02T03:33:12.828259Z"
+}
